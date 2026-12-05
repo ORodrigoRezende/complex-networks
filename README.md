@@ -86,3 +86,9 @@ Para colorir os trechos de rua segundo a importância dos nós em suas
 extremidades, execute `python3 mapa_importancia_arestas.py`. Cada trecho herda
 a prioridade do extremo que aparece primeiro no ranking. Os três mapas são
 salvos em `resultados/mapas_importancia_arestas/`.
+
+Para ver os nós do primeiro 1% destacados no grafo, execute
+`python3 mapa_nos_primeiro_1_porcento.py`. São criados mapas para betweenness,
+degree, closeness e para a primeira repetição aleatória em
+`resultados/mapas_nos_1_porcento/`; a cor indica a posição entre os nós
+selecionados.

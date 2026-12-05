@@ -22,7 +22,7 @@ ATRIBUTO_DISTANCIA = "length"
 REPETICOES_ALEATORIAS = 20
 SEMENTE = 42
 # Avalia a eficiência a cada percentual removido (1 = cada 1%).
-INTERVALO_PERCENTUAL = 5
+INTERVALO_PERCENTUAL = 1
 
 
 def eficiencia_global_dirigida(grafo: nx.DiGraph, peso: str | None) -> float:
