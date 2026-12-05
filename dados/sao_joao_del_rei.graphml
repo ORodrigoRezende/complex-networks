@@ -17814,7 +17814,7 @@
     <edge source="410707430" target="1537807535" id="0">
       <data key="d8">[356344768, 35014732]</data>
       <data key="d9">residential</data>
-      <data key="d17">['Rua Barão do Rio Branco', 'Rua Marechal Deodoro']</data>
+      <data key="d17">['Rua Marechal Deodoro', 'Rua Barão do Rio Branco']</data>
       <data key="d11">True</data>
       <data key="d13">False</data>
       <data key="d14">168.4383635187524</data>
@@ -18813,7 +18813,7 @@
     <edge source="1432867428" target="1764559191" id="0">
       <data key="d8">[164861027, 318520181]</data>
       <data key="d9">residential</data>
-      <data key="d17">['Rua Frei Metello', 'Rua Frei Mateus de Oliveira']</data>
+      <data key="d17">['Rua Frei Mateus de Oliveira', 'Rua Frei Metello']</data>
       <data key="d11">False</data>
       <data key="d13">False</data>
       <data key="d14">190.10432036573138</data>
@@ -19776,7 +19776,7 @@
     <edge source="1527527589" target="2989674467" id="0">
       <data key="d8">[295264964, 1558916695]</data>
       <data key="d9">residential</data>
-      <data key="d17">['Rua Doutor Antônio da Silva Rios', 'Rua Maestro Teófilo Inácio Rodrigues']</data>
+      <data key="d17">['Rua Maestro Teófilo Inácio Rodrigues', 'Rua Doutor Antônio da Silva Rios']</data>
       <data key="d11">False</data>
       <data key="d13">[False, True]</data>
       <data key="d14">245.37327001705992</data>
@@ -21610,7 +21610,7 @@
     <edge source="1527570232" target="6501315559" id="0">
       <data key="d8">[354360936, 354360935]</data>
       <data key="d9">residential</data>
-      <data key="d17">['Avenida Pau Brasil', 'Alameda dos Pinheiros']</data>
+      <data key="d17">['Alameda dos Pinheiros', 'Avenida Pau Brasil']</data>
       <data key="d11">False</data>
       <data key="d13">False</data>
       <data key="d14">163.22825121850963</data>
@@ -22136,7 +22136,7 @@
     <edge source="1537812499" target="1763815933" id="0">
       <data key="d8">[164775889, 164775877, 164775878]</data>
       <data key="d9">residential</data>
-      <data key="d17">['Rua Joaquim Timóteo', 'Rua Operário Luiz Andrade']</data>
+      <data key="d17">['Rua Operário Luiz Andrade', 'Rua Joaquim Timóteo']</data>
       <data key="d11">False</data>
       <data key="d13">False</data>
       <data key="d14">87.64186798444558</data>
@@ -23105,7 +23105,7 @@
     <edge source="1752056082" target="1752056050" id="0">
       <data key="d8">[295264960, 295264963]</data>
       <data key="d9">residential</data>
-      <data key="d17">['Rua João Rodrigues de Melo', 'Rua José Sena Filho']</data>
+      <data key="d17">['Rua José Sena Filho', 'Rua João Rodrigues de Melo']</data>
       <data key="d11">False</data>
       <data key="d13">[False, True]</data>
       <data key="d14">200.39183653383907</data>
@@ -23405,7 +23405,7 @@
     <edge source="1752056109" target="3612842122" id="0">
       <data key="d8">[163537442, 667025709]</data>
       <data key="d9">residential</data>
-      <data key="d17">['Rua Vereador Vicente Cantelmo', 'Rua Frederico Ozanan']</data>
+      <data key="d17">['Rua Frederico Ozanan', 'Rua Vereador Vicente Cantelmo']</data>
       <data key="d11">False</data>
       <data key="d13">[False, True]</data>
       <data key="d14">184.86013491628478</data>
@@ -23679,7 +23679,7 @@
     <edge source="1752056131" target="3611082634" id="0">
       <data key="d8">[163904385, 355514290]</data>
       <data key="d9">residential</data>
-      <data key="d17">['Rua José M. Carvalho', 'Rua Geraldo P. T.']</data>
+      <data key="d17">['Rua Geraldo P. T.', 'Rua José M. Carvalho']</data>
       <data key="d11">False</data>
       <data key="d13">False</data>
       <data key="d14">122.42026864637339</data>
@@ -23716,7 +23716,7 @@
     <edge source="1752056139" target="3611082631" id="0">
       <data key="d8">[191317659, 355514286]</data>
       <data key="d9">residential</data>
-      <data key="d17">['Rua Vereador Antônio F. Gonçalves', 'Rua Djalma Assis']</data>
+      <data key="d17">['Rua Djalma Assis', 'Rua Vereador Antônio F. Gonçalves']</data>
       <data key="d11">False</data>
       <data key="d13">True</data>
       <data key="d14">201.9818786206029</data>
@@ -25522,7 +25522,7 @@
     <edge source="1752079765" target="1764782979" id="0">
       <data key="d8">[164880345, 355545866]</data>
       <data key="d9">residential</data>
-      <data key="d17">['Rua Nina Lobosque Neves', 'Rua Carmélio Rubens']</data>
+      <data key="d17">['Rua Carmélio Rubens', 'Rua Nina Lobosque Neves']</data>
       <data key="d11">False</data>
       <data key="d13">True</data>
       <data key="d14">255.86177407252706</data>
@@ -25580,7 +25580,7 @@
     <edge source="1752079776" target="1752079863" id="0">
       <data key="d8">[355545866, 355545867]</data>
       <data key="d9">residential</data>
-      <data key="d17">['Rua Engenheiro Nelson José Janoni', 'Rua Carmélio Rubens']</data>
+      <data key="d17">['Rua Carmélio Rubens', 'Rua Engenheiro Nelson José Janoni']</data>
       <data key="d11">False</data>
       <data key="d13">False</data>
       <data key="d14">56.81659956799857</data>
@@ -26125,7 +26125,7 @@
     <edge source="1755109215" target="3109757352" id="0">
       <data key="d8">[306145719, 164553303]</data>
       <data key="d9">residential</data>
-      <data key="d17">['Rua Angélico Benfenati', 'Rua do Campo']</data>
+      <data key="d17">['Rua do Campo', 'Rua Angélico Benfenati']</data>
       <data key="d11">False</data>
       <data key="d13">True</data>
       <data key="d14">138.08216799591503</data>
@@ -26426,7 +26426,7 @@
     <edge source="1755109269" target="3109757367" id="0">
       <data key="d8">[355777380, 306145718]</data>
       <data key="d9">residential</data>
-      <data key="d17">['Rua Oito', 'Rua Dois']</data>
+      <data key="d17">['Rua Dois', 'Rua Oito']</data>
       <data key="d11">False</data>
       <data key="d13">True</data>
       <data key="d14">139.72361549632785</data>
@@ -26837,7 +26837,7 @@
     <edge source="1755128112" target="2990993838" id="0">
       <data key="d8">[163840856, 355796022]</data>
       <data key="d9">residential</data>
-      <data key="d17">['Rua Irmãos Moreira', 'Rua Jesus Evilásio de Resende']</data>
+      <data key="d17">['Rua Jesus Evilásio de Resende', 'Rua Irmãos Moreira']</data>
       <data key="d11">False</data>
       <data key="d13">True</data>
       <data key="d14">207.62766031724794</data>
@@ -27263,7 +27263,7 @@
     <edge source="1755135822" target="3603108837" id="0">
       <data key="d8">[354631456, 354631457]</data>
       <data key="d9">residential</data>
-      <data key="d17">['Rua João Davin', 'Rua Domingos Pio Teixeira']</data>
+      <data key="d17">['Rua Domingos Pio Teixeira', 'Rua João Davin']</data>
       <data key="d11">False</data>
       <data key="d13">True</data>
       <data key="d14">133.10280011591922</data>
@@ -27505,7 +27505,7 @@
     <edge source="1755135858" target="3603191593" id="0">
       <data key="d8">[139320716, 163841828]</data>
       <data key="d9">residential</data>
-      <data key="d17">['Rua Diadema', 'Rua Argemiro Fernando da Silva']</data>
+      <data key="d17">['Rua Argemiro Fernando da Silva', 'Rua Diadema']</data>
       <data key="d11">False</data>
       <data key="d13">[False, True]</data>
       <data key="d14">162.05635462276751</data>
@@ -29703,7 +29703,7 @@
     <edge source="1755770194" target="1763728913" id="0">
       <data key="d8">[220385466, 220384029]</data>
       <data key="d9">residential</data>
-      <data key="d17">['Rua Francisco Gonçalves', 'Rua Primeiro de Janeiro']</data>
+      <data key="d17">['Rua Primeiro de Janeiro', 'Rua Francisco Gonçalves']</data>
       <data key="d11">False</data>
       <data key="d13">True</data>
       <data key="d14">75.91595603421794</data>
@@ -31108,7 +31108,7 @@
     <edge source="1760597930" target="3220159578" id="0">
       <data key="d8">[356573640, 315888554]</data>
       <data key="d9">residential</data>
-      <data key="d17">['Rua Raul de Oliveira Pereira', 'Travessa Mercídio L. de Lima']</data>
+      <data key="d17">['Travessa Mercídio L. de Lima', 'Rua Raul de Oliveira Pereira']</data>
       <data key="d11">False</data>
       <data key="d13">[False, True]</data>
       <data key="d14">140.3355324476373</data>
@@ -31786,7 +31786,7 @@
     <edge source="1763728913" target="1755770194" id="0">
       <data key="d8">[220385466, 220384029]</data>
       <data key="d9">residential</data>
-      <data key="d17">['Rua Francisco Gonçalves', 'Rua Primeiro de Janeiro']</data>
+      <data key="d17">['Rua Primeiro de Janeiro', 'Rua Francisco Gonçalves']</data>
       <data key="d11">False</data>
       <data key="d13">False</data>
       <data key="d14">75.91595603421794</data>
@@ -31795,7 +31795,7 @@
     <edge source="1763742180" target="1763742210" id="0">
       <data key="d8">[355514289, 164769349]</data>
       <data key="d9">residential</data>
-      <data key="d17">["Rua José Patrocínio D'Ângelo", 'Rua Anacleto Ferreira']</data>
+      <data key="d17">['Rua Anacleto Ferreira', "Rua José Patrocínio D'Ângelo"]</data>
       <data key="d11">False</data>
       <data key="d13">False</data>
       <data key="d14">203.11920040853795</data>
@@ -32437,7 +32437,7 @@
     <edge source="1763813528" target="7803560305" id="0">
       <data key="d8">[164775672, 320066907]</data>
       <data key="d9">residential</data>
-      <data key="d17">['Rua B M', 'Rua Joaquim de Santana']</data>
+      <data key="d17">['Rua Joaquim de Santana', 'Rua B M']</data>
       <data key="d11">False</data>
       <data key="d13">True</data>
       <data key="d14">51.751065087703864</data>
@@ -32845,7 +32845,7 @@
     <edge source="1763813602" target="1763813603" id="0">
       <data key="d8">[320066907, 320066903]</data>
       <data key="d9">residential</data>
-      <data key="d17">['Rua B E', 'Rua Joaquim de Santana']</data>
+      <data key="d17">['Rua Joaquim de Santana', 'Rua B E']</data>
       <data key="d11">False</data>
       <data key="d13">False</data>
       <data key="d14">165.81283741188554</data>
@@ -33147,7 +33147,7 @@
     <edge source="1763813647" target="1763813647" id="0">
       <data key="d8">[355542355, 355542356, 355542357, 164775647]</data>
       <data key="d9">residential</data>
-      <data key="d17">['Rua B B', 'Rua B C', 'Rua B A']</data>
+      <data key="d17">['Rua B B', 'Rua B A', 'Rua B C']</data>
       <data key="d11">False</data>
       <data key="d13">[False, True]</data>
       <data key="d14">253.49749597642548</data>
@@ -33156,7 +33156,7 @@
     <edge source="1763813647" target="1763813647" id="1">
       <data key="d8">[355542355, 355542356, 355542357, 164775647]</data>
       <data key="d9">residential</data>
-      <data key="d17">['Rua B B', 'Rua B C', 'Rua B A']</data>
+      <data key="d17">['Rua B C', 'Rua B A', 'Rua B B']</data>
       <data key="d11">False</data>
       <data key="d13">[False, True]</data>
       <data key="d14">253.49749597642545</data>
@@ -33462,7 +33462,7 @@
     <edge source="1763813669" target="3603361029" id="0">
       <data key="d8">[321904538, 164775687]</data>
       <data key="d9">residential</data>
-      <data key="d17">['Rua das Amendoeiras', 'Rua Rio Madeira']</data>
+      <data key="d17">['Rua Rio Madeira', 'Rua das Amendoeiras']</data>
       <data key="d11">False</data>
       <data key="d13">[False, True]</data>
       <data key="d14">343.9650740856639</data>
@@ -33679,7 +33679,7 @@
     <edge source="1763815933" target="1537812499" id="0">
       <data key="d8">[164775889, 164775877, 164775878]</data>
       <data key="d9">residential</data>
-      <data key="d17">['Rua Operário Luiz Andrade', 'Rua Joaquim Timóteo']</data>
+      <data key="d17">['Rua Joaquim Timóteo', 'Rua Operário Luiz Andrade']</data>
       <data key="d11">False</data>
       <data key="d13">True</data>
       <data key="d14">87.64186798444558</data>
@@ -34122,7 +34122,7 @@
     <edge source="1764538427" target="1764538571" id="0">
       <data key="d8">[356329209, 164859294]</data>
       <data key="d9">residential</data>
-      <data key="d17">['Rua Maria Aparecida dos Anjos', 'Avenida Nossa Senhora da Saúde']</data>
+      <data key="d17">['Avenida Nossa Senhora da Saúde', 'Rua Maria Aparecida dos Anjos']</data>
       <data key="d11">False</data>
       <data key="d13">False</data>
       <data key="d14">166.99111768898757</data>
@@ -34276,7 +34276,7 @@
     <edge source="1764538571" target="1764538427" id="0">
       <data key="d8">[356329209, 164859294]</data>
       <data key="d9">residential</data>
-      <data key="d17">['Rua Maria Aparecida dos Anjos', 'Avenida Nossa Senhora da Saúde']</data>
+      <data key="d17">['Avenida Nossa Senhora da Saúde', 'Rua Maria Aparecida dos Anjos']</data>
       <data key="d11">False</data>
       <data key="d13">True</data>
       <data key="d14">166.99111768898757</data>
@@ -35260,7 +35260,7 @@
     <edge source="1764559191" target="1432867428" id="0">
       <data key="d8">[164861027, 318520181]</data>
       <data key="d9">residential</data>
-      <data key="d17">['Rua Frei Metello', 'Rua Frei Mateus de Oliveira']</data>
+      <data key="d17">['Rua Frei Mateus de Oliveira', 'Rua Frei Metello']</data>
       <data key="d11">False</data>
       <data key="d13">True</data>
       <data key="d14">190.10432036573138</data>
@@ -35908,7 +35908,7 @@
     <edge source="1764559242" target="3220159573" id="0">
       <data key="d8">[164861016, 315888547]</data>
       <data key="d9">residential</data>
-      <data key="d17">['Rua Anastácia do Nascimento', 'Rua Ana Inácia do Nascimento']</data>
+      <data key="d17">['Rua Ana Inácia do Nascimento', 'Rua Anastácia do Nascimento']</data>
       <data key="d11">False</data>
       <data key="d13">True</data>
       <data key="d14">55.11884508812676</data>
@@ -36651,7 +36651,7 @@
     <edge source="1764572466" target="1764572482" id="0">
       <data key="d8">[164862193, 354648095]</data>
       <data key="d9">residential</data>
-      <data key="d17">['Rua Jardim Residencial Geni Guimarães Siqueira', 'Rua Maestro Emílio Vegas']</data>
+      <data key="d17">['Rua Maestro Emílio Vegas', 'Rua Jardim Residencial Geni Guimarães Siqueira']</data>
       <data key="d11">False</data>
       <data key="d13">False</data>
       <data key="d14">278.7258424889553</data>
@@ -36693,7 +36693,7 @@
     <edge source="1764572474" target="1764572461" id="0">
       <data key="d8">[356099961, 164862215]</data>
       <data key="d9">residential</data>
-      <data key="d17">['Rua Marcondes Neves', 'Rua do Tanque']</data>
+      <data key="d17">['Rua do Tanque', 'Rua Marcondes Neves']</data>
       <data key="d11">False</data>
       <data key="d13">True</data>
       <data key="d14">228.98516803342295</data>
@@ -37371,7 +37371,7 @@
     <edge source="1764581483" target="3603242952" id="0">
       <data key="d8">[295426688, 139320400]</data>
       <data key="d9">residential</data>
-      <data key="d17">['Rua Eduardo Diláscio', 'Rua Onze']</data>
+      <data key="d17">['Rua Onze', 'Rua Eduardo Diláscio']</data>
       <data key="d11">False</data>
       <data key="d13">True</data>
       <data key="d14">175.32537518269157</data>
@@ -38401,7 +38401,7 @@
     <edge source="1764782979" target="1752079765" id="0">
       <data key="d8">[164880345, 355545866]</data>
       <data key="d9">residential</data>
-      <data key="d17">['Rua Nina Lobosque Neves', 'Rua Carmélio Rubens']</data>
+      <data key="d17">['Rua Carmélio Rubens', 'Rua Nina Lobosque Neves']</data>
       <data key="d11">False</data>
       <data key="d13">False</data>
       <data key="d14">255.86177407252703</data>
@@ -38570,7 +38570,7 @@
     <edge source="1764782992" target="7831175867" id="0">
       <data key="d8">[164879964, 355748645]</data>
       <data key="d9">residential</data>
-      <data key="d17">['Rua Ana Maria de Souza', 'Rua Geraldo Augusto de Carvalho']</data>
+      <data key="d17">['Rua Geraldo Augusto de Carvalho', 'Rua Ana Maria de Souza']</data>
       <data key="d11">False</data>
       <data key="d13">True</data>
       <data key="d14">70.49968129141001</data>
@@ -40107,7 +40107,7 @@
     <edge source="1810786908" target="3603108837" id="0">
       <data key="d8">[354631456, 163841829]</data>
       <data key="d9">residential</data>
-      <data key="d17">['Rua Imigrante Marcos Davin', 'Rua Domingos Pio Teixeira']</data>
+      <data key="d17">['Rua Domingos Pio Teixeira', 'Rua Imigrante Marcos Davin']</data>
       <data key="d11">False</data>
       <data key="d13">False</data>
       <data key="d14">177.78716525547975</data>
@@ -41173,7 +41173,7 @@
     <edge source="2297162257" target="12115676021" id="0">
       <data key="d8">[164862211, 164862190]</data>
       <data key="d9">residential</data>
-      <data key="d17">['Rua Alberto Magalhães', 'Rua Joaquim Portugal']</data>
+      <data key="d17">['Rua Joaquim Portugal', 'Rua Alberto Magalhães']</data>
       <data key="d11">False</data>
       <data key="d13">[False, True]</data>
       <data key="d14">50.54430001935188</data>
@@ -41907,7 +41907,7 @@
     <edge source="2800906172" target="1752056068" id="0">
       <data key="d8">[355740451, 275468006]</data>
       <data key="d9">residential</data>
-      <data key="d17">['Rua São Caetano', 'Rua Gustavo Alves Braga']</data>
+      <data key="d17">['Rua Gustavo Alves Braga', 'Rua São Caetano']</data>
       <data key="d11">False</data>
       <data key="d13">False</data>
       <data key="d14">183.75037075965858</data>
@@ -42037,7 +42037,7 @@
     <edge source="2986685770" target="3220630388" id="0">
       <data key="d8">[140354754, 164861007]</data>
       <data key="d9">residential</data>
-      <data key="d17">['Rua José Bento das Chagas', 'Rua José Rodrigues de Souza']</data>
+      <data key="d17">['Rua José Rodrigues de Souza', 'Rua José Bento das Chagas']</data>
       <data key="d11">False</data>
       <data key="d13">[False, True]</data>
       <data key="d14">337.3261834325025</data>
@@ -42605,7 +42605,7 @@
     <edge source="2989674467" target="1527527589" id="0">
       <data key="d8">[295264964, 1558916695]</data>
       <data key="d9">residential</data>
-      <data key="d17">['Rua Doutor Antônio da Silva Rios', 'Rua Maestro Teófilo Inácio Rodrigues']</data>
+      <data key="d17">['Rua Maestro Teófilo Inácio Rodrigues', 'Rua Doutor Antônio da Silva Rios']</data>
       <data key="d11">False</data>
       <data key="d13">[False, True]</data>
       <data key="d14">245.37327001705995</data>
@@ -43322,7 +43322,7 @@
     <edge source="2989674494" target="1763742182" id="0">
       <data key="d8">[315279177, 163904409]</data>
       <data key="d9">residential</data>
-      <data key="d17">['Rua Dona Ilaurina Laudares Silva', 'Rua José Chala Sade']</data>
+      <data key="d17">['Rua José Chala Sade', 'Rua Dona Ilaurina Laudares Silva']</data>
       <data key="d11">False</data>
       <data key="d13">False</data>
       <data key="d14">253.72107891757497</data>
@@ -43813,7 +43813,7 @@
     <edge source="2989674511" target="2989674515" id="0">
       <data key="d8">[163909357, 163840846]</data>
       <data key="d9">residential</data>
-      <data key="d17">['Rua Henrique Clemente Fernandes', 'Rua das Violetas']</data>
+      <data key="d17">['Rua das Violetas', 'Rua Henrique Clemente Fernandes']</data>
       <data key="d11">False</data>
       <data key="d13">False</data>
       <data key="d14">309.7578505259643</data>
@@ -43918,7 +43918,7 @@
     <edge source="2989674515" target="2989674511" id="0">
       <data key="d8">[163909357, 163840846]</data>
       <data key="d9">residential</data>
-      <data key="d17">['Rua Henrique Clemente Fernandes', 'Rua das Violetas']</data>
+      <data key="d17">['Rua das Violetas', 'Rua Henrique Clemente Fernandes']</data>
       <data key="d11">False</data>
       <data key="d13">True</data>
       <data key="d14">309.7578505259643</data>
@@ -44001,7 +44001,7 @@
     <edge source="2990993838" target="1755128112" id="0">
       <data key="d8">[163840856, 355796022]</data>
       <data key="d9">residential</data>
-      <data key="d17">['Rua Irmãos Moreira', 'Rua Jesus Evilásio de Resende']</data>
+      <data key="d17">['Rua Jesus Evilásio de Resende', 'Rua Irmãos Moreira']</data>
       <data key="d11">False</data>
       <data key="d13">False</data>
       <data key="d14">207.6276603172479</data>
@@ -44391,7 +44391,7 @@
     <edge source="3109757352" target="1755109215" id="0">
       <data key="d8">[164553303, 306145719]</data>
       <data key="d9">residential</data>
-      <data key="d17">['Rua Angélico Benfenati', 'Rua do Campo']</data>
+      <data key="d17">['Rua do Campo', 'Rua Angélico Benfenati']</data>
       <data key="d11">False</data>
       <data key="d13">False</data>
       <data key="d14">138.08216799591503</data>
@@ -44708,7 +44708,7 @@
     <edge source="3109757367" target="1755109269" id="0">
       <data key="d8">[355777380, 306145718]</data>
       <data key="d9">residential</data>
-      <data key="d17">['Rua Oito', 'Rua Dois']</data>
+      <data key="d17">['Rua Dois', 'Rua Oito']</data>
       <data key="d11">False</data>
       <data key="d13">False</data>
       <data key="d14">139.72361549632785</data>
@@ -44815,7 +44815,7 @@
     <edge source="3109757376" target="8995969546" id="0">
       <data key="d8">[306145729, 355777381]</data>
       <data key="d9">residential</data>
-      <data key="d17">['Rua Lauro Mazzoni', 'Rua Alírio Silva']</data>
+      <data key="d17">['Rua Alírio Silva', 'Rua Lauro Mazzoni']</data>
       <data key="d11">False</data>
       <data key="d13">False</data>
       <data key="d14">70.54148316095348</data>
@@ -50241,7 +50241,7 @@
     <edge source="3220112073" target="3220112096" id="0">
       <data key="d8">[356592432, 356592434]</data>
       <data key="d9">residential</data>
-      <data key="d17">['Rua V', 'Rua I']</data>
+      <data key="d17">['Rua I', 'Rua V']</data>
       <data key="d11">False</data>
       <data key="d13">True</data>
       <data key="d14">87.55394077018695</data>
@@ -50650,7 +50650,7 @@
     <edge source="3220112096" target="3220112073" id="0">
       <data key="d8">[356592432, 356592434]</data>
       <data key="d9">residential</data>
-      <data key="d17">['Rua V', 'Rua I']</data>
+      <data key="d17">['Rua I', 'Rua V']</data>
       <data key="d11">False</data>
       <data key="d13">False</data>
       <data key="d14">87.55394077018695</data>
@@ -51149,7 +51149,7 @@
     <edge source="3220159573" target="1764559242" id="0">
       <data key="d8">[164861016, 315888547]</data>
       <data key="d9">residential</data>
-      <data key="d17">['Rua Anastácia do Nascimento', 'Rua Ana Inácia do Nascimento']</data>
+      <data key="d17">['Rua Ana Inácia do Nascimento', 'Rua Anastácia do Nascimento']</data>
       <data key="d11">False</data>
       <data key="d13">False</data>
       <data key="d14">55.11884508812676</data>
@@ -51234,7 +51234,7 @@
     <edge source="3220159578" target="1760597930" id="0">
       <data key="d8">[356573640, 315888554]</data>
       <data key="d9">residential</data>
-      <data key="d17">['Rua Raul de Oliveira Pereira', 'Travessa Mercídio L. de Lima']</data>
+      <data key="d17">['Travessa Mercídio L. de Lima', 'Rua Raul de Oliveira Pereira']</data>
       <data key="d11">False</data>
       <data key="d13">[False, True]</data>
       <data key="d14">140.33553244763726</data>
@@ -51595,7 +51595,7 @@
     <edge source="3220310598" target="8385750880" id="0">
       <data key="d8">[356359395, 315903621]</data>
       <data key="d9">residential</data>
-      <data key="d17">['Praça Padre José Antônio', 'Rua Dondelfir Ribeiro Guedes']</data>
+      <data key="d17">['Rua Dondelfir Ribeiro Guedes', 'Praça Padre José Antônio']</data>
       <data key="d11">False</data>
       <data key="d13">False</data>
       <data key="d14">89.24190012291389</data>
@@ -51730,7 +51730,7 @@
     <edge source="3220310613" target="3220310614" id="0">
       <data key="d8">[315903624, 356362960]</data>
       <data key="d9">residential</data>
-      <data key="d17">['Rua Agenor José Marques', 'Rua Manoel C. Pereira']</data>
+      <data key="d17">['Rua Manoel C. Pereira', 'Rua Agenor José Marques']</data>
       <data key="d11">False</data>
       <data key="d13">False</data>
       <data key="d14">112.36689575182605</data>
@@ -52200,7 +52200,7 @@
     <edge source="3220630382" target="3616180772" id="0">
       <data key="d8">[356116203, 163909366]</data>
       <data key="d9">residential</data>
-      <data key="d17">['Rua Itabirito', 'Rua Antônio de Moura Carvalho']</data>
+      <data key="d17">['Rua Antônio de Moura Carvalho', 'Rua Itabirito']</data>
       <data key="d11">False</data>
       <data key="d13">False</data>
       <data key="d14">122.05552226956875</data>
@@ -52302,7 +52302,7 @@
     <edge source="3220630388" target="2986685770" id="0">
       <data key="d8">[140354754, 164861007]</data>
       <data key="d9">residential</data>
-      <data key="d17">['Rua José Bento das Chagas', 'Rua José Rodrigues de Souza']</data>
+      <data key="d17">['Rua José Rodrigues de Souza', 'Rua José Bento das Chagas']</data>
       <data key="d11">False</data>
       <data key="d13">[False, True]</data>
       <data key="d14">337.3261834325025</data>
@@ -52496,7 +52496,7 @@
     <edge source="3220632782" target="6816045966" id="0">
       <data key="d8">[478311249, 355790371]</data>
       <data key="d9">residential</data>
-      <data key="d17">['Fábio Augusto do Nascimento', 'Rua Afonso Santana']</data>
+      <data key="d17">['Rua Afonso Santana', 'Fábio Augusto do Nascimento']</data>
       <data key="d11">False</data>
       <data key="d13">False</data>
       <data key="d14">111.83601357714595</data>
@@ -54288,7 +54288,7 @@
     <edge source="3600587041" target="3600611786" id="0">
       <data key="d8">[354328250, 861299290, 666175310]</data>
       <data key="d9">tertiary</data>
-      <data key="d17">['Rua Imigrante Lucindo Taroco', 'Rua José Eugênio de Almeida']</data>
+      <data key="d17">['Rua José Eugênio de Almeida', 'Rua Imigrante Lucindo Taroco']</data>
       <data key="d12">SOE-405</data>
       <data key="d11">False</data>
       <data key="d13">[False, True]</data>
@@ -54346,7 +54346,7 @@
     <edge source="3600611786" target="3600587041" id="0">
       <data key="d8">[354328250, 861299290, 666175310]</data>
       <data key="d9">tertiary</data>
-      <data key="d17">['Rua Imigrante Lucindo Taroco', 'Rua José Eugênio de Almeida']</data>
+      <data key="d17">['Rua José Eugênio de Almeida', 'Rua Imigrante Lucindo Taroco']</data>
       <data key="d12">SOE-405</data>
       <data key="d11">False</data>
       <data key="d13">[False, True]</data>
@@ -55181,7 +55181,7 @@
     <edge source="3600851802" target="3600851798" id="0">
       <data key="d8">[354349081, 354349078]</data>
       <data key="d9">residential</data>
-      <data key="d17">['Rua dos Papagaios', 'Rua do Azulão']</data>
+      <data key="d17">['Rua do Azulão', 'Rua dos Papagaios']</data>
       <data key="d11">False</data>
       <data key="d13">True</data>
       <data key="d14">267.99841490605786</data>
@@ -57677,7 +57677,7 @@
     <edge source="3601079967" target="3602474511" id="0">
       <data key="d8">[354562513, 354562511]</data>
       <data key="d9">residential</data>
-      <data key="d17">['Rua Dezoito', 'Travessa Florença']</data>
+      <data key="d17">['Travessa Florença', 'Rua Dezoito']</data>
       <data key="d11">False</data>
       <data key="d13">True</data>
       <data key="d14">270.2972214933974</data>
@@ -57879,7 +57879,7 @@
     <edge source="3602438684" target="3602339008" id="0">
       <data key="d8">[354372492, 354372493]</data>
       <data key="d9">residential</data>
-      <data key="d17">['Rua Altivo Pio Teixeira', 'Rua Maria da Conceição Resende']</data>
+      <data key="d17">['Rua Maria da Conceição Resende', 'Rua Altivo Pio Teixeira']</data>
       <data key="d11">False</data>
       <data key="d13">True</data>
       <data key="d14">66.26348190941135</data>
@@ -58167,7 +58167,7 @@
     <edge source="3602453416" target="3602453417" id="1">
       <data key="d8">[354559578, 354559579]</data>
       <data key="d9">residential</data>
-      <data key="d17">['Rua Dezenove', 'Rua João Batista Resende']</data>
+      <data key="d17">['Rua João Batista Resende', 'Rua Dezenove']</data>
       <data key="d11">False</data>
       <data key="d13">False</data>
       <data key="d14">185.44980873329274</data>
@@ -58191,7 +58191,7 @@
     <edge source="3602453417" target="3602453416" id="1">
       <data key="d8">[354559578, 354559579]</data>
       <data key="d9">residential</data>
-      <data key="d17">['Rua Dezenove', 'Rua João Batista Resende']</data>
+      <data key="d17">['Rua João Batista Resende', 'Rua Dezenove']</data>
       <data key="d11">False</data>
       <data key="d13">True</data>
       <data key="d14">185.44980873329274</data>
@@ -58656,7 +58656,7 @@
     <edge source="3602474511" target="3601079967" id="0">
       <data key="d8">[354562513, 354562511]</data>
       <data key="d9">residential</data>
-      <data key="d17">['Rua Dezoito', 'Travessa Florença']</data>
+      <data key="d17">['Travessa Florença', 'Rua Dezoito']</data>
       <data key="d11">False</data>
       <data key="d13">False</data>
       <data key="d14">270.2972214933974</data>
@@ -61985,7 +61985,7 @@
       <data key="d8">[354631456, 354631457]</data>
       <data key="d9">residential</data>
       <data key="d10">1</data>
-      <data key="d17">['Rua João Davin', 'Rua Domingos Pio Teixeira']</data>
+      <data key="d17">['Rua Domingos Pio Teixeira', 'Rua João Davin']</data>
       <data key="d11">False</data>
       <data key="d13">False</data>
       <data key="d14">133.10280011591922</data>
@@ -61995,7 +61995,7 @@
       <data key="d8">[354631456, 163841829]</data>
       <data key="d9">residential</data>
       <data key="d10">1</data>
-      <data key="d17">['Rua Imigrante Marcos Davin', 'Rua Domingos Pio Teixeira']</data>
+      <data key="d17">['Rua Domingos Pio Teixeira', 'Rua Imigrante Marcos Davin']</data>
       <data key="d11">False</data>
       <data key="d13">True</data>
       <data key="d14">177.78716525547972</data>
@@ -62229,7 +62229,7 @@
     <edge source="3603191593" target="1755135858" id="0">
       <data key="d8">[139320716, 163841828]</data>
       <data key="d9">residential</data>
-      <data key="d17">['Rua Diadema', 'Rua Argemiro Fernando da Silva']</data>
+      <data key="d17">['Rua Argemiro Fernando da Silva', 'Rua Diadema']</data>
       <data key="d11">False</data>
       <data key="d13">[False, True]</data>
       <data key="d14">162.05635462276751</data>
@@ -62303,7 +62303,7 @@
     <edge source="3603195208" target="3603195211" id="0">
       <data key="d8">[354636377, 354636372, 354636374]</data>
       <data key="d9">residential</data>
-      <data key="d17">['Rua Doze', 'Rua Treze', 'Rua Quatorze']</data>
+      <data key="d17">['Rua Quatorze', 'Rua Doze', 'Rua Treze']</data>
       <data key="d11">False</data>
       <data key="d13">False</data>
       <data key="d14">227.23104020884807</data>
@@ -62328,7 +62328,7 @@
     <edge source="3603195211" target="3603195208" id="0">
       <data key="d8">[354636377, 354636372, 354636374]</data>
       <data key="d9">residential</data>
-      <data key="d17">['Rua Doze', 'Rua Treze', 'Rua Quatorze']</data>
+      <data key="d17">['Rua Quatorze', 'Rua Doze', 'Rua Treze']</data>
       <data key="d11">False</data>
       <data key="d13">True</data>
       <data key="d14">227.23104020884807</data>
@@ -63001,7 +63001,7 @@
     <edge source="3603242952" target="1764581483" id="0">
       <data key="d8">[139320400, 295426688]</data>
       <data key="d9">residential</data>
-      <data key="d17">['Rua Eduardo Diláscio', 'Rua Onze']</data>
+      <data key="d17">['Rua Onze', 'Rua Eduardo Diláscio']</data>
       <data key="d11">False</data>
       <data key="d13">False</data>
       <data key="d14">175.32537518269157</data>
@@ -63134,7 +63134,7 @@
     </edge>
     <edge source="3603299780" target="12397013091" id="0">
       <data key="d8">[1340189244, 164862205]</data>
-      <data key="d9">['residential', 'service']</data>
+      <data key="d9">['service', 'residential']</data>
       <data key="d17">Rua Eneida Sete Campos</data>
       <data key="d11">False</data>
       <data key="d13">False</data>
@@ -63302,7 +63302,7 @@
     <edge source="3603361018" target="5851515895" id="0">
       <data key="d8">[354654713, 619181305]</data>
       <data key="d9">residential</data>
-      <data key="d17">['Rua Antônio Pedro Trindade', 'Rua Antônio Pedro da Trindade']</data>
+      <data key="d17">['Rua Antônio Pedro da Trindade', 'Rua Antônio Pedro Trindade']</data>
       <data key="d11">False</data>
       <data key="d13">[False, True]</data>
       <data key="d14">1142.9576475245237</data>
@@ -63355,7 +63355,7 @@
     <edge source="3603361029" target="1763813669" id="0">
       <data key="d8">[321904538, 164775687]</data>
       <data key="d9">residential</data>
-      <data key="d17">['Rua das Amendoeiras', 'Rua Rio Madeira']</data>
+      <data key="d17">['Rua Rio Madeira', 'Rua das Amendoeiras']</data>
       <data key="d11">False</data>
       <data key="d13">[False, True]</data>
       <data key="d14">343.9650740856639</data>
@@ -65816,7 +65816,7 @@
     <edge source="3611082631" target="1752056139" id="1">
       <data key="d8">[191317659, 355514286]</data>
       <data key="d9">residential</data>
-      <data key="d17">['Rua Vereador Antônio F. Gonçalves', 'Rua Djalma Assis']</data>
+      <data key="d17">['Rua Djalma Assis', 'Rua Vereador Antônio F. Gonçalves']</data>
       <data key="d11">False</data>
       <data key="d13">False</data>
       <data key="d14">201.9818786206029</data>
@@ -65953,7 +65953,7 @@
     </edge>
     <edge source="3611104712" target="7861918939" id="0">
       <data key="d8">[355524144, 355524143]</data>
-      <data key="d9">['residential', 'unclassified']</data>
+      <data key="d9">['unclassified', 'residential']</data>
       <data key="d17">Rua São João Del Rei</data>
       <data key="d11">False</data>
       <data key="d13">False</data>
@@ -65962,7 +65962,7 @@
     </edge>
     <edge source="3611104712" target="9688074873" id="0">
       <data key="d8">[842748231, 355524143]</data>
-      <data key="d9">['residential', 'service']</data>
+      <data key="d9">['service', 'residential']</data>
       <data key="d17">Rua São João Del Rei</data>
       <data key="d11">False</data>
       <data key="d13">True</data>
@@ -66318,7 +66318,7 @@
     <edge source="3611153813" target="3611153816" id="0">
       <data key="d8">[355522299, 355522300, 355522301]</data>
       <data key="d9">residential</data>
-      <data key="d17">['Rua Um', 'Rua Três', 'Rua Dois']</data>
+      <data key="d17">['Rua Um', 'Rua Dois', 'Rua Três']</data>
       <data key="d11">False</data>
       <data key="d13">False</data>
       <data key="d14">284.4088191064633</data>
@@ -66344,7 +66344,7 @@
     <edge source="3611153816" target="3611153813" id="0">
       <data key="d8">[355522299, 355522300, 355522301]</data>
       <data key="d9">residential</data>
-      <data key="d17">['Rua Um', 'Rua Três', 'Rua Dois']</data>
+      <data key="d17">['Rua Um', 'Rua Dois', 'Rua Três']</data>
       <data key="d11">False</data>
       <data key="d13">True</data>
       <data key="d14">284.4088191064633</data>
@@ -68192,7 +68192,7 @@
     <edge source="3612786099" target="3612842123" id="0">
       <data key="d8">[667025700, 139320318]</data>
       <data key="d9">residential</data>
-      <data key="d17">['Rua Vereador Vicente Cantelmo', 'Rua Ubá']</data>
+      <data key="d17">['Rua Ubá', 'Rua Vereador Vicente Cantelmo']</data>
       <data key="d11">False</data>
       <data key="d13">False</data>
       <data key="d14">207.15938244631252</data>
@@ -68267,7 +68267,7 @@
     <edge source="3612842122" target="1752056109" id="0">
       <data key="d8">[163537442, 667025709]</data>
       <data key="d9">residential</data>
-      <data key="d17">['Rua Vereador Vicente Cantelmo', 'Rua Frederico Ozanan']</data>
+      <data key="d17">['Rua Frederico Ozanan', 'Rua Vereador Vicente Cantelmo']</data>
       <data key="d11">False</data>
       <data key="d13">[False, True]</data>
       <data key="d14">184.86013491628478</data>
@@ -68328,7 +68328,7 @@
     <edge source="3612842123" target="3612786099" id="0">
       <data key="d8">[667025700, 139320318]</data>
       <data key="d9">residential</data>
-      <data key="d17">['Rua Vereador Vicente Cantelmo', 'Rua Ubá']</data>
+      <data key="d17">['Rua Ubá', 'Rua Vereador Vicente Cantelmo']</data>
       <data key="d11">False</data>
       <data key="d13">True</data>
       <data key="d14">207.15938244631255</data>
@@ -68728,7 +68728,7 @@
     <edge source="3613124692" target="8554961304" id="0">
       <data key="d8">[355774632, 861037196]</data>
       <data key="d9">residential</data>
-      <data key="d17">['Rua Xavantes', 'Rua Timbiras']</data>
+      <data key="d17">['Rua Timbiras', 'Rua Xavantes']</data>
       <data key="d11">False</data>
       <data key="d13">False</data>
       <data key="d14">118.66144138104127</data>
@@ -70212,7 +70212,7 @@
     <edge source="3615050072" target="3615149776" id="0">
       <data key="d8">[356033822, 356033823]</data>
       <data key="d9">residential</data>
-      <data key="d17">['Rua Dezesseis', 'Rua 16']</data>
+      <data key="d17">['Rua 16', 'Rua Dezesseis']</data>
       <data key="d11">False</data>
       <data key="d13">[False, True]</data>
       <data key="d14">61.16285418660911</data>
@@ -70832,7 +70832,7 @@
     <edge source="3615149769" target="3615149770" id="1">
       <data key="d8">[356033820, 356033821, 356033822]</data>
       <data key="d9">residential</data>
-      <data key="d17">['Rua Dezesseis', 'Rua Doze', 'Rua Quatorze']</data>
+      <data key="d17">['Rua Quatorze', 'Rua Doze', 'Rua Dezesseis']</data>
       <data key="d11">False</data>
       <data key="d13">True</data>
       <data key="d14">301.92688459003165</data>
@@ -70865,7 +70865,7 @@
     <edge source="3615149770" target="3615149769" id="1">
       <data key="d8">[356033820, 356033821, 356033822]</data>
       <data key="d9">residential</data>
-      <data key="d17">['Rua Dezesseis', 'Rua Doze', 'Rua Quatorze']</data>
+      <data key="d17">['Rua Quatorze', 'Rua Doze', 'Rua Dezesseis']</data>
       <data key="d11">False</data>
       <data key="d13">False</data>
       <data key="d14">301.92688459003165</data>
@@ -70908,7 +70908,7 @@
     <edge source="3615149776" target="3615050072" id="0">
       <data key="d8">[356033822, 356033823]</data>
       <data key="d9">residential</data>
-      <data key="d17">['Rua Dezesseis', 'Rua 16']</data>
+      <data key="d17">['Rua 16', 'Rua Dezesseis']</data>
       <data key="d11">False</data>
       <data key="d13">[False, True]</data>
       <data key="d14">61.16285418660911</data>
@@ -72421,7 +72421,7 @@
     <edge source="3616180772" target="3220630382" id="0">
       <data key="d8">[356116203, 163909366]</data>
       <data key="d9">residential</data>
-      <data key="d17">['Rua Itabirito', 'Rua Antônio de Moura Carvalho']</data>
+      <data key="d17">['Rua Antônio de Moura Carvalho', 'Rua Itabirito']</data>
       <data key="d11">False</data>
       <data key="d13">True</data>
       <data key="d14">122.05552226956877</data>
@@ -73890,7 +73890,7 @@
     <edge source="3618025111" target="3618126060" id="0">
       <data key="d8">[356350912, 164861031]</data>
       <data key="d9">residential</data>
-      <data key="d17">['Rua Expedito Martins dos Santos', 'Rua Realeza']</data>
+      <data key="d17">['Rua Realeza', 'Rua Expedito Martins dos Santos']</data>
       <data key="d11">False</data>
       <data key="d13">False</data>
       <data key="d14">25.288358732491567</data>
@@ -74295,7 +74295,7 @@
     <edge source="3618126060" target="3618025111" id="0">
       <data key="d8">[356350912, 164861031]</data>
       <data key="d9">residential</data>
-      <data key="d17">['Rua Expedito Martins dos Santos', 'Rua Realeza']</data>
+      <data key="d17">['Rua Realeza', 'Rua Expedito Martins dos Santos']</data>
       <data key="d11">False</data>
       <data key="d13">True</data>
       <data key="d14">25.28835873249157</data>
@@ -74354,7 +74354,7 @@
     </edge>
     <edge source="3618163945" target="3618206202" id="0">
       <data key="d8">[356359393, 727314135]</data>
-      <data key="d9">['residential', 'unclassified']</data>
+      <data key="d9">['unclassified', 'residential']</data>
       <data key="d11">False</data>
       <data key="d13">True</data>
       <data key="d14">282.6909106526176</data>
@@ -74589,7 +74589,7 @@
     </edge>
     <edge source="3618206202" target="3618163945" id="0">
       <data key="d8">[356359393, 727314135]</data>
-      <data key="d9">['residential', 'unclassified']</data>
+      <data key="d9">['unclassified', 'residential']</data>
       <data key="d17">Rua José Cândido Gouveia</data>
       <data key="d11">False</data>
       <data key="d13">False</data>
@@ -74732,7 +74732,7 @@
     <edge source="3618232839" target="7831241050" id="0">
       <data key="d8">[356573641, 164863710]</data>
       <data key="d9">residential</data>
-      <data key="d17">['Rua José Izildro Calcavara', 'Rua Orondino Macedo']</data>
+      <data key="d17">['Rua Orondino Macedo', 'Rua José Izildro Calcavara']</data>
       <data key="d11">False</data>
       <data key="d13">False</data>
       <data key="d14">126.44115255585517</data>
@@ -74839,7 +74839,7 @@
     <edge source="3618256728" target="1527527591" id="0">
       <data key="d8">[356364792, 683994213]</data>
       <data key="d9">residential</data>
-      <data key="d17">['Rua Paulo Severino', 'Rua Geraldo Batista Alves']</data>
+      <data key="d17">['Rua Geraldo Batista Alves', 'Rua Paulo Severino']</data>
       <data key="d11">False</data>
       <data key="d13">[False, True]</data>
       <data key="d14">188.9412490518128</data>
@@ -75266,8 +75266,8 @@
     </edge>
     <edge source="3619788067" target="3619925154" id="0">
       <data key="d8">[356587080, 315882460]</data>
-      <data key="d9">['residential', 'unclassified']</data>
-      <data key="d17">['Estrada Real', 'Rua José Alves de Abreu']</data>
+      <data key="d9">['unclassified', 'residential']</data>
+      <data key="d17">['Rua José Alves de Abreu', 'Estrada Real']</data>
       <data key="d11">False</data>
       <data key="d13">[False, True]</data>
       <data key="d14">510.5919244380766</data>
@@ -75396,8 +75396,8 @@
     </edge>
     <edge source="3619925154" target="3619788067" id="0">
       <data key="d8">[356587080, 315882460]</data>
-      <data key="d9">['residential', 'unclassified']</data>
-      <data key="d17">['Estrada Real', 'Rua José Alves de Abreu']</data>
+      <data key="d9">['unclassified', 'residential']</data>
+      <data key="d17">['Rua José Alves de Abreu', 'Estrada Real']</data>
       <data key="d11">False</data>
       <data key="d13">[False, True]</data>
       <data key="d14">510.59192443807655</data>
@@ -75547,7 +75547,7 @@
     <edge source="3620515958" target="2989674507" id="0">
       <data key="d8">[163904386, 354881797]</data>
       <data key="d9">residential</data>
-      <data key="d17">['Rua Anália Lanceti Randi', 'Rua das Margaridas']</data>
+      <data key="d17">['Rua das Margaridas', 'Rua Anália Lanceti Randi']</data>
       <data key="d11">False</data>
       <data key="d13">False</data>
       <data key="d14">167.2172991036515</data>
@@ -75980,7 +75980,7 @@
     </edge>
     <edge source="3620551173" target="7861918812" id="0">
       <data key="d8">[356641821, 842748215]</data>
-      <data key="d9">['residential', 'unclassified']</data>
+      <data key="d9">['unclassified', 'residential']</data>
       <data key="d17">Rua Vicente Cirilo da Silva</data>
       <data key="d11">False</data>
       <data key="d13">[False, True]</data>
@@ -77430,7 +77430,7 @@
     </edge>
     <edge source="4715429840" target="8337627237" id="0">
       <data key="d8">[896978216, 478311243]</data>
-      <data key="d9">['residential', 'unclassified']</data>
+      <data key="d9">['unclassified', 'residential']</data>
       <data key="d11">False</data>
       <data key="d13">True</data>
       <data key="d14">95.8038101460979</data>
@@ -78332,7 +78332,7 @@
     <edge source="5592415979" target="6501315582" id="0">
       <data key="d8">[355774632, 585156479]</data>
       <data key="d9">residential</data>
-      <data key="d17">['Rua Carijós', 'Rua Timbiras']</data>
+      <data key="d17">['Rua Timbiras', 'Rua Carijós']</data>
       <data key="d11">False</data>
       <data key="d13">[False, True]</data>
       <data key="d14">135.16022241007244</data>
@@ -78357,7 +78357,7 @@
     <edge source="5851515895" target="3603361018" id="0">
       <data key="d8">[619181305, 354654713]</data>
       <data key="d9">residential</data>
-      <data key="d17">['Rua Antônio Pedro Trindade', 'Rua Antônio Pedro da Trindade']</data>
+      <data key="d17">['Rua Antônio Pedro da Trindade', 'Rua Antônio Pedro Trindade']</data>
       <data key="d11">False</data>
       <data key="d13">[False, True]</data>
       <data key="d14">1142.9576475245237</data>
@@ -80898,7 +80898,7 @@
     <edge source="6501315582" target="5592415979" id="0">
       <data key="d8">[355774632, 585156479]</data>
       <data key="d9">residential</data>
-      <data key="d17">['Rua Carijós', 'Rua Timbiras']</data>
+      <data key="d17">['Rua Timbiras', 'Rua Carijós']</data>
       <data key="d11">False</data>
       <data key="d13">[False, True]</data>
       <data key="d14">135.16022241007244</data>
@@ -81266,7 +81266,7 @@
     </edge>
     <edge source="6816045697" target="6816045697" id="0">
       <data key="d8">[354587299, 727314076]</data>
-      <data key="d9">['residential', 'service']</data>
+      <data key="d9">['service', 'residential']</data>
       <data key="d17">Estrada para Sítio Beira Rio</data>
       <data key="d11">False</data>
       <data key="d13">False</data>
@@ -81276,7 +81276,7 @@
     </edge>
     <edge source="6816045697" target="6816045697" id="1">
       <data key="d8">[354587299, 727314076]</data>
-      <data key="d9">['residential', 'service']</data>
+      <data key="d9">['service', 'residential']</data>
       <data key="d21">alley</data>
       <data key="d11">False</data>
       <data key="d13">True</data>
@@ -81852,7 +81852,7 @@
     <edge source="6816045966" target="3220632782" id="0">
       <data key="d8">[478311249, 355790371]</data>
       <data key="d9">residential</data>
-      <data key="d17">['Fábio Augusto do Nascimento', 'Rua Afonso Santana']</data>
+      <data key="d17">['Rua Afonso Santana', 'Fábio Augusto do Nascimento']</data>
       <data key="d11">False</data>
       <data key="d13">True</data>
       <data key="d14">111.83601357714595</data>
@@ -82038,7 +82038,7 @@
     <edge source="7803560305" target="1763813528" id="0">
       <data key="d8">[164775672, 320066907]</data>
       <data key="d9">residential</data>
-      <data key="d17">['Rua B M', 'Rua Joaquim de Santana']</data>
+      <data key="d17">['Rua Joaquim de Santana', 'Rua B M']</data>
       <data key="d11">False</data>
       <data key="d13">False</data>
       <data key="d14">51.751065087703864</data>
@@ -82228,7 +82228,7 @@
     <edge source="7831175867" target="1764782992" id="0">
       <data key="d8">[164879964, 355748645]</data>
       <data key="d9">residential</data>
-      <data key="d17">['Rua Ana Maria de Souza', 'Rua Geraldo Augusto de Carvalho']</data>
+      <data key="d17">['Rua Geraldo Augusto de Carvalho', 'Rua Ana Maria de Souza']</data>
       <data key="d11">False</data>
       <data key="d13">False</data>
       <data key="d14">70.49968129141</data>
@@ -83200,7 +83200,7 @@
     </edge>
     <edge source="7861918812" target="3620551173" id="0">
       <data key="d8">[356641821, 842748215]</data>
-      <data key="d9">['residential', 'unclassified']</data>
+      <data key="d9">['unclassified', 'residential']</data>
       <data key="d11">False</data>
       <data key="d13">[False, True]</data>
       <data key="d14">786.942351490674</data>
@@ -83309,7 +83309,7 @@
     </edge>
     <edge source="7861918939" target="3611104712" id="0">
       <data key="d8">[355524144, 355524143]</data>
-      <data key="d9">['residential', 'unclassified']</data>
+      <data key="d9">['unclassified', 'residential']</data>
       <data key="d11">False</data>
       <data key="d13">True</data>
       <data key="d14">120.85110325091979</data>
@@ -84291,7 +84291,7 @@
     <edge source="8086927059" target="3611226740" id="0">
       <data key="d8">[314833242, 35014740]</data>
       <data key="d9">tertiary</data>
-      <data key="d17">['Rua Doutor Basílio de Magalhães', 'Avenida Nossa Senhora do Pilar']</data>
+      <data key="d17">['Avenida Nossa Senhora do Pilar', 'Rua Doutor Basílio de Magalhães']</data>
       <data key="d11">True</data>
       <data key="d13">False</data>
       <data key="d14">54.18414274673138</data>
@@ -85402,7 +85402,7 @@
     </edge>
     <edge source="8337627237" target="4715429840" id="0">
       <data key="d8">[896978216, 478311243]</data>
-      <data key="d9">['residential', 'unclassified']</data>
+      <data key="d9">['unclassified', 'residential']</data>
       <data key="d11">False</data>
       <data key="d13">False</data>
       <data key="d14">95.8038101460979</data>
@@ -85886,7 +85886,7 @@
     <edge source="8385750880" target="3220310598" id="0">
       <data key="d8">[356359395, 315903621]</data>
       <data key="d9">residential</data>
-      <data key="d17">['Praça Padre José Antônio', 'Rua Dondelfir Ribeiro Guedes']</data>
+      <data key="d17">['Rua Dondelfir Ribeiro Guedes', 'Praça Padre José Antônio']</data>
       <data key="d11">False</data>
       <data key="d13">True</data>
       <data key="d14">89.24190012291389</data>
@@ -86136,7 +86136,7 @@
     <edge source="8554961304" target="3613124692" id="0">
       <data key="d8">[355774632, 861037196]</data>
       <data key="d9">residential</data>
-      <data key="d17">['Rua Xavantes', 'Rua Timbiras']</data>
+      <data key="d17">['Rua Timbiras', 'Rua Xavantes']</data>
       <data key="d11">False</data>
       <data key="d13">True</data>
       <data key="d14">118.66144138104127</data>
@@ -86530,7 +86530,7 @@
     <edge source="8995969546" target="3109757376" id="0">
       <data key="d8">[306145729, 355777381]</data>
       <data key="d9">residential</data>
-      <data key="d17">['Rua Lauro Mazzoni', 'Rua Alírio Silva']</data>
+      <data key="d17">['Rua Alírio Silva', 'Rua Lauro Mazzoni']</data>
       <data key="d11">False</data>
       <data key="d13">True</data>
       <data key="d14">70.54148316095348</data>
@@ -87281,7 +87281,7 @@
     </edge>
     <edge source="9688074873" target="3611104712" id="0">
       <data key="d8">[355524143, 842748231]</data>
-      <data key="d9">['residential', 'service']</data>
+      <data key="d9">['service', 'residential']</data>
       <data key="d11">False</data>
       <data key="d13">False</data>
       <data key="d14">817.4091600354401</data>
@@ -87964,7 +87964,7 @@
     <edge source="12115676021" target="2297162257" id="0">
       <data key="d8">[164862211, 164862190]</data>
       <data key="d9">residential</data>
-      <data key="d17">['Rua Alberto Magalhães', 'Rua Joaquim Portugal']</data>
+      <data key="d17">['Rua Joaquim Portugal', 'Rua Alberto Magalhães']</data>
       <data key="d11">False</data>
       <data key="d13">[False, True]</data>
       <data key="d14">50.54430001935188</data>
@@ -88067,7 +88067,7 @@
     </edge>
     <edge source="12397013091" target="3603299780" id="0">
       <data key="d8">[1340189244, 164862205]</data>
-      <data key="d9">['residential', 'service']</data>
+      <data key="d9">['service', 'residential']</data>
       <data key="d21">driveway</data>
       <data key="d11">False</data>
       <data key="d13">True</data>
@@ -89963,7 +89963,7 @@
       <data key="d14">104.78306017513286</data>
       <data key="d15">LINESTRING (-44.2372786 -21.126595, -44.2367104 -21.126646, -44.2366768 -21.126641, -44.236654 -21.126616, -44.2365789 -21.1263596, -44.2365401 -21.126352, -44.2364958 -21.1263621)</data>
     </edge>
-    <data key="d0">2026-11-17 09:11:15</data>
+    <data key="d0">2026-11-19 10:29:57</data>
     <data key="d1">OSMnx 2.1.1</data>
     <data key="d2">epsg:4326</data>
     <data key="d3">True</data>

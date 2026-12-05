@@ -53,3 +53,36 @@ cobrir as vias.
 
 Para gerar, por exemplo, uma rede para caminhada ou bicicleta, altere
 `TIPO_REDE` no script para `"walk"` ou `"bike"`.
+
+## Analisar robustez da rede dirigida
+
+Com o grafo GraphML já gerado, execute:
+
+```bash
+python3 analise_robustez.py
+```
+
+O script acompanha a eficiência global dirigida após remoções progressivas
+de interseções: em ordem aleatória (20 repetições) e em ordem decrescente de
+degree, betweenness e closeness. A distância padrão usa o comprimento `length`
+das vias em metros. No início de `analise_robustez.py`, podem ser ajustados o
+número de repetições aleatórias, a semente, a frequência dos pontos avaliados
+e o atributo de distância (`None` considera cada trecho como uma unidade).
+Os resultados são salvos em `resultados/robustez_direcionada.csv` e
+`resultados/robustez_direcionada.png`. O arquivo
+`resultados/tempos_execucao.csv` registra os tempos por estratégia e repetição;
+o terminal também mostra a duração de cada etapa e o tempo total. No grafo dirigido, a closeness padrão
+usa distâncias que chegam a cada nó; a eficiência global considera pares
+ordenados e atribui contribuição zero a pares sem caminho dirigido.
+
+Para visualizar as interseções coloridas pela ordem de importância das três
+estratégias direcionadas, execute `python3 mapa_importancia_nos.py` após a análise.
+O script salva um mapa por estratégia em `resultados/mapas_importancia/`.
+Vermelho indica nós removidos primeiro (maior prioridade no critério) e azul
+indica nós removidos mais tarde. A escala representa a posição no ranking,
+não o valor numérico da centralidade.
+
+Para colorir os trechos de rua segundo a importância dos nós em suas
+extremidades, execute `python3 mapa_importancia_arestas.py`. Cada trecho herda
+a prioridade do extremo que aparece primeiro no ranking. Os três mapas são
+salvos em `resultados/mapas_importancia_arestas/`.
