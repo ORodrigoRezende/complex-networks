@@ -1,0 +1,2007 @@
+{
+ "Acesso Tijuco, BR265": {
+  "tipo": "nomeado",
+  "canonico": "Acesso Tijuco, BR265"
+ },
+ "Aeroporto de SJDR": {
+  "tipo": "nomeado",
+  "canonico": "Aeroporto de SJDR"
+ },
+ "Aureliano Pimentel": {
+  "tipo": "nomeado",
+  "canonico": "Aureliano Pimentel"
+ },
+ "Av. Antonina De Almeida Neves, 236": {
+  "tipo": "endereco",
+  "rua": "Rua Antonina de Almeida Neves",
+  "numero": "236",
+  "rua_no_grafo": true,
+  "canonico": "Rua Antonina de Almeida Neves, 236"
+ },
+ "Av. Antonina De Almeida Neves, 30": {
+  "tipo": "endereco",
+  "rua": "Rua Antonina de Almeida Neves",
+  "numero": "30",
+  "rua_no_grafo": true,
+  "canonico": "Rua Antonina de Almeida Neves, 30"
+ },
+ "Av. Antonina De Almeida Neves, 410": {
+  "tipo": "endereco",
+  "rua": "Rua Antonina de Almeida Neves",
+  "numero": "410",
+  "rua_no_grafo": true,
+  "canonico": "Rua Antonina de Almeida Neves, 410"
+ },
+ "Av. Antonina De Almeida Neves, 515": {
+  "tipo": "endereco",
+  "rua": "Rua Antonina de Almeida Neves",
+  "numero": "515",
+  "rua_no_grafo": true,
+  "canonico": "Rua Antonina de Almeida Neves, 515"
+ },
+ "Av. Antonina De Almeida Neves, 590": {
+  "tipo": "endereco",
+  "rua": "Rua Antonina de Almeida Neves",
+  "numero": "590",
+  "rua_no_grafo": true,
+  "canonico": "Rua Antonina de Almeida Neves, 590"
+ },
+ "Av. Antonina De Almeida Neves, 592": {
+  "tipo": "endereco",
+  "rua": "Rua Antonina de Almeida Neves",
+  "numero": "592",
+  "rua_no_grafo": true,
+  "canonico": "Rua Antonina de Almeida Neves, 592"
+ },
+ "Av. Antonina De Almeida Neves, 741": {
+  "tipo": "endereco",
+  "rua": "Rua Antonina de Almeida Neves",
+  "numero": "741",
+  "rua_no_grafo": true,
+  "canonico": "Rua Antonina de Almeida Neves, 741"
+ },
+ "Av. Antonina De Almeida Neves, 777": {
+  "tipo": "endereco",
+  "rua": "Rua Antonina de Almeida Neves",
+  "numero": "777",
+  "rua_no_grafo": true,
+  "canonico": "Rua Antonina de Almeida Neves, 777"
+ },
+ "Av. Antonina De Almeida Neves, 890": {
+  "tipo": "endereco",
+  "rua": "Rua Antonina de Almeida Neves",
+  "numero": "890",
+  "rua_no_grafo": true,
+  "canonico": "Rua Antonina de Almeida Neves, 890"
+ },
+ "Av. Antonina De Almeida Neves, 941": {
+  "tipo": "endereco",
+  "rua": "Rua Antonina de Almeida Neves",
+  "numero": "941",
+  "rua_no_grafo": true,
+  "canonico": "Rua Antonina de Almeida Neves, 941"
+ },
+ "Av. Antonina De Almeida Neves, 95": {
+  "tipo": "endereco",
+  "rua": "Rua Antonina de Almeida Neves",
+  "numero": "95",
+  "rua_no_grafo": true,
+  "canonico": "Rua Antonina de Almeida Neves, 95"
+ },
+ "Av. Domingos Pinto Camarano, 130": {
+  "tipo": "endereco",
+  "rua": "Avenida Domingos Pinto Camarano",
+  "numero": "130",
+  "rua_no_grafo": true,
+  "canonico": "Avenida Domingos Pinto Camarano, 130"
+ },
+ "Av. Domingos Pinto Camarano, 377": {
+  "tipo": "endereco",
+  "rua": "Avenida Domingos Pinto Camarano",
+  "numero": "377",
+  "rua_no_grafo": true,
+  "canonico": "Avenida Domingos Pinto Camarano, 377"
+ },
+ "Av. Dr. José Caetano de Carvalho, 755": {
+  "tipo": "endereco",
+  "rua": "Avenida Doutor José Caetano de Carvalho",
+  "numero": "755",
+  "rua_no_grafo": true,
+  "canonico": "Avenida Doutor José Caetano de Carvalho, 755"
+ },
+ "Av. Gen. Osório, 560": {
+  "tipo": "endereco",
+  "rua": "Avenida General Osório",
+  "numero": "560",
+  "rua_no_grafo": true,
+  "canonico": "Avenida General Osório, 560"
+ },
+ "Av. Gen. Osório, 571": {
+  "tipo": "endereco",
+  "rua": "Avenida General Osório",
+  "numero": "571",
+  "rua_no_grafo": true,
+  "canonico": "Avenida General Osório, 571"
+ },
+ "Av. Gen. Osório, 717": {
+  "tipo": "endereco",
+  "rua": "Avenida General Osório",
+  "numero": "717",
+  "rua_no_grafo": true,
+  "canonico": "Avenida General Osório, 717"
+ },
+ "Av. Gen. Osório, 736": {
+  "tipo": "endereco",
+  "rua": "Avenida General Osório",
+  "numero": "736",
+  "rua_no_grafo": true,
+  "canonico": "Avenida General Osório, 736"
+ },
+ "Av. Josué de Queiros, 1093": {
+  "tipo": "endereco",
+  "rua": "Avenida Josué de Queiroz",
+  "numero": "1093",
+  "rua_no_grafo": true,
+  "canonico": "Avenida Josué de Queiroz, 1093"
+ },
+ "Av. Josué de Queiros, 1094": {
+  "tipo": "endereco",
+  "rua": "Avenida Josué de Queiroz",
+  "numero": "1094",
+  "rua_no_grafo": true,
+  "canonico": "Avenida Josué de Queiroz, 1094"
+ },
+ "Av. Josué de Queiros, 12": {
+  "tipo": "endereco",
+  "rua": "Avenida Josué de Queiroz",
+  "numero": "12",
+  "rua_no_grafo": true,
+  "canonico": "Avenida Josué de Queiroz, 12"
+ },
+ "Av. Josué de Queiros, 1381": {
+  "tipo": "endereco",
+  "rua": "Avenida Josué de Queiroz",
+  "numero": "1381",
+  "rua_no_grafo": true,
+  "canonico": "Avenida Josué de Queiroz, 1381"
+ },
+ "Av. Josué de Queiros, 1396": {
+  "tipo": "endereco",
+  "rua": "Avenida Josué de Queiroz",
+  "numero": "1396",
+  "rua_no_grafo": true,
+  "canonico": "Avenida Josué de Queiroz, 1396"
+ },
+ "Av. Josué de Queiros, 189": {
+  "tipo": "endereco",
+  "rua": "Avenida Josué de Queiroz",
+  "numero": "189",
+  "rua_no_grafo": true,
+  "canonico": "Avenida Josué de Queiroz, 189"
+ },
+ "Av. Josué de Queiros, 1958": {
+  "tipo": "endereco",
+  "rua": "Avenida Josué de Queiroz",
+  "numero": "1958",
+  "rua_no_grafo": true,
+  "canonico": "Avenida Josué de Queiroz, 1958"
+ },
+ "Av. Josué de Queiros, 200": {
+  "tipo": "endereco",
+  "rua": "Avenida Josué de Queiroz",
+  "numero": "200",
+  "rua_no_grafo": true,
+  "canonico": "Avenida Josué de Queiroz, 200"
+ },
+ "Av. Josué de Queiros, 2674": {
+  "tipo": "endereco",
+  "rua": "Avenida Josué de Queiroz",
+  "numero": "2674",
+  "rua_no_grafo": true,
+  "canonico": "Avenida Josué de Queiroz, 2674"
+ },
+ "Av. Josué de Queiros, 2841": {
+  "tipo": "endereco",
+  "rua": "Avenida Josué de Queiroz",
+  "numero": "2841",
+  "rua_no_grafo": true,
+  "canonico": "Avenida Josué de Queiroz, 2841"
+ },
+ "Av. Josué de Queiros, 3288": {
+  "tipo": "endereco",
+  "rua": "Avenida Josué de Queiroz",
+  "numero": "3288",
+  "rua_no_grafo": true,
+  "canonico": "Avenida Josué de Queiroz, 3288"
+ },
+ "Av. Josué de Queiros, 3688": {
+  "tipo": "endereco",
+  "rua": "Avenida Josué de Queiroz",
+  "numero": "3688",
+  "rua_no_grafo": true,
+  "canonico": "Avenida Josué de Queiroz, 3688"
+ },
+ "Av. Josué de Queiros, 395": {
+  "tipo": "endereco",
+  "rua": "Avenida Josué de Queiroz",
+  "numero": "395",
+  "rua_no_grafo": true,
+  "canonico": "Avenida Josué de Queiroz, 395"
+ },
+ "Av. Josué de Queiros, 417": {
+  "tipo": "endereco",
+  "rua": "Avenida Josué de Queiroz",
+  "numero": "417",
+  "rua_no_grafo": true,
+  "canonico": "Avenida Josué de Queiroz, 417"
+ },
+ "Av. Josué de Queiros, 434": {
+  "tipo": "endereco",
+  "rua": "Avenida Josué de Queiroz",
+  "numero": "434",
+  "rua_no_grafo": true,
+  "canonico": "Avenida Josué de Queiroz, 434"
+ },
+ "Av. Josué de Queiros, 671": {
+  "tipo": "endereco",
+  "rua": "Avenida Josué de Queiroz",
+  "numero": "671",
+  "rua_no_grafo": true,
+  "canonico": "Avenida Josué de Queiroz, 671"
+ },
+ "Av. Josué de Queiros, 681": {
+  "tipo": "endereco",
+  "rua": "Avenida Josué de Queiroz",
+  "numero": "681",
+  "rua_no_grafo": true,
+  "canonico": "Avenida Josué de Queiroz, 681"
+ },
+ "Av. Josué de Queiros, 699": {
+  "tipo": "endereco",
+  "rua": "Avenida Josué de Queiroz",
+  "numero": "699",
+  "rua_no_grafo": true,
+  "canonico": "Avenida Josué de Queiroz, 699"
+ },
+ "Av. Josué de Queiros, 870": {
+  "tipo": "endereco",
+  "rua": "Avenida Josué de Queiroz",
+  "numero": "870",
+  "rua_no_grafo": true,
+  "canonico": "Avenida Josué de Queiroz, 870"
+ },
+ "Av. Josué de Queiros, 879": {
+  "tipo": "endereco",
+  "rua": "Avenida Josué de Queiroz",
+  "numero": "879",
+  "rua_no_grafo": true,
+  "canonico": "Avenida Josué de Queiroz, 879"
+ },
+ "Av. Leite de Castro, 1092": {
+  "tipo": "endereco",
+  "rua": "Avenida Leite de Castro",
+  "numero": "1092",
+  "rua_no_grafo": true,
+  "canonico": "Avenida Leite de Castro, 1092"
+ },
+ "Av. Leite de Castro, 1195": {
+  "tipo": "endereco",
+  "rua": "Avenida Leite de Castro",
+  "numero": "1195",
+  "rua_no_grafo": true,
+  "canonico": "Avenida Leite de Castro, 1195"
+ },
+ "Av. Leite de Castro, 125": {
+  "tipo": "endereco",
+  "rua": "Avenida Leite de Castro",
+  "numero": "125",
+  "rua_no_grafo": true,
+  "canonico": "Avenida Leite de Castro, 125"
+ },
+ "Av. Leite de Castro, 1322": {
+  "tipo": "endereco",
+  "rua": "Avenida Leite de Castro",
+  "numero": "1322",
+  "rua_no_grafo": true,
+  "canonico": "Avenida Leite de Castro, 1322"
+ },
+ "Av. Leite de Castro, 1380": {
+  "tipo": "endereco",
+  "rua": "Avenida Leite de Castro",
+  "numero": "1380",
+  "rua_no_grafo": true,
+  "canonico": "Avenida Leite de Castro, 1380"
+ },
+ "Av. Leite de Castro, 1495": {
+  "tipo": "endereco",
+  "rua": "Avenida Leite de Castro",
+  "numero": "1495",
+  "rua_no_grafo": true,
+  "canonico": "Avenida Leite de Castro, 1495"
+ },
+ "Av. Leite de Castro, 2254": {
+  "tipo": "endereco",
+  "rua": "Avenida Leite de Castro",
+  "numero": "2254",
+  "rua_no_grafo": true,
+  "canonico": "Avenida Leite de Castro, 2254"
+ },
+ "Av. Leite de Castro, 250": {
+  "tipo": "endereco",
+  "rua": "Avenida Leite de Castro",
+  "numero": "250",
+  "rua_no_grafo": true,
+  "canonico": "Avenida Leite de Castro, 250"
+ },
+ "Av. Leite de Castro, 571": {
+  "tipo": "endereco",
+  "rua": "Avenida Leite de Castro",
+  "numero": "571",
+  "rua_no_grafo": true,
+  "canonico": "Avenida Leite de Castro, 571"
+ },
+ "Av. Leite de Castro, 708": {
+  "tipo": "endereco",
+  "rua": "Avenida Leite de Castro",
+  "numero": "708",
+  "rua_no_grafo": true,
+  "canonico": "Avenida Leite de Castro, 708"
+ },
+ "Av. Leite de Castro, 854": {
+  "tipo": "endereco",
+  "rua": "Avenida Leite de Castro",
+  "numero": "854",
+  "rua_no_grafo": true,
+  "canonico": "Avenida Leite de Castro, 854"
+ },
+ "Av. Loredo Vianini, 31": {
+  "tipo": "endereco",
+  "rua": "Avenida Loredo Vianini",
+  "numero": "31",
+  "rua_no_grafo": true,
+  "canonico": "Avenida Loredo Vianini, 31"
+ },
+ "Av. Loredo Vianini, 41": {
+  "tipo": "endereco",
+  "rua": "Avenida Loredo Vianini",
+  "numero": "41",
+  "rua_no_grafo": true,
+  "canonico": "Avenida Loredo Vianini, 41"
+ },
+ "Av. Luis Giarola, 100": {
+  "tipo": "endereco",
+  "rua": "Avenida Luiz Giarola",
+  "numero": "100",
+  "rua_no_grafo": true,
+  "canonico": "Avenida Luiz Giarola, 100"
+ },
+ "Av. Luis Giarola, 385": {
+  "tipo": "endereco",
+  "rua": "Avenida Luiz Giarola",
+  "numero": "385",
+  "rua_no_grafo": true,
+  "canonico": "Avenida Luiz Giarola, 385"
+ },
+ "Av. Luis Giarola, 530": {
+  "tipo": "endereco",
+  "rua": "Avenida Luiz Giarola",
+  "numero": "530",
+  "rua_no_grafo": true,
+  "canonico": "Avenida Luiz Giarola, 530"
+ },
+ "Av. Maria Alves Barbosa, 1024": {
+  "tipo": "endereco",
+  "rua": "Avenida Maria Alves Barbosa",
+  "numero": "1024",
+  "rua_no_grafo": true,
+  "canonico": "Avenida Maria Alves Barbosa, 1024"
+ },
+ "Av. Maria Alves Barbosa, 1074": {
+  "tipo": "endereco",
+  "rua": "Avenida Maria Alves Barbosa",
+  "numero": "1074",
+  "rua_no_grafo": true,
+  "canonico": "Avenida Maria Alves Barbosa, 1074"
+ },
+ "Av. Maria Alves Barbosa, 1090": {
+  "tipo": "endereco",
+  "rua": "Avenida Maria Alves Barbosa",
+  "numero": "1090",
+  "rua_no_grafo": true,
+  "canonico": "Avenida Maria Alves Barbosa, 1090"
+ },
+ "Av. Maria Alves Barbosa, 1385": {
+  "tipo": "endereco",
+  "rua": "Avenida Maria Alves Barbosa",
+  "numero": "1385",
+  "rua_no_grafo": true,
+  "canonico": "Avenida Maria Alves Barbosa, 1385"
+ },
+ "Av. Maria Alves Barbosa, 1456": {
+  "tipo": "endereco",
+  "rua": "Avenida Maria Alves Barbosa",
+  "numero": "1456",
+  "rua_no_grafo": true,
+  "canonico": "Avenida Maria Alves Barbosa, 1456"
+ },
+ "Av. Maria Alves Barbosa, 325": {
+  "tipo": "endereco",
+  "rua": "Avenida Maria Alves Barbosa",
+  "numero": "325",
+  "rua_no_grafo": true,
+  "canonico": "Avenida Maria Alves Barbosa, 325"
+ },
+ "Av. Maria Alves Barbosa, 328": {
+  "tipo": "endereco",
+  "rua": "Avenida Maria Alves Barbosa",
+  "numero": "328",
+  "rua_no_grafo": true,
+  "canonico": "Avenida Maria Alves Barbosa, 328"
+ },
+ "Av. Maria Alves Barbosa, 350": {
+  "tipo": "endereco",
+  "rua": "Avenida Maria Alves Barbosa",
+  "numero": "350",
+  "rua_no_grafo": true,
+  "canonico": "Avenida Maria Alves Barbosa, 350"
+ },
+ "Av. Maria Alves Barbosa, 474": {
+  "tipo": "endereco",
+  "rua": "Avenida Maria Alves Barbosa",
+  "numero": "474",
+  "rua_no_grafo": true,
+  "canonico": "Avenida Maria Alves Barbosa, 474"
+ },
+ "Av. Maria Alves Barbosa, 507": {
+  "tipo": "endereco",
+  "rua": "Avenida Maria Alves Barbosa",
+  "numero": "507",
+  "rua_no_grafo": true,
+  "canonico": "Avenida Maria Alves Barbosa, 507"
+ },
+ "Av. Maria Alves Barbosa, 736": {
+  "tipo": "endereco",
+  "rua": "Avenida Maria Alves Barbosa",
+  "numero": "736",
+  "rua_no_grafo": true,
+  "canonico": "Avenida Maria Alves Barbosa, 736"
+ },
+ "Av. Maria Alves Barbosa, 880": {
+  "tipo": "endereco",
+  "rua": "Avenida Maria Alves Barbosa",
+  "numero": "880",
+  "rua_no_grafo": true,
+  "canonico": "Avenida Maria Alves Barbosa, 880"
+ },
+ "Av. Nossa Sra. do Pilar, 11": {
+  "tipo": "endereco",
+  "rua": "Avenida Nossa Senhora do Pilar",
+  "numero": "11",
+  "rua_no_grafo": true,
+  "canonico": "Avenida Nossa Senhora do Pilar, 11"
+ },
+ "Av. Oito de Dezembro, 100": {
+  "tipo": "endereco",
+  "rua": "Avenida 8 de Dezembro",
+  "numero": "100",
+  "rua_no_grafo": true,
+  "canonico": "Avenida 8 de Dezembro, 100"
+ },
+ "Av. Oito de Dezembro, 600": {
+  "tipo": "endereco",
+  "rua": "Avenida 8 de Dezembro",
+  "numero": "600",
+  "rua_no_grafo": true,
+  "canonico": "Avenida 8 de Dezembro, 600"
+ },
+ "Av. Pref. Lourival Gonçalves de Andrade, 5": {
+  "tipo": "endereco",
+  "rua": "Avenida Prefeito Lourival Gonçalves de Andrade",
+  "numero": "5",
+  "rua_no_grafo": true,
+  "canonico": "Avenida Prefeito Lourival Gonçalves de Andrade, 5"
+ },
+ "Av. Sete de Setembro, 128": {
+  "tipo": "endereco",
+  "rua": "Avenida Sete de Setembro",
+  "numero": "128",
+  "rua_no_grafo": true,
+  "canonico": "Avenida Sete de Setembro, 128"
+ },
+ "Av. Sete de Setembro, 293": {
+  "tipo": "endereco",
+  "rua": "Avenida Sete de Setembro",
+  "numero": "293",
+  "rua_no_grafo": true,
+  "canonico": "Avenida Sete de Setembro, 293"
+ },
+ "Av. Sete de Setembro, 311": {
+  "tipo": "endereco",
+  "rua": "Avenida Sete de Setembro",
+  "numero": "311",
+  "rua_no_grafo": true,
+  "canonico": "Avenida Sete de Setembro, 311"
+ },
+ "Av. Sete de Setembro, 400": {
+  "tipo": "endereco",
+  "rua": "Avenida Sete de Setembro",
+  "numero": "400",
+  "rua_no_grafo": true,
+  "canonico": "Avenida Sete de Setembro, 400"
+ },
+ "Av. Sete de Setembro, 75": {
+  "tipo": "endereco",
+  "rua": "Avenida Sete de Setembro",
+  "numero": "75",
+  "rua_no_grafo": true,
+  "canonico": "Avenida Sete de Setembro, 75"
+ },
+ "Av. Tiradentes, 792": {
+  "tipo": "endereco",
+  "rua": "Avenida Tiradentes",
+  "numero": "792",
+  "rua_no_grafo": true,
+  "canonico": "Avenida Tiradentes, 792"
+ },
+ "Av. Trinta e Um de Março, 1000": {
+  "tipo": "endereco",
+  "rua": "Avenida Trinta e Um de Março",
+  "numero": "1000",
+  "rua_no_grafo": false,
+  "canonico": "Avenida Trinta e Um de Março, 1000"
+ },
+ "Av. Trinta e Um de Março, 1003": {
+  "tipo": "endereco",
+  "rua": "Avenida Trinta e Um de Março",
+  "numero": "1003",
+  "rua_no_grafo": false,
+  "canonico": "Avenida Trinta e Um de Março, 1003"
+ },
+ "Av. Trinta e Um de Março, 1467": {
+  "tipo": "endereco",
+  "rua": "Avenida Trinta e Um de Março",
+  "numero": "1467",
+  "rua_no_grafo": false,
+  "canonico": "Avenida Trinta e Um de Março, 1467"
+ },
+ "Av. Trinta e Um de Março, 1470": {
+  "tipo": "endereco",
+  "rua": "Avenida Trinta e Um de Março",
+  "numero": "1470",
+  "rua_no_grafo": false,
+  "canonico": "Avenida Trinta e Um de Março, 1470"
+ },
+ "Av. Trinta e Um de Março, 1715": {
+  "tipo": "endereco",
+  "rua": "Avenida Trinta e Um de Março",
+  "numero": "1715",
+  "rua_no_grafo": false,
+  "canonico": "Avenida Trinta e Um de Março, 1715"
+ },
+ "Av. Trinta e Um de Março, 1721": {
+  "tipo": "endereco",
+  "rua": "Avenida Trinta e Um de Março",
+  "numero": "1721",
+  "rua_no_grafo": false,
+  "canonico": "Avenida Trinta e Um de Março, 1721"
+ },
+ "Av. Trinta e Um de Março, 2307": {
+  "tipo": "endereco",
+  "rua": "Avenida Trinta e Um de Março",
+  "numero": "2307",
+  "rua_no_grafo": false,
+  "canonico": "Avenida Trinta e Um de Março, 2307"
+ },
+ "Av. Trinta e Um de Março, 2322": {
+  "tipo": "endereco",
+  "rua": "Avenida Trinta e Um de Março",
+  "numero": "2322",
+  "rua_no_grafo": false,
+  "canonico": "Avenida Trinta e Um de Março, 2322"
+ },
+ "Av. Trinta e Um de Março, 472": {
+  "tipo": "endereco",
+  "rua": "Avenida Trinta e Um de Março",
+  "numero": "472",
+  "rua_no_grafo": false,
+  "canonico": "Avenida Trinta e Um de Março, 472"
+ },
+ "Av. Trinta e Um de Março, 572": {
+  "tipo": "endereco",
+  "rua": "Avenida Trinta e Um de Março",
+  "numero": "572",
+  "rua_no_grafo": false,
+  "canonico": "Avenida Trinta e Um de Março, 572"
+ },
+ "Av. Trinta e Um de Março, 709": {
+  "tipo": "endereco",
+  "rua": "Avenida Trinta e Um de Março",
+  "numero": "709",
+  "rua_no_grafo": false,
+  "canonico": "Avenida Trinta e Um de Março, 709"
+ },
+ "Av. Trinta e Um de Março, 742": {
+  "tipo": "endereco",
+  "rua": "Avenida Trinta e Um de Março",
+  "numero": "742",
+  "rua_no_grafo": false,
+  "canonico": "Avenida Trinta e Um de Março, 742"
+ },
+ "Av. Vicente Rosa, 92": {
+  "tipo": "endereco",
+  "rua": "Avenida Vicente Rosa",
+  "numero": "92",
+  "rua_no_grafo": false,
+  "canonico": "Avenida Vicente Rosa, 92"
+ },
+ "Av. Visc. do Rio Preto": {
+  "tipo": "endereco",
+  "rua": "Avenida Visconde de Rio Preto",
+  "numero": null,
+  "rua_no_grafo": true,
+  "canonico": "Avenida Visconde de Rio Preto"
+ },
+ "Av. do Contorno, 1033": {
+  "tipo": "endereco",
+  "rua": "Avenida do Contorno",
+  "numero": "1033",
+  "rua_no_grafo": true,
+  "canonico": "Avenida do Contorno, 1033"
+ },
+ "Av. do Contorno, 173": {
+  "tipo": "endereco",
+  "rua": "Avenida do Contorno",
+  "numero": "173",
+  "rua_no_grafo": true,
+  "canonico": "Avenida do Contorno, 173"
+ },
+ "Av. do Contorno, 41": {
+  "tipo": "endereco",
+  "rua": "Avenida do Contorno",
+  "numero": "41",
+  "rua_no_grafo": true,
+  "canonico": "Avenida do Contorno, 41"
+ },
+ "Av. do Contorno, 745": {
+  "tipo": "endereco",
+  "rua": "Avenida do Contorno",
+  "numero": "745",
+  "rua_no_grafo": true,
+  "canonico": "Avenida do Contorno, 745"
+ },
+ "Av. do Contorno, 9": {
+  "tipo": "endereco",
+  "rua": "Avenida do Contorno",
+  "numero": "9",
+  "rua_no_grafo": true,
+  "canonico": "Avenida do Contorno, 9"
+ },
+ "BAHAMAS MIX": {
+  "tipo": "nomeado",
+  "canonico": "BAHAMAS MIX"
+ },
+ "Bar último Gole": {
+  "tipo": "nomeado",
+  "canonico": "Bar último Gole"
+ },
+ "Biquinha": {
+  "tipo": "nomeado",
+  "canonico": "Biquinha"
+ },
+ "C. Independente": {
+  "tipo": "nomeado",
+  "canonico": "C. Independente"
+ },
+ "Campus CTAN": {
+  "tipo": "nomeado",
+  "canonico": "Campus CTAN"
+ },
+ "Clínica de Recuperação": {
+  "tipo": "nomeado",
+  "canonico": "Clínica de Recuperação"
+ },
+ "E.E. Garcia de Lima": {
+  "tipo": "nomeado",
+  "canonico": "E.E. Garcia de Lima"
+ },
+ "HOSPITAL": {
+  "tipo": "nomeado",
+  "canonico": "HOSPITAL"
+ },
+ "Iago Pimentel": {
+  "tipo": "nomeado",
+  "canonico": "Iago Pimentel"
+ },
+ "Igreja Sao Geraldo": {
+  "tipo": "nomeado",
+  "canonico": "Igreja Sao Geraldo"
+ },
+ "Igreja Senhor Bom Jesus": {
+  "tipo": "nomeado",
+  "canonico": "Igreja Senhor Bom Jesus"
+ },
+ "Igreja São Francisco": {
+  "tipo": "nomeado",
+  "canonico": "Igreja São Francisco"
+ },
+ "João dos Santos": {
+  "tipo": "nomeado",
+  "canonico": "João dos Santos"
+ },
+ "Mart Minas": {
+  "tipo": "nomeado",
+  "canonico": "Mart Minas"
+ },
+ "Ponto Descida da Bozel": {
+  "tipo": "nomeado",
+  "canonico": "Ponto Descida da Bozel"
+ },
+ "Ponto Entrada do Largo da Cruz, BR265": {
+  "tipo": "nomeado",
+  "canonico": "Ponto Entrada do Largo da Cruz, BR265"
+ },
+ "Ponto Goiabeira do Meio(Rio Das Mortes)": {
+  "tipo": "nomeado",
+  "canonico": "Ponto Goiabeira do Meio(Rio Das Mortes)"
+ },
+ "Ponto INOOCOP": {
+  "tipo": "nomeado",
+  "canonico": "Ponto INOOCOP"
+ },
+ "Ponto Pousada": {
+  "tipo": "nomeado",
+  "canonico": "Ponto Pousada"
+ },
+ "Ponto Povoado Canela(Rio Das Mortes)": {
+  "tipo": "nomeado",
+  "canonico": "Ponto Povoado Canela(Rio Das Mortes)"
+ },
+ "Ponto Viveiro Esteio": {
+  "tipo": "nomeado",
+  "canonico": "Ponto Viveiro Esteio"
+ },
+ "Ponto Zé Maria Mendonça": {
+  "tipo": "nomeado",
+  "canonico": "Ponto Zé Maria Mendonça"
+ },
+ "Ponto da Boate Charminas": {
+  "tipo": "nomeado",
+  "canonico": "Ponto da Boate Charminas"
+ },
+ "Ponto da Bozel": {
+  "tipo": "nomeado",
+  "canonico": "Ponto da Bozel"
+ },
+ "Ponto da Cava(Rio Das Mortes)": {
+  "tipo": "nomeado",
+  "canonico": "Ponto da Cava(Rio Das Mortes)"
+ },
+ "Ponto da Nadir(Rio Das Mortes)": {
+  "tipo": "nomeado",
+  "canonico": "Ponto da Nadir(Rio Das Mortes)"
+ },
+ "Ponto do Biligancho": {
+  "tipo": "nomeado",
+  "canonico": "Ponto do Biligancho"
+ },
+ "Ponto do Cunha": {
+  "tipo": "nomeado",
+  "canonico": "Ponto do Cunha"
+ },
+ "Ponto do Frigorífico": {
+  "tipo": "nomeado",
+  "canonico": "Ponto do Frigorífico"
+ },
+ "Ponto do Pombal": {
+  "tipo": "nomeado",
+  "canonico": "Ponto do Pombal"
+ },
+ "Posto Ale": {
+  "tipo": "nomeado",
+  "canonico": "Posto Ale"
+ },
+ "Posto Felipão": {
+  "tipo": "nomeado",
+  "canonico": "Posto Felipão"
+ },
+ "Posto Jacaré, BR265": {
+  "tipo": "nomeado",
+  "canonico": "Posto Jacaré, BR265"
+ },
+ "Praça Bonfim": {
+  "tipo": "nomeado",
+  "canonico": "Praça Bonfim"
+ },
+ "Praça Duque de Caxias": {
+  "tipo": "nomeado",
+  "canonico": "Praça Duque de Caxias"
+ },
+ "Praça Sao Geraldo": {
+  "tipo": "nomeado",
+  "canonico": "Praça Sao Geraldo"
+ },
+ "Praça dos Expedicionários": {
+  "tipo": "nomeado",
+  "canonico": "Praça dos Expedicionários"
+ },
+ "R. AF, 222": {
+  "tipo": "endereco",
+  "rua": "Rua F",
+  "numero": "222",
+  "rua_no_grafo": true,
+  "canonico": "Rua F, 222"
+ },
+ "R. Américo Deodoro, 115": {
+  "tipo": "endereco",
+  "rua": "Rua Américo Deodoro",
+  "numero": "115",
+  "rua_no_grafo": false,
+  "canonico": "Rua Américo Deodoro, 115"
+ },
+ "R. Américo Deodoro, 18": {
+  "tipo": "endereco",
+  "rua": "Rua Américo Deodoro",
+  "numero": "18",
+  "rua_no_grafo": false,
+  "canonico": "Rua Américo Deodoro, 18"
+ },
+ "R. Américo Deodoro, 419": {
+  "tipo": "endereco",
+  "rua": "Rua Américo Deodoro",
+  "numero": "419",
+  "rua_no_grafo": false,
+  "canonico": "Rua Américo Deodoro, 419"
+ },
+ "R. Américo Deodoro, 601": {
+  "tipo": "endereco",
+  "rua": "Rua Américo Deodoro",
+  "numero": "601",
+  "rua_no_grafo": false,
+  "canonico": "Rua Américo Deodoro, 601"
+ },
+ "R. Américo Deodoro, 619": {
+  "tipo": "endereco",
+  "rua": "Rua Américo Deodoro",
+  "numero": "619",
+  "rua_no_grafo": false,
+  "canonico": "Rua Américo Deodoro, 619"
+ },
+ "R. Américo Deodoro, 950": {
+  "tipo": "endereco",
+  "rua": "Rua Américo Deodoro",
+  "numero": "950",
+  "rua_no_grafo": false,
+  "canonico": "Rua Américo Deodoro, 950"
+ },
+ "R. Américo Longati, 1141": {
+  "tipo": "endereco",
+  "rua": "Rua Américo Longati",
+  "numero": "1141",
+  "rua_no_grafo": true,
+  "canonico": "Rua Américo Longati, 1141"
+ },
+ "R. Américo Longati, 1417": {
+  "tipo": "endereco",
+  "rua": "Rua Américo Longati",
+  "numero": "1417",
+  "rua_no_grafo": true,
+  "canonico": "Rua Américo Longati, 1417"
+ },
+ "R. Américo Longati, 3": {
+  "tipo": "endereco",
+  "rua": "Rua Américo Longati",
+  "numero": "3",
+  "rua_no_grafo": true,
+  "canonico": "Rua Américo Longati, 3"
+ },
+ "R. Américo Longati, 511": {
+  "tipo": "endereco",
+  "rua": "Rua Américo Longati",
+  "numero": "511",
+  "rua_no_grafo": true,
+  "canonico": "Rua Américo Longati, 511"
+ },
+ "R. Ana Dias, 151": {
+  "tipo": "endereco",
+  "rua": "Rua Ana Dias",
+  "numero": "151",
+  "rua_no_grafo": false,
+  "canonico": "Rua Ana Dias, 151"
+ },
+ "R. Ana Dias, 492": {
+  "tipo": "endereco",
+  "rua": "Rua Ana Dias",
+  "numero": "492",
+  "rua_no_grafo": false,
+  "canonico": "Rua Ana Dias, 492"
+ },
+ "R. Ana Dias, 94": {
+  "tipo": "endereco",
+  "rua": "Rua Ana Dias",
+  "numero": "94",
+  "rua_no_grafo": false,
+  "canonico": "Rua Ana Dias, 94"
+ },
+ "R. Ana de Oliveira Silva, 123": {
+  "tipo": "endereco",
+  "rua": "Rua Ana de Oliveira Silva",
+  "numero": "123",
+  "rua_no_grafo": true,
+  "canonico": "Rua Ana de Oliveira Silva, 123"
+ },
+ "R. Andradas, 300": {
+  "tipo": "endereco",
+  "rua": "Rua dos Andradas",
+  "numero": "300",
+  "rua_no_grafo": true,
+  "canonico": "Rua dos Andradas, 300"
+ },
+ "R. Angelo Cipriano, 11": {
+  "tipo": "endereco",
+  "rua": "Rua Ângelo Cipriani",
+  "numero": "11",
+  "rua_no_grafo": true,
+  "canonico": "Rua Ângelo Cipriani, 11"
+ },
+ "R. Angelo Cipriano, 110": {
+  "tipo": "endereco",
+  "rua": "Rua Ângelo Cipriani",
+  "numero": "110",
+  "rua_no_grafo": true,
+  "canonico": "Rua Ângelo Cipriani, 110"
+ },
+ "R. Angelo Cipriano, 30": {
+  "tipo": "endereco",
+  "rua": "Rua Ângelo Cipriani",
+  "numero": "30",
+  "rua_no_grafo": true,
+  "canonico": "Rua Ângelo Cipriani, 30"
+ },
+ "R. Angelo Tirapeli, 31": {
+  "tipo": "endereco",
+  "rua": "Rua Angelo Tirapeli",
+  "numero": "31",
+  "rua_no_grafo": false,
+  "canonico": "Rua Angelo Tirapeli, 31"
+ },
+ "R. Antonio Abreu, 135": {
+  "tipo": "endereco",
+  "rua": "Rua Antônio de Abreu",
+  "numero": "135",
+  "rua_no_grafo": true,
+  "canonico": "Rua Antônio de Abreu, 135"
+ },
+ "R. Antonio Floriano, 167": {
+  "tipo": "endereco",
+  "rua": "Rua Antônio Crino",
+  "numero": "167",
+  "rua_no_grafo": true,
+  "canonico": "Rua Antônio Crino, 167"
+ },
+ "R. Antonio Floriano, 265": {
+  "tipo": "endereco",
+  "rua": "Rua Antônio Crino",
+  "numero": "265",
+  "rua_no_grafo": true,
+  "canonico": "Rua Antônio Crino, 265"
+ },
+ "R. Antonio Francisco Gonçalves, 180": {
+  "tipo": "endereco",
+  "rua": "Rua Francisco Gonçalves",
+  "numero": "180",
+  "rua_no_grafo": true,
+  "canonico": "Rua Francisco Gonçalves, 180"
+ },
+ "R. Antônio Agostini, 104": {
+  "tipo": "endereco",
+  "rua": "Rua Antônio Agostini",
+  "numero": "104",
+  "rua_no_grafo": true,
+  "canonico": "Rua Antônio Agostini, 104"
+ },
+ "R. Antônio Agostini, 133": {
+  "tipo": "endereco",
+  "rua": "Rua Antônio Agostini",
+  "numero": "133",
+  "rua_no_grafo": true,
+  "canonico": "Rua Antônio Agostini, 133"
+ },
+ "R. Antônio Rocha, 271": {
+  "tipo": "endereco",
+  "rua": "Rua Antônio Rocha",
+  "numero": "271",
+  "rua_no_grafo": true,
+  "canonico": "Rua Antônio Rocha, 271"
+ },
+ "R. BG, 121": {
+  "tipo": "endereco",
+  "rua": "Rua B G",
+  "numero": "121",
+  "rua_no_grafo": true,
+  "canonico": "Rua B G, 121"
+ },
+ "R. BN, 301": {
+  "tipo": "endereco",
+  "rua": "Rua B N",
+  "numero": "301",
+  "rua_no_grafo": true,
+  "canonico": "Rua B N, 301"
+ },
+ "R. Barbara Heliodora, 8": {
+  "tipo": "endereco",
+  "rua": "Rua Bárbara Heliodora",
+  "numero": "8",
+  "rua_no_grafo": true,
+  "canonico": "Rua Bárbara Heliodora, 8"
+ },
+ "R. Benjamin Resende, 103": {
+  "tipo": "endereco",
+  "rua": "Rua Benjamim Resende",
+  "numero": "103",
+  "rua_no_grafo": true,
+  "canonico": "Rua Benjamim Resende, 103"
+ },
+ "R. Benjamin Resende, 261": {
+  "tipo": "endereco",
+  "rua": "Rua Benjamim Resende",
+  "numero": "261",
+  "rua_no_grafo": true,
+  "canonico": "Rua Benjamim Resende, 261"
+ },
+ "R. Benjamin Resende, 9": {
+  "tipo": "endereco",
+  "rua": "Rua Benjamim Resende",
+  "numero": "9",
+  "rua_no_grafo": true,
+  "canonico": "Rua Benjamim Resende, 9"
+ },
+ "R. Buri, 197": {
+  "tipo": "endereco",
+  "rua": "Rua Buri",
+  "numero": "197",
+  "rua_no_grafo": true,
+  "canonico": "Rua Buri, 197"
+ },
+ "R. Carmelo Cardoso, 1": {
+  "tipo": "endereco",
+  "rua": "Rua Carmelo Cardoso",
+  "numero": "1",
+  "rua_no_grafo": true,
+  "canonico": "Rua Carmelo Cardoso, 1"
+ },
+ "R. Carmelo Cardoso, 46": {
+  "tipo": "endereco",
+  "rua": "Rua Carmelo Cardoso",
+  "numero": "46",
+  "rua_no_grafo": true,
+  "canonico": "Rua Carmelo Cardoso, 46"
+ },
+ "R. Delegado José Lima, 760": {
+  "tipo": "endereco",
+  "rua": "Rua Delegado José Lima",
+  "numero": "760",
+  "rua_no_grafo": true,
+  "canonico": "Rua Delegado José Lima, 760"
+ },
+ "R. Dez, 482": {
+  "tipo": "endereco",
+  "rua": "Rua Dez",
+  "numero": "482",
+  "rua_no_grafo": true,
+  "canonico": "Rua Dez, 482"
+ },
+ "R. Dom Silvério, 26": {
+  "tipo": "endereco",
+  "rua": "Rua Dom Silvério",
+  "numero": "26",
+  "rua_no_grafo": true,
+  "canonico": "Rua Dom Silvério, 26"
+ },
+ "R. Domingos E. dos Reis, 191": {
+  "tipo": "endereco",
+  "rua": "Rua Domingos E. dos Reis",
+  "numero": "191",
+  "rua_no_grafo": false,
+  "canonico": "Rua Domingos E. dos Reis, 191"
+ },
+ "R. Domingos E. dos Reis, 41": {
+  "tipo": "endereco",
+  "rua": "Rua Domingos E. dos Reis",
+  "numero": "41",
+  "rua_no_grafo": false,
+  "canonico": "Rua Domingos E. dos Reis, 41"
+ },
+ "R. Dr. José Bastos, 4": {
+  "tipo": "endereco",
+  "rua": "Rua Doutor José Bastos",
+  "numero": "4",
+  "rua_no_grafo": true,
+  "canonico": "Rua Doutor José Bastos, 4"
+ },
+ "R. Dr. José Bastos, 74": {
+  "tipo": "endereco",
+  "rua": "Rua Doutor José Bastos",
+  "numero": "74",
+  "rua_no_grafo": true,
+  "canonico": "Rua Doutor José Bastos, 74"
+ },
+ "R. Dr. João Salustiano, 131": {
+  "tipo": "endereco",
+  "rua": "Rua Doutor João Salustiano",
+  "numero": "131",
+  "rua_no_grafo": true,
+  "canonico": "Rua Doutor João Salustiano, 131"
+ },
+ "R. Dr. Kleber Vasques Filgueiras, 84": {
+  "tipo": "endereco",
+  "rua": "Rua Doutor Kleber Vasques Figueiras",
+  "numero": "84",
+  "rua_no_grafo": true,
+  "canonico": "Rua Doutor Kleber Vasques Figueiras, 84"
+ },
+ "R. Elpidio A. Ramalho, 15": {
+  "tipo": "endereco",
+  "rua": "Rua Elpídio A. Ramalho",
+  "numero": "15",
+  "rua_no_grafo": true,
+  "canonico": "Rua Elpídio A. Ramalho, 15"
+ },
+ "R. Eng. José Luis Amarante, 13A": {
+  "tipo": "endereco",
+  "rua": "Rua Engenheiro José Luís Amarante",
+  "numero": "13A",
+  "rua_no_grafo": true,
+  "canonico": "Rua Engenheiro José Luís Amarante, 13A"
+ },
+ "R. Eng. José Luis Amarante, 175": {
+  "tipo": "endereco",
+  "rua": "Rua Engenheiro José Luís Amarante",
+  "numero": "175",
+  "rua_no_grafo": true,
+  "canonico": "Rua Engenheiro José Luís Amarante, 175"
+ },
+ "R. Escrivao Farnese, 20": {
+  "tipo": "endereco",
+  "rua": "Rua Escrivao Farnese",
+  "numero": "20",
+  "rua_no_grafo": false,
+  "canonico": "Rua Escrivao Farnese, 20"
+ },
+ "R. Escrivao Farnese, 21": {
+  "tipo": "endereco",
+  "rua": "Rua Escrivao Farnese",
+  "numero": "21",
+  "rua_no_grafo": false,
+  "canonico": "Rua Escrivao Farnese, 21"
+ },
+ "R. Escrivao Farnese, 246": {
+  "tipo": "endereco",
+  "rua": "Rua Escrivao Farnese",
+  "numero": "246",
+  "rua_no_grafo": false,
+  "canonico": "Rua Escrivao Farnese, 246"
+ },
+ "R. Expedicionario Geraldo Soares, 186": {
+  "tipo": "endereco",
+  "rua": "Rua Expedicionário Geraldo Soares",
+  "numero": "186",
+  "rua_no_grafo": true,
+  "canonico": "Rua Expedicionário Geraldo Soares, 186"
+ },
+ "R. Expedicionario Geraldo Soares, 8": {
+  "tipo": "endereco",
+  "rua": "Rua Expedicionário Geraldo Soares",
+  "numero": "8",
+  "rua_no_grafo": true,
+  "canonico": "Rua Expedicionário Geraldo Soares, 8"
+ },
+ "R. Frei Cândido, 22": {
+  "tipo": "endereco",
+  "rua": "Rua Frei Cândido",
+  "numero": "22",
+  "rua_no_grafo": true,
+  "canonico": "Rua Frei Cândido, 22"
+ },
+ "R. Frei Cândido, 26": {
+  "tipo": "endereco",
+  "rua": "Rua Frei Cândido",
+  "numero": "26",
+  "rua_no_grafo": true,
+  "canonico": "Rua Frei Cândido, 26"
+ },
+ "R. Frei Cândido, 274": {
+  "tipo": "endereco",
+  "rua": "Rua Frei Cândido",
+  "numero": "274",
+  "rua_no_grafo": true,
+  "canonico": "Rua Frei Cândido, 274"
+ },
+ "R. Frei Galvao, 121": {
+  "tipo": "endereco",
+  "rua": "Rua Frei Galvao",
+  "numero": "121",
+  "rua_no_grafo": false,
+  "canonico": "Rua Frei Galvao, 121"
+ },
+ "R. Gama, 426": {
+  "tipo": "endereco",
+  "rua": "Rua Gama",
+  "numero": "426",
+  "rua_no_grafo": true,
+  "canonico": "Rua Gama, 426"
+ },
+ "R. Geraldo Pinto Lima, 425": {
+  "tipo": "endereco",
+  "rua": "Rua Geraldo Pinto Lima",
+  "numero": "425",
+  "rua_no_grafo": true,
+  "canonico": "Rua Geraldo Pinto Lima, 425"
+ },
+ "R. Geraldo Pinto Lima, 700": {
+  "tipo": "endereco",
+  "rua": "Rua Geraldo Pinto Lima",
+  "numero": "700",
+  "rua_no_grafo": true,
+  "canonico": "Rua Geraldo Pinto Lima, 700"
+ },
+ "R. Gustavo Alves Braga, 97": {
+  "tipo": "endereco",
+  "rua": "Rua Gustavo Alves Braga",
+  "numero": "97",
+  "rua_no_grafo": true,
+  "canonico": "Rua Gustavo Alves Braga, 97"
+ },
+ "R. Henrique Benfenati, 123": {
+  "tipo": "endereco",
+  "rua": "Rua Henrique Benfenati",
+  "numero": "123",
+  "rua_no_grafo": true,
+  "canonico": "Rua Henrique Benfenati, 123"
+ },
+ "R. Hermilio Alves, 276": {
+  "tipo": "endereco",
+  "rua": "Rua Hermílio Alves",
+  "numero": "276",
+  "rua_no_grafo": true,
+  "canonico": "Rua Hermílio Alves, 276"
+ },
+ "R. Jorn Beline dos Santos, 533": {
+  "tipo": "endereco",
+  "rua": "Rua Jorn Beline dos Santos",
+  "numero": "533",
+  "rua_no_grafo": false,
+  "canonico": "Rua Jorn Beline dos Santos, 533"
+ },
+ "R. José Alves de Abreu, 58": {
+  "tipo": "endereco",
+  "rua": "Rua José Alves de Abreu",
+  "numero": "58",
+  "rua_no_grafo": true,
+  "canonico": "Rua José Alves de Abreu, 58"
+ },
+ "R. José Eugenio de Almeida, 305": {
+  "tipo": "endereco",
+  "rua": "Rua José Eugênio de Almeida",
+  "numero": "305",
+  "rua_no_grafo": true,
+  "canonico": "Rua José Eugênio de Almeida, 305"
+ },
+ "R. José Eugenio de Almeida, 465": {
+  "tipo": "endereco",
+  "rua": "Rua José Eugênio de Almeida",
+  "numero": "465",
+  "rua_no_grafo": true,
+  "canonico": "Rua José Eugênio de Almeida, 465"
+ },
+ "R. José Falconeri dos Santos, 117": {
+  "tipo": "endereco",
+  "rua": "Rua José Falconieri dos Santos",
+  "numero": "117",
+  "rua_no_grafo": true,
+  "canonico": "Rua José Falconieri dos Santos, 117"
+ },
+ "R. José Luis Vieira, 79": {
+  "tipo": "endereco",
+  "rua": "Rua José Luiz Vieira",
+  "numero": "79",
+  "rua_no_grafo": true,
+  "canonico": "Rua José Luiz Vieira, 79"
+ },
+ "R. José Pereira Filho, 10": {
+  "tipo": "endereco",
+  "rua": "Rua José Pereira Filho",
+  "numero": "10",
+  "rua_no_grafo": true,
+  "canonico": "Rua José Pereira Filho, 10"
+ },
+ "R. José Pereira Filho, 41": {
+  "tipo": "endereco",
+  "rua": "Rua José Pereira Filho",
+  "numero": "41",
+  "rua_no_grafo": true,
+  "canonico": "Rua José Pereira Filho, 41"
+ },
+ "R. José Pereira Filho, 86": {
+  "tipo": "endereco",
+  "rua": "Rua José Pereira Filho",
+  "numero": "86",
+  "rua_no_grafo": true,
+  "canonico": "Rua José Pereira Filho, 86"
+ },
+ "R. José Rodrigues de Souza, 117": {
+  "tipo": "endereco",
+  "rua": "Rua José Rodrigues de Souza",
+  "numero": "117",
+  "rua_no_grafo": true,
+  "canonico": "Rua José Rodrigues de Souza, 117"
+ },
+ "R. José Rodrigues de Souza, 136": {
+  "tipo": "endereco",
+  "rua": "Rua José Rodrigues de Souza",
+  "numero": "136",
+  "rua_no_grafo": true,
+  "canonico": "Rua José Rodrigues de Souza, 136"
+ },
+ "R. José Rodrigues de Souza, 45": {
+  "tipo": "endereco",
+  "rua": "Rua José Rodrigues de Souza",
+  "numero": "45",
+  "rua_no_grafo": true,
+  "canonico": "Rua José Rodrigues de Souza, 45"
+ },
+ "R. José Rodrigues de Souza, 89": {
+  "tipo": "endereco",
+  "rua": "Rua José Rodrigues de Souza",
+  "numero": "89",
+  "rua_no_grafo": true,
+  "canonico": "Rua José Rodrigues de Souza, 89"
+ },
+ "R. José Santana da Silva, 85": {
+  "tipo": "endereco",
+  "rua": "Rua José Santana da Silva",
+  "numero": "85",
+  "rua_no_grafo": true,
+  "canonico": "Rua José Santana da Silva, 85"
+ },
+ "R. José Teodoro da Silva, 288": {
+  "tipo": "endereco",
+  "rua": "Rua José Teodoro da Silva",
+  "numero": "288",
+  "rua_no_grafo": false,
+  "canonico": "Rua José Teodoro da Silva, 288"
+ },
+ "R. João D'Angelo, 276": {
+  "tipo": "endereco",
+  "rua": "Rua João D'Ângelo",
+  "numero": "276",
+  "rua_no_grafo": true,
+  "canonico": "Rua João D'Ângelo, 276"
+ },
+ "R. João D'Angelo, 65": {
+  "tipo": "endereco",
+  "rua": "Rua João D'Ângelo",
+  "numero": "65",
+  "rua_no_grafo": true,
+  "canonico": "Rua João D'Ângelo, 65"
+ },
+ "R. João Domingos da Silva, 241": {
+  "tipo": "endereco",
+  "rua": "Rua João Domingos da Silva",
+  "numero": "241",
+  "rua_no_grafo": false,
+  "canonico": "Rua João Domingos da Silva, 241"
+ },
+ "R. João Henrique, 78": {
+  "tipo": "endereco",
+  "rua": "Rua João Henrique",
+  "numero": "78",
+  "rua_no_grafo": true,
+  "canonico": "Rua João Henrique, 78"
+ },
+ "R. João Meirinho, 14": {
+  "tipo": "endereco",
+  "rua": "Rua João Meirinho",
+  "numero": "14",
+  "rua_no_grafo": false,
+  "canonico": "Rua João Meirinho, 14"
+ },
+ "R. João Silvério da Silva, 1033": {
+  "tipo": "endereco",
+  "rua": "Rua João Pedro da Silva",
+  "numero": "1033",
+  "rua_no_grafo": true,
+  "canonico": "Rua João Pedro da Silva, 1033"
+ },
+ "R. João Silvério da Silva, 1257": {
+  "tipo": "endereco",
+  "rua": "Rua João Pedro da Silva",
+  "numero": "1257",
+  "rua_no_grafo": true,
+  "canonico": "Rua João Pedro da Silva, 1257"
+ },
+ "R. João Silvério da Silva, 555": {
+  "tipo": "endereco",
+  "rua": "Rua João Pedro da Silva",
+  "numero": "555",
+  "rua_no_grafo": true,
+  "canonico": "Rua João Pedro da Silva, 555"
+ },
+ "R. João Silvério da Silva, 615": {
+  "tipo": "endereco",
+  "rua": "Rua João Pedro da Silva",
+  "numero": "615",
+  "rua_no_grafo": true,
+  "canonico": "Rua João Pedro da Silva, 615"
+ },
+ "R. João Wilsom, 117": {
+  "tipo": "endereco",
+  "rua": "Rua João Wilsom",
+  "numero": "117",
+  "rua_no_grafo": false,
+  "canonico": "Rua João Wilsom, 117"
+ },
+ "R. João Wilsom, 3": {
+  "tipo": "endereco",
+  "rua": "Rua João Wilsom",
+  "numero": "3",
+  "rua_no_grafo": false,
+  "canonico": "Rua João Wilsom, 3"
+ },
+ "R. João Wilsom, 31": {
+  "tipo": "endereco",
+  "rua": "Rua João Wilsom",
+  "numero": "31",
+  "rua_no_grafo": false,
+  "canonico": "Rua João Wilsom, 31"
+ },
+ "R. João Wilsom, 54": {
+  "tipo": "endereco",
+  "rua": "Rua João Wilsom",
+  "numero": "54",
+  "rua_no_grafo": false,
+  "canonico": "Rua João Wilsom, 54"
+ },
+ "R. João da Mata, 111": {
+  "tipo": "endereco",
+  "rua": "Rua João da Mata",
+  "numero": "111",
+  "rua_no_grafo": true,
+  "canonico": "Rua João da Mata, 111"
+ },
+ "R. João da Mata, 88": {
+  "tipo": "endereco",
+  "rua": "Rua João da Mata",
+  "numero": "88",
+  "rua_no_grafo": true,
+  "canonico": "Rua João da Mata, 88"
+ },
+ "R. Juvenal Vaz Guimarães, 59": {
+  "tipo": "endereco",
+  "rua": "Rua Juvenal Vaz Guimarães",
+  "numero": "59",
+  "rua_no_grafo": true,
+  "canonico": "Rua Juvenal Vaz Guimarães, 59"
+ },
+ "R. Maestro José Candido Neves, 342": {
+  "tipo": "endereco",
+  "rua": "Rua Maestro José Candido Neves",
+  "numero": "342",
+  "rua_no_grafo": false,
+  "canonico": "Rua Maestro José Candido Neves, 342"
+ },
+ "R. Mario Mazzoni, 176": {
+  "tipo": "endereco",
+  "rua": "Rua Mário Mazzoni",
+  "numero": "176",
+  "rua_no_grafo": true,
+  "canonico": "Rua Mário Mazzoni, 176"
+ },
+ "R. Mario Mazzoni, 225": {
+  "tipo": "endereco",
+  "rua": "Rua Mário Mazzoni",
+  "numero": "225",
+  "rua_no_grafo": true,
+  "canonico": "Rua Mário Mazzoni, 225"
+ },
+ "R. Mario Mazzoni, 51": {
+  "tipo": "endereco",
+  "rua": "Rua Mário Mazzoni",
+  "numero": "51",
+  "rua_no_grafo": true,
+  "canonico": "Rua Mário Mazzoni, 51"
+ },
+ "R. Mario Mazzoni, 97": {
+  "tipo": "endereco",
+  "rua": "Rua Mário Mazzoni",
+  "numero": "97",
+  "rua_no_grafo": true,
+  "canonico": "Rua Mário Mazzoni, 97"
+ },
+ "R. Min. Gabriel Passos, 189": {
+  "tipo": "endereco",
+  "rua": "Rua Ministro Gabriel Passos",
+  "numero": "189",
+  "rua_no_grafo": true,
+  "canonico": "Rua Ministro Gabriel Passos, 189"
+ },
+ "R. Min. Gabriel Passos, 322": {
+  "tipo": "endereco",
+  "rua": "Rua Ministro Gabriel Passos",
+  "numero": "322",
+  "rua_no_grafo": true,
+  "canonico": "Rua Ministro Gabriel Passos, 322"
+ },
+ "R. Min. Gabriel Passos, 331": {
+  "tipo": "endereco",
+  "rua": "Rua Ministro Gabriel Passos",
+  "numero": "331",
+  "rua_no_grafo": true,
+  "canonico": "Rua Ministro Gabriel Passos, 331"
+ },
+ "R. Nina Barbosa Neves, 30": {
+  "tipo": "endereco",
+  "rua": "Rua Nina Barbosa Neves",
+  "numero": "30",
+  "rua_no_grafo": false,
+  "canonico": "Rua Nina Barbosa Neves, 30"
+ },
+ "R. Olimpia, 186": {
+  "tipo": "endereco",
+  "rua": "Rua Olimpia",
+  "numero": "186",
+  "rua_no_grafo": false,
+  "canonico": "Rua Olimpia, 186"
+ },
+ "R. Padre João Pimentel, 121": {
+  "tipo": "endereco",
+  "rua": "Rua Padre João Pimentel",
+  "numero": "121",
+  "rua_no_grafo": true,
+  "canonico": "Rua Padre João Pimentel, 121"
+ },
+ "R. Padre João Pimentel, 129": {
+  "tipo": "endereco",
+  "rua": "Rua Padre João Pimentel",
+  "numero": "129",
+  "rua_no_grafo": true,
+  "canonico": "Rua Padre João Pimentel, 129"
+ },
+ "R. Padre Machado, 312": {
+  "tipo": "endereco",
+  "rua": "Rua Padre Machado",
+  "numero": "312",
+  "rua_no_grafo": true,
+  "canonico": "Rua Padre Machado, 312"
+ },
+ "R. Padre Machado, 321": {
+  "tipo": "endereco",
+  "rua": "Rua Padre Machado",
+  "numero": "321",
+  "rua_no_grafo": true,
+  "canonico": "Rua Padre Machado, 321"
+ },
+ "R. Padre Rocha, 104": {
+  "tipo": "endereco",
+  "rua": "Rua Padre Rocha",
+  "numero": "104",
+  "rua_no_grafo": true,
+  "canonico": "Rua Padre Rocha, 104"
+ },
+ "R. Padre Rocha, 17": {
+  "tipo": "endereco",
+  "rua": "Rua Padre Rocha",
+  "numero": "17",
+  "rua_no_grafo": true,
+  "canonico": "Rua Padre Rocha, 17"
+ },
+ "R. Padre Rocha, 199": {
+  "tipo": "endereco",
+  "rua": "Rua Padre Rocha",
+  "numero": "199",
+  "rua_no_grafo": true,
+  "canonico": "Rua Padre Rocha, 199"
+ },
+ "R. Padre Rocha, 277": {
+  "tipo": "endereco",
+  "rua": "Rua Padre Rocha",
+  "numero": "277",
+  "rua_no_grafo": true,
+  "canonico": "Rua Padre Rocha, 277"
+ },
+ "R. Padre Rocha, 31": {
+  "tipo": "endereco",
+  "rua": "Rua Padre Rocha",
+  "numero": "31",
+  "rua_no_grafo": true,
+  "canonico": "Rua Padre Rocha, 31"
+ },
+ "R. Paulo Severino, 233": {
+  "tipo": "endereco",
+  "rua": "Rua Paulo Severino",
+  "numero": "233",
+  "rua_no_grafo": true,
+  "canonico": "Rua Paulo Severino, 233"
+ },
+ "R. Paulo Severino, 4": {
+  "tipo": "endereco",
+  "rua": "Rua Paulo Severino",
+  "numero": "4",
+  "rua_no_grafo": true,
+  "canonico": "Rua Paulo Severino, 4"
+ },
+ "R. Pedro Farnese, 276": {
+  "tipo": "endereco",
+  "rua": "Rua Pedro Farnese",
+  "numero": "276",
+  "rua_no_grafo": true,
+  "canonico": "Rua Pedro Farnese, 276"
+ },
+ "R. Pedro Farnese, 454": {
+  "tipo": "endereco",
+  "rua": "Rua Pedro Farnese",
+  "numero": "454",
+  "rua_no_grafo": true,
+  "canonico": "Rua Pedro Farnese, 454"
+ },
+ "R. Pedro Farnese, 501": {
+  "tipo": "endereco",
+  "rua": "Rua Pedro Farnese",
+  "numero": "501",
+  "rua_no_grafo": true,
+  "canonico": "Rua Pedro Farnese, 501"
+ },
+ "R. Pedro Farnese, 688": {
+  "tipo": "endereco",
+  "rua": "Rua Pedro Farnese",
+  "numero": "688",
+  "rua_no_grafo": true,
+  "canonico": "Rua Pedro Farnese, 688"
+ },
+ "R. Pedro Farnese, 719": {
+  "tipo": "endereco",
+  "rua": "Rua Pedro Farnese",
+  "numero": "719",
+  "rua_no_grafo": true,
+  "canonico": "Rua Pedro Farnese, 719"
+ },
+ "R. Pedro Farnese, 721": {
+  "tipo": "endereco",
+  "rua": "Rua Pedro Farnese",
+  "numero": "721",
+  "rua_no_grafo": true,
+  "canonico": "Rua Pedro Farnese, 721"
+ },
+ "R. Profa. Margarida Moreira Neves, 263": {
+  "tipo": "endereco",
+  "rua": "Rua Professora Margarida Moreira Neves",
+  "numero": "263",
+  "rua_no_grafo": true,
+  "canonico": "Rua Professora Margarida Moreira Neves, 263"
+ },
+ "R. Santa Madalena, 132": {
+  "tipo": "endereco",
+  "rua": "Rua Santa Madalena",
+  "numero": "132",
+  "rua_no_grafo": true,
+  "canonico": "Rua Santa Madalena, 132"
+ },
+ "R. Santa Madalena, 146": {
+  "tipo": "endereco",
+  "rua": "Rua Santa Madalena",
+  "numero": "146",
+  "rua_no_grafo": true,
+  "canonico": "Rua Santa Madalena, 146"
+ },
+ "R. Santa Madalena, 469": {
+  "tipo": "endereco",
+  "rua": "Rua Santa Madalena",
+  "numero": "469",
+  "rua_no_grafo": true,
+  "canonico": "Rua Santa Madalena, 469"
+ },
+ "R. Santa Madalena, 470": {
+  "tipo": "endereco",
+  "rua": "Rua Santa Madalena",
+  "numero": "470",
+  "rua_no_grafo": true,
+  "canonico": "Rua Santa Madalena, 470"
+ },
+ "R. Santo Agostinho, 210": {
+  "tipo": "endereco",
+  "rua": "Rua Santo Agostinho",
+  "numero": "210",
+  "rua_no_grafo": true,
+  "canonico": "Rua Santo Agostinho, 210"
+ },
+ "R. Santo Agostinho, 49": {
+  "tipo": "endereco",
+  "rua": "Rua Santo Agostinho",
+  "numero": "49",
+  "rua_no_grafo": true,
+  "canonico": "Rua Santo Agostinho, 49"
+ },
+ "R. Santo Agostinho, 88": {
+  "tipo": "endereco",
+  "rua": "Rua Santo Agostinho",
+  "numero": "88",
+  "rua_no_grafo": true,
+  "canonico": "Rua Santo Agostinho, 88"
+ },
+ "R. Sao José Operario, 361": {
+  "tipo": "endereco",
+  "rua": "Rua São José Operário",
+  "numero": "361",
+  "rua_no_grafo": true,
+  "canonico": "Rua São José Operário, 361"
+ },
+ "R. Sao José Operario, 362": {
+  "tipo": "endereco",
+  "rua": "Rua São José Operário",
+  "numero": "362",
+  "rua_no_grafo": true,
+  "canonico": "Rua São José Operário, 362"
+ },
+ "R. Sao José Operario, 48": {
+  "tipo": "endereco",
+  "rua": "Rua São José Operário",
+  "numero": "48",
+  "rua_no_grafo": true,
+  "canonico": "Rua São José Operário, 48"
+ },
+ "R. Sao José Operario, 51": {
+  "tipo": "endereco",
+  "rua": "Rua São José Operário",
+  "numero": "51",
+  "rua_no_grafo": true,
+  "canonico": "Rua São José Operário, 51"
+ },
+ "R. Sao José Operario, 512": {
+  "tipo": "endereco",
+  "rua": "Rua São José Operário",
+  "numero": "512",
+  "rua_no_grafo": true,
+  "canonico": "Rua São José Operário, 512"
+ },
+ "R. Sao José Operario, 553": {
+  "tipo": "endereco",
+  "rua": "Rua São José Operário",
+  "numero": "553",
+  "rua_no_grafo": true,
+  "canonico": "Rua São José Operário, 553"
+ },
+ "R. Sao José Operario, 680": {
+  "tipo": "endereco",
+  "rua": "Rua São José Operário",
+  "numero": "680",
+  "rua_no_grafo": true,
+  "canonico": "Rua São José Operário, 680"
+ },
+ "R. Sao José Operario, 691": {
+  "tipo": "endereco",
+  "rua": "Rua São José Operário",
+  "numero": "691",
+  "rua_no_grafo": true,
+  "canonico": "Rua São José Operário, 691"
+ },
+ "R. Sao João, 124": {
+  "tipo": "endereco",
+  "rua": "Rua São João",
+  "numero": "124",
+  "rua_no_grafo": true,
+  "canonico": "Rua São João, 124"
+ },
+ "R. Sao João, 159": {
+  "tipo": "endereco",
+  "rua": "Rua São João",
+  "numero": "159",
+  "rua_no_grafo": true,
+  "canonico": "Rua São João, 159"
+ },
+ "R. Sao João, 349": {
+  "tipo": "endereco",
+  "rua": "Rua São João",
+  "numero": "349",
+  "rua_no_grafo": true,
+  "canonico": "Rua São João, 349"
+ },
+ "R. Sao João, 354": {
+  "tipo": "endereco",
+  "rua": "Rua São João",
+  "numero": "354",
+  "rua_no_grafo": true,
+  "canonico": "Rua São João, 354"
+ },
+ "R. São Matheus de Lucena": {
+  "tipo": "endereco",
+  "rua": "Rua São Matheus de Lucena",
+  "numero": null,
+  "rua_no_grafo": false,
+  "canonico": "Rua São Matheus de Lucena"
+ },
+ "R. Tome Portes Del Rei, 185": {
+  "tipo": "endereco",
+  "rua": "Rua Tomé Portes Del Rei",
+  "numero": "185",
+  "rua_no_grafo": true,
+  "canonico": "Rua Tomé Portes Del Rei, 185"
+ },
+ "R. Ver. Vicente Cantelmo, 210": {
+  "tipo": "endereco",
+  "rua": "Rua Vereador Vicente Cantelmo",
+  "numero": "210",
+  "rua_no_grafo": true,
+  "canonico": "Rua Vereador Vicente Cantelmo, 210"
+ },
+ "R. Ver. Vicente Cantelmo, 380": {
+  "tipo": "endereco",
+  "rua": "Rua Vereador Vicente Cantelmo",
+  "numero": "380",
+  "rua_no_grafo": true,
+  "canonico": "Rua Vereador Vicente Cantelmo, 380"
+ },
+ "R. Ver. Vicente Cantelmo, 775": {
+  "tipo": "endereco",
+  "rua": "Rua Vereador Vicente Cantelmo",
+  "numero": "775",
+  "rua_no_grafo": true,
+  "canonico": "Rua Vereador Vicente Cantelmo, 775"
+ },
+ "R. Ver. Vicente Cantelmo, 995": {
+  "tipo": "endereco",
+  "rua": "Rua Vereador Vicente Cantelmo",
+  "numero": "995",
+  "rua_no_grafo": true,
+  "canonico": "Rua Vereador Vicente Cantelmo, 995"
+ },
+ "R. Vereador Ernesto Braga, 112": {
+  "tipo": "endereco",
+  "rua": "Rua Vereador Ernesto Braga",
+  "numero": "112",
+  "rua_no_grafo": false,
+  "canonico": "Rua Vereador Ernesto Braga, 112"
+ },
+ "R. Vereador Ernesto Braga, 185": {
+  "tipo": "endereco",
+  "rua": "Rua Vereador Ernesto Braga",
+  "numero": "185",
+  "rua_no_grafo": false,
+  "canonico": "Rua Vereador Ernesto Braga, 185"
+ },
+ "R. Vereador Ernesto Braga, 30": {
+  "tipo": "endereco",
+  "rua": "Rua Vereador Ernesto Braga",
+  "numero": "30",
+  "rua_no_grafo": false,
+  "canonico": "Rua Vereador Ernesto Braga, 30"
+ },
+ "R. Vereador Ernesto Braga, 8": {
+  "tipo": "endereco",
+  "rua": "Rua Vereador Ernesto Braga",
+  "numero": "8",
+  "rua_no_grafo": false,
+  "canonico": "Rua Vereador Ernesto Braga, 8"
+ },
+ "R. Vitória Régia, 597": {
+  "tipo": "endereco",
+  "rua": "Rua Vitória Régia",
+  "numero": "597",
+  "rua_no_grafo": true,
+  "canonico": "Rua Vitória Régia, 597"
+ },
+ "R. das Açucenas, 263": {
+  "tipo": "endereco",
+  "rua": "Rua das Açucenas",
+  "numero": "263",
+  "rua_no_grafo": true,
+  "canonico": "Rua das Açucenas, 263"
+ },
+ "R. das Açucenas, 276": {
+  "tipo": "endereco",
+  "rua": "Rua das Açucenas",
+  "numero": "276",
+  "rua_no_grafo": true,
+  "canonico": "Rua das Açucenas, 276"
+ },
+ "R. das Orquídeas, 186": {
+  "tipo": "endereco",
+  "rua": "Rua das Orquídeas",
+  "numero": "186",
+  "rua_no_grafo": true,
+  "canonico": "Rua das Orquídeas, 186"
+ },
+ "R. das Orquídeas, 272": {
+  "tipo": "endereco",
+  "rua": "Rua das Orquídeas",
+  "numero": "272",
+  "rua_no_grafo": true,
+  "canonico": "Rua das Orquídeas, 272"
+ },
+ "R. das Orquídeas, 331": {
+  "tipo": "endereco",
+  "rua": "Rua das Orquídeas",
+  "numero": "331",
+  "rua_no_grafo": true,
+  "canonico": "Rua das Orquídeas, 331"
+ },
+ "R. dos Crisantemos, 273": {
+  "tipo": "endereco",
+  "rua": "Rua dos Crisântemos",
+  "numero": "273",
+  "rua_no_grafo": true,
+  "canonico": "Rua dos Crisântemos, 273"
+ },
+ "R. dos Crisantemos, 321": {
+  "tipo": "endereco",
+  "rua": "Rua dos Crisântemos",
+  "numero": "321",
+  "rua_no_grafo": true,
+  "canonico": "Rua dos Crisântemos, 321"
+ },
+ "Rod. Acesso Trevo Tejuco": {
+  "tipo": "endereco",
+  "rua": "Rodovia Acesso Trevo Tejuco",
+  "numero": null,
+  "rua_no_grafo": false,
+  "canonico": "Rodovia Acesso Trevo Tejuco"
+ },
+ "Rod. Miguel Batista BR265": {
+  "tipo": "endereco",
+  "rua": "Rodovia Miguel Batista",
+  "numero": null,
+  "rua_no_grafo": false,
+  "canonico": "Rodovia Miguel Batista"
+ },
+ "Rod. Miguel Batista, BR265": {
+  "tipo": "endereco",
+  "rua": "Rodovia Miguel Batista",
+  "numero": null,
+  "rua_no_grafo": false,
+  "canonico": "Rodovia Miguel Batista"
+ },
+ "Rodoviária": {
+  "tipo": "nomeado",
+  "canonico": "Rodoviária"
+ },
+ "Rua Paulo Freitas, 75": {
+  "tipo": "endereco",
+  "rua": "Rua Paulo Freitas",
+  "numero": "75",
+  "rua_no_grafo": true,
+  "canonico": "Rua Paulo Freitas, 75"
+ },
+ "Santa Casa": {
+  "tipo": "nomeado",
+  "canonico": "Santa Casa"
+ },
+ "Terminal Rodoviário": {
+  "tipo": "nomeado",
+  "canonico": "Terminal Rodoviário"
+ },
+ "Terminal Turístico": {
+  "tipo": "nomeado",
+  "canonico": "Terminal Turístico"
+ },
+ "Trevo Bonfim": {
+  "tipo": "nomeado",
+  "canonico": "Trevo Bonfim"
+ },
+ "Trevo Rio das Mortes": {
+  "tipo": "nomeado",
+  "canonico": "Trevo Rio das Mortes"
+ },
+ "Tv. Henriqueta Conceicao, 21": {
+  "tipo": "endereco",
+  "rua": "Travessa Henriqueta Conceicao",
+  "numero": "21",
+  "rua_no_grafo": false,
+  "canonico": "Travessa Henriqueta Conceicao, 21"
+ },
+ "UNIPTAN": {
+  "tipo": "nomeado",
+  "canonico": "UNIPTAN"
+ },
+ "VIVA VIDA": {
+  "tipo": "nomeado",
+  "canonico": "VIVA VIDA"
+ }
+}
