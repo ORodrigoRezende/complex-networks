@@ -85,19 +85,33 @@ def no_mais_proximo(lat, lon):
 ruas = defaultdict(list); ruas_arestas = defaultdict(list)
 for u, v, d in G.edges(data=True):
     if d.get("name"):
-        nome = d["name"] if not d["name"].startswith("[") else ast.literal_eval(d["name"])[0]
-        ruas_arestas[norm(nome)].append((u, v, d["length"]))
-        for n in (u, v): ruas[norm(nome)].append((G.nodes[n]["y"], G.nodes[n]["x"]))
+        nomes = ast.literal_eval(d["name"]) if d["name"].startswith("[") else [d["name"]]
+        for nome in nomes:
+            k_nome = norm(nome)
+            ruas_arestas[k_nome].append((u, v, d["length"]))
+            for n in (u, v): ruas[k_nome].append((G.nodes[n]["y"], G.nodes[n]["x"]))
 ruas = {k: np.array(v) for k, v in ruas.items()}
 nos_da_rua = {k: sorted({n for u, v, _ in e for n in (u, v)}) for k, e in ruas_arestas.items()}
+ALIASES_GRAFO = {
+    "avenida vicente rosa": "rua vicente rosa",
+    "rua joao wilsom": "rua joao wilson de souza",
+    "avenida trinta e um de marco": "avenida 31 de marco",
+}
+def _sem_tipo(k): return re.sub(r"^(rua|avenida|travessa|rodovia|praca)\s+", "", k)
+_ruas_sem_tipo = {}
+for _k in ruas: _ruas_sem_tipo.setdefault(_sem_tipo(_k), _k)
 
 def rua_da_parada(c):
     m = re.match(r"(.+?),\s*\d+[A-Za-z]?$", c)
     k = norm(m.group(1)) if m else None
     if k is None: return None
+    k = ALIASES_GRAFO.get(k, k)
     if k in ruas: return k
-    r = difflib.get_close_matches(k, list(ruas), 1, 0.85)
-    return r[0] if r else None
+    corpo = _sem_tipo(k)
+    if len(corpo) >= 6:
+        r = difflib.get_close_matches(corpo, list(_ruas_sem_tipo), 1, 0.85)
+        if r: return _ruas_sem_tipo[r[0]]
+    return None
 
 def num_e_rua(c):
     m = re.match(r"(.+?),\s*(\d+)[A-Za-z]?$", c)
@@ -148,6 +162,7 @@ box = (xy[:, 0].min() - .02, xy[:, 0].max() + .02, xy[:, 1].min() - .02, xy[:, 1
 SERVICO = "google" if GKEY else "nominatim"
 cache = {r["canonico"]: r for r in le_csv(PROCESSADOS / "geocache.csv") if "canonico" in r and "precisao" in r
          and (OFFLINE or r.get("servico") == SERVICO)}   # não mistura resultados do Nominatim com os do Google
+cache_norm = {norm(k): v for k, v in cache.items()}
 
 def geocode_google(q):
     import requests
@@ -188,12 +203,13 @@ try:
             r, serv = consulta(p["consulta_geocoder"])
             if len(cache) % 25 == 0: print(f"  geocodificando... {len(cache)} consultas feitas", flush=True)
             cache[c] = dict(canonico=c, lat=r[0] if r else "", lon=r[1] if r else "", precisao=r[2] if r else "", servico=serv)
-        if c in cache and cache[c]["lat"] != "":
-            lat, lon, prec = float(cache[c]["lat"]), float(cache[c]["lon"]), cache[c]["precisao"]
+        item_cache = cache.get(c) or cache_norm.get(norm(c))
+        if item_cache is not None and item_cache["lat"] != "":
+            lat, lon, prec = float(item_cache["lat"]), float(item_cache["lon"]), item_cache["precisao"]
             if not (box[0] < lat < box[1] and box[2] < lon < box[3]): rejeitado[c] = "geocodificador devolveu ponto fora da cidade"; continue
             k = info.get(c, (None,))[0]
-            if k is not None and dist_m(lat, lon, ruas[k]).min() > LIMITE_RUA_M: rejeitado[c] = f"geocodificador devolveu ponto a >{LIMITE_RUA_M} m da rua"; continue
-            geo[c] = (lat, lon, prec, cache[c]["servico"])
+            if k is not None and prec != "alta" and dist_m(lat, lon, ruas[k]).min() > LIMITE_RUA_M: rejeitado[c] = f"geocodificador devolveu ponto a >{LIMITE_RUA_M} m da rua"; continue
+            geo[c] = (lat, lon, prec, item_cache["servico"])
 except RuntimeError as e:
     salva_cache()
     sys.exit(f"\nParou: {e}\nO que já foi consultado ficou salvo em geocache.csv; corrija o problema e rode de novo.")
@@ -209,17 +225,18 @@ def dists_de(n):
     if n not in _dij: _dij[n] = nx.single_source_dijkstra_path_length(U, n, cutoff=4000, weight="length")
     return _dij[n]
 
-def candidatos(c):
+def candidatos(c, geo_ativo):
     """(nós candidatos, custo de escolher cada um) para a parada c."""
     if SEM_ROTA:
         return [], np.zeros(0)
     if c in res and res[c]["fonte"] == "manual":
         return [no_mais_proximo(res[c]["lat"], res[c]["lon"])[0]], np.zeros(1)
     k = info.get(c, (None, None))[0] if not SEM_NUM else None
-    if c in geo:
-        lat, lon, prec, _ = geo[c]
+    if c in geo_ativo:
+        lat, lon, prec, _ = geo_ativo[c]
         d = dist_m(lat, lon, xy); perto = [ids[j] for j in np.argsort(d)[:60] if d[j] < 400]
-        nos = list(dict.fromkeys(perto + (nos_da_rua[k] if k else [])))
+        extra_rua = nos_da_rua[k] if (k and (not perto or prec != "alta" or dist_m(lat, lon, ruas[k]).min() <= 1000)) else []
+        nos = list(dict.fromkeys(perto + extra_rua))
         dd = np.array([dist_m(lat, lon, np.array([[G.nodes[n]["y"], G.nodes[n]["x"]]]))[0] for n in nos])
         return nos, PESO.get(prec, .5) * np.minimum(dd, 2000)
     if k: return nos_da_rua[k], np.zeros(len(nos_da_rua[k]))
@@ -232,47 +249,48 @@ def custo_transicao(D, g, mesma, dn):
     de = Dm / g
     return 0.3 * de + np.maximum(0, de - 600)
 
-votos = defaultdict(lambda: defaultdict(int))
-cand_cache = {}
-for nome, seq in linhas.items():
-    itens = []
-    for i, c in enumerate(seq):
-        if c not in cand_cache: cand_cache[c] = candidatos(c)
-        if len(cand_cache[c][0]): itens.append((i, c, *cand_cache[c]))
-    if len(itens) < 2: continue
-    custo = itens[0][3].copy(); volta = []
-    for (i0, c0, k0, e0), (i1, c1, k1, e1) in zip(itens, itens[1:]):
-        D = np.array([[dists_de(a_).get(b_, np.nan) for b_ in k1] for a_ in k0])
-        r0, r1 = info.get(c0, (None, None)), info.get(c1, (None, None))
-        mesma = r0[0] is not None and r0[0] == r1[0] and r0[1] and r1[1]
-        tot = custo[:, None] + custo_transicao(D, i1 - i0, mesma, abs(r0[1] - r1[1]) if mesma else 0) + e1[None, :]
-        volta.append(tot.argmin(axis=0)); custo = tot.min(axis=0)
-    j = int(custo.argmin()); escolha = [j]
-    for v in reversed(volta): j = int(v[j]); escolha.append(j)
-    escolha.reverse()
-    for (i, c, ks, _), j in zip(itens, escolha): votos[c][ks[j]] += 1
+def resolver_por_rota(geo_ativo):
+    votos = defaultdict(lambda: defaultdict(int))
+    cand_cache = {}
+    for nome, seq in linhas.items():
+        itens = []
+        for i, c in enumerate(seq):
+            if c not in cand_cache: cand_cache[c] = candidatos(c, geo_ativo)
+            if len(cand_cache[c][0]): itens.append((i, c, *cand_cache[c]))
+        if len(itens) < 2: continue
+        custo = itens[0][3].copy(); volta = []
+        for (i0, c0, k0, e0), (i1, c1, k1, e1) in zip(itens, itens[1:]):
+            D = np.array([[dists_de(a_).get(b_, np.nan) for b_ in k1] for a_ in k0])
+            r0, r1 = info.get(c0, (None, None)), info.get(c1, (None, None))
+            mesma = r0[0] is not None and r0[0] == r1[0] and r0[1] and r1[1]
+            tot = custo[:, None] + custo_transicao(D, i1 - i0, mesma, abs(r0[1] - r1[1]) if mesma else 0) + e1[None, :]
+            volta.append(tot.argmin(axis=0)); custo = tot.min(axis=0)
+        j = int(custo.argmin()); escolha = [j]
+        for v in reversed(volta): j = int(v[j]); escolha.append(j)
+        escolha.reverse()
+        for (i, c, ks, _), j in zip(itens, escolha): votos[c][ks[j]] += 1
+    return votos
 
-for c in paradas:
-    if c in res: continue
-    if c in votos:
-        ordem = sorted(votos[c].items(), key=lambda x: -x[1]); n = ordem[0][0]
-        lat_n, lon_n = G.nodes[n]["y"], G.nodes[n]["x"]
-        disc = len(ordem) > 1 and dist_m(lat_n, lon_n, np.array([[G.nodes[ordem[1][0]]["y"], G.nodes[ordem[1][0]]["x"]]]))[0] > 300
-        if c in geo:
-            lat, lon, prec, serv = geo[c]
-            dg = dist_m(lat, lon, np.array([[lat_n, lon_n]]))[0]
-            if dg <= TOLERANCIA_GEO_M: set_res(c, lat, lon, serv, "" if prec != "baixa" else "geocodificador pouco preciso")
-            else: set_res(c, lat_n, lon_n, "rota_e_numero", f"geocodificação descartada: a {dg:.0f} m da posição coerente com a rota")
-        else:
-            set_res(c, lat_n, lon_n, "rota_e_numero", "linhas discordam sobre a posição" if disc else "")
-    elif c in geo:
-        lat, lon, prec, serv = geo[c]; set_res(c, lat, lon, serv, "geocodificador pouco preciso" if prec == "baixa" else "")
-
-# ======================= 4. o que sobrou =======================
-for c, p in paradas.items():                                   # centro da rua
-    if SEM_CENTRO_RUA or c in res or p["tipo"] != "endereco": continue
-    k = rua_da_parada(c)
-    if k is not None: pts = ruas[k]; set_res(c, pts[:, 0].mean(), pts[:, 1].mean(), "centro_da_rua")
+def preencher_posicoes(geo_ativo):
+    for c in list(res):
+        if res[c]["fonte"] != "manual": del res[c]
+    votos = resolver_por_rota(geo_ativo)
+    for c in paradas:
+        if c in res: continue
+        if c in votos:
+            ordem = sorted(votos[c].items(), key=lambda x: -x[1]); n = ordem[0][0]
+            lat_n, lon_n = G.nodes[n]["y"], G.nodes[n]["x"]
+            disc = len(ordem) > 1 and dist_m(lat_n, lon_n, np.array([[G.nodes[ordem[1][0]]["y"], G.nodes[ordem[1][0]]["x"]]]))[0] > 300
+            if c in geo_ativo:
+                lat, lon, prec, serv = geo_ativo[c]
+                dg = dist_m(lat, lon, np.array([[lat_n, lon_n]]))[0]
+                tol = 400 if prec == "alta" else TOLERANCIA_GEO_M
+                if dg <= tol: set_res(c, lat, lon, serv, "" if prec != "baixa" else "geocodificador pouco preciso")
+                else: set_res(c, lat_n, lon_n, "rota_e_numero", f"geocodificação descartada: a {dg:.0f} m da posição coerente com a rota")
+            else:
+                set_res(c, lat_n, lon_n, "rota_e_numero", "linhas discordam sobre a posição" if disc else "")
+        elif c in geo_ativo:
+            lat, lon, prec, serv = geo_ativo[c]; set_res(c, lat, lon, serv, "geocodificador pouco preciso" if prec == "baixa" else "")
 
 def vizinhos_resolvidos(c, firmes):
     out = []
@@ -292,27 +310,62 @@ def posicao_entre(seq, i, ant, nxt):
     n = caminho[int(np.abs(acum - acum[-1] * (i - ant) / (nxt - ant)).argmin())]
     return G.nodes[n]["y"], G.nodes[n]["x"]
 
-for firmes in (() if SEM_VIZINHANCA else (True, False)):         # vizinhança: entre anterior e próxima
-    mudou = True
-    while mudou:
-        mudou = False
-        for c in paradas:
-            if c in res: continue
-            cs = []
-            for seq, i, ant, nxt in vizinhos_resolvidos(c, firmes):
-                if ant is not None and nxt is not None and seq[ant] != seq[nxt]:
-                    try: cs.append(posicao_entre(seq, i, ant, nxt))
-                    except nx.NetworkXNoPath: pass
-            if cs:
-                incons = len(cs) > 1 and max(dist_m(cs[0][0], cs[0][1], np.array(cs))) > 300
-                set_res(c, cs[0][0], cs[0][1], "vizinhanca", "linhas discordam sobre a posição" if incons else ""); mudou = True
+def preencher_restantes():
+    for c, p in paradas.items():                                   # centro da rua
+        if SEM_CENTRO_RUA or c in res or p["tipo"] != "endereco": continue
+        k = rua_da_parada(c)
+        if k is not None: pts = ruas[k]; set_res(c, pts[:, 0].mean(), pts[:, 1].mean(), "centro_da_rua")
+    for firmes in (() if SEM_VIZINHANCA else (True, False)):         # vizinhança: entre anterior e próxima
+        mudou = True
+        while mudou:
+            mudou = False
+            for c in paradas:
+                if c in res: continue
+                cs = []
+                for seq, i, ant, nxt in vizinhos_resolvidos(c, firmes):
+                    if ant is not None and nxt is not None and seq[ant] != seq[nxt]:
+                        try: cs.append(posicao_entre(seq, i, ant, nxt))
+                        except nx.NetworkXNoPath: pass
+                if cs:
+                    incons = len(cs) > 1 and max(dist_m(cs[0][0], cs[0][1], np.array(cs))) > 300
+                    set_res(c, cs[0][0], cs[0][1], "vizinhanca", "linhas discordam sobre a posição" if incons else ""); mudou = True
+    for c in (() if SEM_VIZINHANCA_UNICA else paradas):             # início/fim de linha: só um vizinho
+        if c in res: continue
+        for seq, i, ant, nxt in vizinhos_resolvidos(c, False):
+            j = ant if ant is not None else nxt
+            if j is not None:
+                set_res(c, res[seq[j]]["lat"], res[seq[j]]["lon"], "vizinhanca_unica", "só um vizinho resolvido (início/fim de linha)"); break
 
-for c in (() if SEM_VIZINHANCA_UNICA else paradas):             # início/fim de linha: só um vizinho
-    if c in res: continue
-    for seq, i, ant, nxt in vizinhos_resolvidos(c, False):
-        j = ant if ant is not None else nxt
-        if j is not None:
-            set_res(c, res[seq[j]]["lat"], res[seq[j]]["lon"], "vizinhanca_unica", "só um vizinho resolvido (início/fim de linha)"); break
+def detectar_saltos_descartaveis():
+    descartar = set()
+    for seq in linhas.values():
+        for i in range(1, len(seq) - 1):
+            a, b, c3 = seq[i - 1], seq[i], seq[i + 1]
+            if a == b or b == c3 or a == c3 or not all(x in res for x in (a, b, c3)): continue
+            if res[b]["fonte"] == "manual" or (b in geo and geo[b][2] == "alta"): continue
+            da = dist_m(res[b]["lat"], res[b]["lon"], np.array([[res[a]["lat"], res[a]["lon"]]]))[0]
+            dc = dist_m(res[b]["lat"], res[b]["lon"], np.array([[res[c3]["lat"], res[c3]["lon"]]]))[0]
+            dac = dist_m(res[a]["lat"], res[a]["lon"], np.array([[res[c3]["lat"], res[c3]["lon"]]]))[0]
+            if da > 1000 and dc > 1000 and (da + dc) > 1.8 * max(dac, 400):
+                descartar.add(b)
+    return descartar
+
+preencher_posicoes(geo)
+preencher_restantes()
+outliers_geo = [b for b in detectar_saltos_descartaveis() if b in geo]
+if outliers_geo:
+    for b in outliers_geo:
+        geo.pop(b, None)
+        rejeitado[b] = "geocodificação descartada: salto inconsistente com a rota"
+    preencher_posicoes(geo)
+    preencher_restantes()
+if not SEM_VIZINHANCA:
+    outliers_pos = detectar_saltos_descartaveis()
+    if outliers_pos:
+        for b in outliers_pos:
+            res.pop(b, None)
+            rejeitado.setdefault(b, "posição inicial descartada: salto inconsistente com a rota")
+        preencher_restantes()
 
 # ======================= checagens =======================
 alerta = defaultdict(list)
@@ -330,9 +383,46 @@ for seq in linhas.values():
                 alerta[b].append(f"salto: a {da:.0f} m e {dc:.0f} m dos vizinhos na linha (posição errada?)")
 
 # ======================= grafo: nós das paradas + linhas seguindo as ruas =======================
+def candidatos_no_rua(lat, lon):
+    d = dist_m(lat, lon, xy); dmin = float(d.min())
+    lim = min(dmin + 25.0, max(dmin + 5.0, 55.0))
+    js = [int(j) for j in np.argsort(d)[:8] if d[j] <= lim]
+    return [(ids[j], float(d[j])) for j in js]
+
+_dij_dir = {}
+def dist_dir(u, v):
+    if u not in _dij_dir: _dij_dir[u] = nx.single_source_dijkstra_path_length(Dg, u, cutoff=6000, weight="length")
+    return _dij_dir[u].get(v, 1e6)
+
+_cands_rua = {c: candidatos_no_rua(r["lat"], r["lon"]) for c, r in res.items()}
+_votos_rua = defaultdict(lambda: defaultdict(int))
+for _seq in linhas.values():
+    _sq = [p for p in _seq if p in res]
+    if len(_sq) < 2: continue
+    _cs = [_cands_rua[c] for c in _sq]
+    _cost = [2.0 * d for _, d in _cs[0]]; _back = []
+    for _prev, _cur in zip(_cs, _cs[1:]):
+        _nc, _bk = [], []
+        for _nb, _db in _cur:
+            _bc, _bi = 1e12, 0
+            for _i, (_na, _) in enumerate(_prev):
+                _tot = _cost[_i] + dist_dir(_na, _nb) + 2.0 * _db
+                if _tot < _bc: _bc, _bi = _tot, _i
+            _nc.append(_bc); _bk.append(_bi)
+        _cost = _nc; _back.append(_bk)
+    _idx = int(np.argmin(_cost)); _ch = [_idx]
+    for _bk in reversed(_back): _idx = _bk[_idx]; _ch.append(_idx)
+    _ch.reverse()
+    for _c, _cand, _j in zip(_sq, _cs, _ch):
+        _votos_rua[_c][_cand[_j][0]] += 1
+
 nid = {}
 for i, (c, r) in enumerate(sorted(res.items())):
-    j, d = no_mais_proximo(r["lat"], r["lon"])
+    if c in _votos_rua:
+        j = max(_votos_rua[c].items(), key=lambda x: x[1])[0]
+        d = next(dd for nn, dd in _cands_rua[c] if nn == j)
+    else:
+        j, d = _cands_rua[c][0]
     if d > LIMITE_ENCAIXE_M: alerta[c].append(f"encaixe longe da rua ({d:.0f} m)")
     r["no_rua"], r["dist_encaixe"] = j, d
     n = f"parada_{i}"; nid[c] = n

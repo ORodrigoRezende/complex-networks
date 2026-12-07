@@ -1,59 +1,38 @@
 ﻿status,parada,tipo,fonte,lat,lon,problemas
-REVISAR,"Avenida Domingos Pinto Camarano, 130",endereco,rota_e_numero,-21.1106654,-44.2380542,geocodificação descartada: a 329 m da posição coerente com a rota | posição aproximada (rota_e_numero)
-REVISAR,"Avenida Domingos Pinto Camarano, 377",endereco,rota_e_numero,-21.114907,-44.2360798,posição aproximada (rota_e_numero) | geocodificador devolveu ponto a >300 m da rua
-REVISAR,"Avenida Josué de Queiroz, 2841",endereco,rota_e_numero,-21.1421402,-44.2274929,geocodificação descartada: a 256 m da posição coerente com a rota | posição aproximada (rota_e_numero)
-REVISAR,"Avenida Josué de Queiroz, 3288",endereco,rota_e_numero,-21.1458815,-44.2299116,geocodificação descartada: a 224 m da posição coerente com a rota | posição aproximada (rota_e_numero)
-REVISAR,"Avenida Josué de Queiroz, 3688",endereco,rota_e_numero,-21.1413721,-44.2269162,geocodificação descartada: a 285 m da posição coerente com a rota | posição aproximada (rota_e_numero)
-REVISAR,"Avenida Prefeito Lourival Gonçalves de Andrade, 5",endereco,rota_e_numero,-21.1374297,-44.2467697,geocodificação descartada: a 173 m da posição coerente com a rota | posição aproximada (rota_e_numero)
-REVISAR,"Avenida do Contorno, 173",endereco,rota_e_numero,-21.1210341,-44.2330639,geocodificação descartada: a 499 m da posição coerente com a rota | posição aproximada (rota_e_numero)
-REVISAR,"Avenida do Contorno, 9",endereco,rota_e_numero,-21.1210341,-44.2330639,geocodificação descartada: a 445 m da posição coerente com a rota | posição aproximada (rota_e_numero)
-REVISAR,C. Independente,nomeado,rota_e_numero,-21.1343022,-44.2548201,geocodificação descartada: a 362 m da posição coerente com a rota | posição aproximada (rota_e_numero) | salto: a 1855 m e 2696 m dos vizinhos na linha (posição errada?)
+REVISAR,C. Independente,nomeado,vizinhanca,-21.1210341,-44.2330639,posição aproximada (vizinhanca) | geocodificação descartada: salto inconsistente com a rota
 REVISAR,HOSPITAL,nomeado,vizinhanca,-21.1348042,-44.2590589,posição aproximada (vizinhanca)
-REVISAR,João dos Santos,nomeado,rota_e_numero,-21.1148091,-44.2307735,geocodificação descartada: a 376 m da posição coerente com a rota | posição aproximada (rota_e_numero)
-REVISAR,Ponto INOOCOP,nomeado,rota_e_numero,-21.1267564,-44.2388714,geocodificação descartada: a 271 m da posição coerente com a rota | posição aproximada (rota_e_numero)
-REVISAR,Posto Ale,nomeado,rota_e_numero,-21.1252808,-44.2467024,geocodificação descartada: a 248 m da posição coerente com a rota | posição aproximada (rota_e_numero)
-REVISAR,"Posto Jacaré, BR265",nomeado,google,-21.1805935,-44.3113035,geocodificador pouco preciso | salto: a 9281 m e 8025 m dos vizinhos na linha (posição errada?) | encaixe longe da rua (3186 m)
-REVISAR,Rodovia Acesso Trevo Tejuco,endereco,rota_e_numero,-21.1675914,-44.280603,geocodificação descartada: a 289 m da posição coerente com a rota | posição aproximada (rota_e_numero) | salto: a 3620 m e 2877 m dos vizinhos na linha (posição errada?)
-REVISAR,Rodovia Miguel Batista,endereco,rota_e_numero,-21.1501769,-44.251114,geocodificação descartada: a 373 m da posição coerente com a rota | posição aproximada (rota_e_numero)
-REVISAR,"Rua Américo Deodoro, 18",endereco,rota_e_numero,-21.0908318,-44.234623,geocodificação descartada: a 225 m da posição coerente com a rota | posição aproximada (rota_e_numero)
-REVISAR,"Rua Américo Longati, 1141",endereco,rota_e_numero,-21.0785299,-44.234692,posição aproximada (rota_e_numero) | geocodificador devolveu ponto a >300 m da rua
-REVISAR,"Rua Américo Longati, 1417",endereco,rota_e_numero,-21.0798714,-44.2342092,posição aproximada (rota_e_numero) | geocodificador devolveu ponto a >300 m da rua
-REVISAR,"Rua Américo Longati, 511",endereco,rota_e_numero,-21.0798714,-44.2342092,posição aproximada (rota_e_numero) | geocodificador devolveu ponto a >300 m da rua
-REVISAR,"Rua Antônio Crino, 167",endereco,rota_e_numero,-21.1350535,-44.262428,geocodificação descartada: a 247 m da posição coerente com a rota | posição aproximada (rota_e_numero)
-REVISAR,"Rua Antônio Crino, 265",endereco,rota_e_numero,-21.1348602,-44.2614314,geocodificação descartada: a 268 m da posição coerente com a rota | posição aproximada (rota_e_numero)
-REVISAR,"Rua Antônio de Abreu, 135",endereco,rota_e_numero,-21.1427375,-44.256949,geocodificação descartada: a 217 m da posição coerente com a rota | posição aproximada (rota_e_numero)
-REVISAR,"Rua B G, 121",endereco,rota_e_numero,-21.1465525,-44.2603279,geocodificação descartada: a 393 m da posição coerente com a rota | posição aproximada (rota_e_numero)
-REVISAR,"Rua Dez, 482",endereco,rota_e_numero,-21.1191089,-44.2578602,posição aproximada (rota_e_numero) | geocodificador devolveu ponto a >300 m da rua | salto: a 2340 m e 1816 m dos vizinhos na linha (posição errada?)
+REVISAR,João dos Santos,nomeado,vizinhanca,-21.1211558,-44.2465446,posição aproximada (vizinhanca) | geocodificação descartada: salto inconsistente com a rota
+REVISAR,Ponto INOOCOP,nomeado,rota_e_numero,-21.1254626,-44.2371851,geocodificação descartada: a 219 m da posição coerente com a rota | posição aproximada (rota_e_numero)
+REVISAR,Posto Ale,nomeado,vizinhanca,-21.1129003,-44.2399022,posição aproximada (vizinhanca) | geocodificação descartada: salto inconsistente com a rota
+REVISAR,"Posto Jacaré, BR265",nomeado,vizinhanca,-21.1463299,-44.2358574,posição aproximada (vizinhanca) | geocodificação descartada: salto inconsistente com a rota
+REVISAR,Rodovia Acesso Trevo Tejuco,endereco,vizinhanca,-21.1490866,-44.2525474,posição aproximada (vizinhanca) | geocodificação descartada: salto inconsistente com a rota
+REVISAR,Rodovia Miguel Batista,endereco,rota_e_numero,-21.151333,-44.2507713,geocodificação descartada: a 383 m da posição coerente com a rota | posição aproximada (rota_e_numero)
+REVISAR,"Rua AF, 222",endereco,vizinhanca,-21.1469624,-44.2562809,posição aproximada (vizinhanca)
+REVISAR,"Rua Américo Longati, 1141",endereco,rota_e_numero,-21.0785299,-44.234692,geocodificação descartada: a 862 m da posição coerente com a rota | posição aproximada (rota_e_numero)
+REVISAR,"Rua Américo Longati, 1417",endereco,rota_e_numero,-21.0798714,-44.2342092,geocodificação descartada: a 1146 m da posição coerente com a rota | posição aproximada (rota_e_numero)
+REVISAR,"Rua Américo Longati, 511",endereco,rota_e_numero,-21.0798714,-44.2342092,geocodificação descartada: a 727 m da posição coerente com a rota | posição aproximada (rota_e_numero)
+REVISAR,"Rua Antônio Floriano da Silva, 167",endereco,rota_e_numero,-21.146849,-44.2601084,posição aproximada (rota_e_numero)
+REVISAR,"Rua Antônio Floriano da Silva, 265",endereco,rota_e_numero,-21.1461013,-44.2604252,posição aproximada (rota_e_numero)
 REVISAR,"Rua Domingos E. dos Reis, 191",endereco,google,-21.152903,-44.2840975,geocodificador pouco preciso
 REVISAR,"Rua Domingos E. dos Reis, 41",endereco,google,-21.1536395,-44.2825575,geocodificador pouco preciso
-REVISAR,"Rua Elpídio A. Ramalho, 15",endereco,rota_e_numero,-21.1401456,-44.24587,geocodificação descartada: a 374 m da posição coerente com a rota | posição aproximada (rota_e_numero)
-REVISAR,"Rua Escrivao Farnese, 20",endereco,rota_e_numero,-21.1304323,-44.2355882,geocodificação descartada: a 380 m da posição coerente com a rota | posição aproximada (rota_e_numero) | salto: a 2530 m e 2618 m dos vizinhos na linha (posição errada?)
-REVISAR,"Rua Escrivao Farnese, 21",endereco,rota_e_numero,-21.131956,-44.2312122,geocodificação descartada: a 319 m da posição coerente com a rota | posição aproximada (rota_e_numero)
-REVISAR,"Rua Escrivao Farnese, 246",endereco,rota_e_numero,-21.1313577,-44.2340904,geocodificação descartada: a 375 m da posição coerente com a rota | posição aproximada (rota_e_numero)
-REVISAR,"Rua F, 222",endereco,rota_e_numero,-21.1528645,-44.2841365,posição aproximada (rota_e_numero) | geocodificador devolveu ponto a >300 m da rua | salto: a 8522 m e 2705 m dos vizinhos na linha (posição errada?)
-REVISAR,"Rua Francisco Gonçalves, 180",endereco,rota_e_numero,-21.1176059,-44.2284175,posição aproximada (rota_e_numero) | geocodificador devolveu ponto a >300 m da rua | salto: a 3092 m e 3617 m dos vizinhos na linha (posição errada?)
+REVISAR,"Rua Escrivão Farense Silva, 20",endereco,rota_e_numero,-21.143228,-44.2570035,posição aproximada (rota_e_numero)
+REVISAR,"Rua Escrivão Farense Silva, 21",endereco,rota_e_numero,-21.1436331,-44.2589459,posição aproximada (rota_e_numero)
+REVISAR,"Rua Escrivão Farense Silva, 246",endereco,rota_e_numero,-21.143228,-44.2570035,posição aproximada (rota_e_numero)
 REVISAR,"Rua Gama, 426",endereco,rota_e_numero,-21.1517839,-44.2515502,geocodificação descartada: a 262 m da posição coerente com a rota | posição aproximada (rota_e_numero)
-REVISAR,"Rua Jorn Beline dos Santos, 533",endereco,rota_e_numero,-21.1465041,-44.250555,geocodificação descartada: a 375 m da posição coerente com a rota | posição aproximada (rota_e_numero) | salto: a 2738 m e 2553 m dos vizinhos na linha (posição errada?)
-REVISAR,"Rua José Eugênio de Almeida, 305",endereco,rota_e_numero,-21.0841422,-44.2328051,geocodificação descartada: a 367 m da posição coerente com a rota | posição aproximada (rota_e_numero)
-REVISAR,"Rua José Eugênio de Almeida, 465",endereco,rota_e_numero,-21.0838862,-44.2290315,geocodificação descartada: a 386 m da posição coerente com a rota | posição aproximada (rota_e_numero)
+REVISAR,"Rua Jornalista José Beline dos Santos, 533",endereco,rota_e_numero,-21.1309467,-44.230265,posição aproximada (rota_e_numero)
 REVISAR,"Rua José Falconieri dos Santos, 117",endereco,google,-21.1261796,-44.2418719,geocodificador pouco preciso
-REVISAR,"Rua José Santana da Silva, 85",endereco,rota_e_numero,-21.1458091,-44.2535529,geocodificação descartada: a 375 m da posição coerente com a rota | posição aproximada (rota_e_numero)
-REVISAR,"Rua João da Mata, 111",endereco,rota_e_numero,-21.140002,-44.2577188,geocodificação descartada: a 261 m da posição coerente com a rota | posição aproximada (rota_e_numero)
-REVISAR,"Rua João da Mata, 88",endereco,rota_e_numero,-21.140002,-44.2577188,geocodificação descartada: a 223 m da posição coerente com a rota | posição aproximada (rota_e_numero)
 REVISAR,"Rua Mário Mazzoni, 225",endereco,google,-21.1436468,-44.2797767,geocodificador pouco preciso
 REVISAR,"Rua Mário Mazzoni, 51",endereco,rota_e_numero,-21.1431679,-44.2779904,geocodificação descartada: a 193 m da posição coerente com a rota | posição aproximada (rota_e_numero)
-REVISAR,"Rua Nina Barbosa Neves, 30",endereco,google,-21.0990306,-44.2256635,geocodificador pouco preciso | salto: a 5878 m e 8522 m dos vizinhos na linha (posição errada?)
-REVISAR,"Rua Pedro Farnese, 276",endereco,rota_e_numero,-21.1323121,-44.22836,geocodificação descartada: a 228 m da posição coerente com a rota | posição aproximada (rota_e_numero)
-REVISAR,"Rua Professora Margarida Moreira Neves, 263",endereco,rota_e_numero,-21.1330819,-44.2488019,geocodificação descartada: a 392 m da posição coerente com a rota | posição aproximada (rota_e_numero)
-REVISAR,"Rua São José Operário, 553",endereco,rota_e_numero,-21.1425902,-44.2769392,geocodificação descartada: a 132 m da posição coerente com a rota | posição aproximada (rota_e_numero)
-REVISAR,"Rua Tomé Portes Del Rei, 185",endereco,rota_e_numero,-21.1233421,-44.2363884,geocodificação descartada: a 252 m da posição coerente com a rota | posição aproximada (rota_e_numero)
+REVISAR,"Rua Nina Lobosque Neves, 30",endereco,rota_e_numero,-21.1452915,-44.253817,posição aproximada (rota_e_numero)
+REVISAR,"Rua Vereador Antônio F. Gonçalves, 180",endereco,rota_e_numero,-21.143426,-44.2423543,posição aproximada (rota_e_numero)
 REVISAR,"Rua dos Andradas, 300",endereco,google,-21.124399,-44.2635759,geocodificador pouco preciso
-REVISAR,"Rua dos Crisântemos, 273",endereco,rota_e_numero,-21.1400282,-44.2273427,geocodificação descartada: a 159 m da posição coerente com a rota | posição aproximada (rota_e_numero)
-REVISAR,Trevo Bonfim,nomeado,rota_e_numero,-21.1500577,-44.2521314,geocodificação descartada: a 126 m da posição coerente com a rota | posição aproximada (rota_e_numero)
+REVISAR,Trevo Bonfim,nomeado,rota_e_numero,-21.1512264,-44.2514541,geocodificação descartada: a 273 m da posição coerente com a rota | posição aproximada (rota_e_numero)
 ok,Aeroporto de SJDR,nomeado,manual,-21.090533,-44.229238,
 ok,Aureliano Pimentel,nomeado,manual,-21.129086198867437,-44.25038342795572,
 ok,"Avenida 8 de Dezembro, 100",endereco,google,-21.134932,-44.2539771,
 ok,"Avenida 8 de Dezembro, 600",endereco,google,-21.1380622,-44.2505613,
+ok,"Avenida Domingos Pinto Camarano, 130",endereco,google,-21.1135927,-44.2385475,
+ok,"Avenida Domingos Pinto Camarano, 377",endereco,google,-21.1195079,-44.2339517,
 ok,"Avenida Doutor José Caetano de Carvalho, 755",endereco,google,-21.1389699,-44.2470592,
 ok,"Avenida General Osório, 560",endereco,google,-21.1385092,-44.2677247,
 ok,"Avenida General Osório, 571",endereco,google,-21.138715,-44.267802,
@@ -68,6 +47,9 @@ ok,"Avenida Josué de Queiroz, 189",endereco,google,-21.1284744,-44.2395538,
 ok,"Avenida Josué de Queiroz, 1958",endereco,manual,-21.144092,-44.229289,
 ok,"Avenida Josué de Queiroz, 200",endereco,google,-21.1286732,-44.2396357,
 ok,"Avenida Josué de Queiroz, 2674",endereco,google,-21.1400801,-44.2296238,
+ok,"Avenida Josué de Queiroz, 2841",endereco,google,-21.1404832,-44.2292008,
+ok,"Avenida Josué de Queiroz, 3288",endereco,google,-21.1447342,-44.2281418,
+ok,"Avenida Josué de Queiroz, 3688",endereco,google,-21.1403761,-44.2294534,
 ok,"Avenida Josué de Queiroz, 395",endereco,google,-21.1296641,-44.2381073,
 ok,"Avenida Josué de Queiroz, 417",endereco,google,-21.1297193,-44.2380456,
 ok,"Avenida Josué de Queiroz, 434",endereco,google,-21.1300704,-44.2379847,
@@ -103,6 +85,7 @@ ok,"Avenida Maria Alves Barbosa, 507",endereco,google,-21.1455693,-44.2783479,
 ok,"Avenida Maria Alves Barbosa, 736",endereco,google,-21.1482043,-44.2802402,
 ok,"Avenida Maria Alves Barbosa, 880",endereco,google,-21.1485853,-44.2803387,
 ok,"Avenida Nossa Senhora do Pilar, 11",endereco,google,-21.1362987,-44.2573403,
+ok,"Avenida Prefeito Lourival Gonçalves de Andrade, 5",endereco,google,-21.138986,-44.246866,
 ok,"Avenida Sete de Setembro, 128",endereco,google,-21.1270199,-44.2383633,
 ok,"Avenida Sete de Setembro, 293",endereco,google,-21.127308,-44.2365757,
 ok,"Avenida Sete de Setembro, 311",endereco,google,-21.1263123,-44.2406793,
@@ -123,8 +106,10 @@ ok,"Avenida Trinta e Um de Março, 709",endereco,manual,-21.107696011350388,-44.
 ok,"Avenida Trinta e Um de Março, 742",endereco,google,-21.109894,-44.23533399999999,
 ok,"Avenida Vicente Rosa, 92",endereco,google,-21.1119317,-44.2267994,
 ok,"Avenida do Contorno, 1033",endereco,google,-21.114969,-44.232552,
+ok,"Avenida do Contorno, 173",endereco,google,-21.11655,-44.233018,
 ok,"Avenida do Contorno, 41",endereco,google,-21.1148329,-44.2328392,
 ok,"Avenida do Contorno, 745",endereco,google,-21.114852,-44.22976999999999,
+ok,"Avenida do Contorno, 9",endereco,google,-21.1170342,-44.2332748,
 ok,BAHAMAS MIX,nomeado,manual,-21.1449880074112,-44.22447730859195,
 ok,Bar último Gole,nomeado,manual,-21.11129740220253,-44.24351233397292,
 ok,Biquinha,nomeado,manual,-21.138181989764522,-44.26336533883606,
@@ -140,8 +125,10 @@ ok,Praça Bonfim,nomeado,manual,-21.145714,-44.254787,
 ok,Praça Duque de Caxias,nomeado,manual,-21.134521,-44.255485,
 ok,Praça Sao Geraldo,nomeado,manual,-21.12586008356669,-44.25753523114283,
 ok,Praça dos Expedicionários,nomeado,manual,-21.136767618287635,-44.2585785856281,
-ok,Rodoviária,nomeado,manual,-21.128353,-44.246897,
+ok,Rodoviária (sentido Matosinhos),nomeado,manual,-21.126930949978753,-44.24751902308335,
+ok,Rodoviária (volta Leite de Castro),nomeado,manual,-21.126216418511586,-44.24639448415537,
 ok,"Rua Américo Deodoro, 115",endereco,google,-21.0953472,-44.23174299999999,
+ok,"Rua Américo Deodoro, 18",endereco,google,-21.0922041,-44.23302289999999,
 ok,"Rua Américo Deodoro, 419",endereco,google,-21.099389,-44.230643,
 ok,"Rua Américo Deodoro, 601",endereco,google,-21.0970859,-44.2313228,
 ok,"Rua Américo Deodoro, 619",endereco,google,-21.0968748,-44.231478,
@@ -166,6 +153,8 @@ ok,"Rua Antonina de Almeida Neves, 95",endereco,google,-21.099234,-44.225696,
 ok,"Rua Antônio Agostini, 104",endereco,google,-21.1266943,-44.2444873,
 ok,"Rua Antônio Agostini, 133",endereco,google,-21.127159,-44.2445882,
 ok,"Rua Antônio Rocha, 271",endereco,google,-21.1317952,-44.2540649,
+ok,"Rua Antônio de Abreu, 135",endereco,google,-21.1446914,-44.256924,
+ok,"Rua B G, 121",endereco,google,-21.1500067,-44.2595474,
 ok,"Rua B N, 301",endereco,google,-21.1510607,-44.2592608,
 ok,"Rua Benjamim Resende, 103",endereco,google,-21.1258706,-44.262688,
 ok,"Rua Benjamim Resende, 261",endereco,google,-21.1246416,-44.2615926,
@@ -175,11 +164,13 @@ ok,"Rua Bárbara Heliodora, 8",endereco,google,-21.1253599,-44.2531857,
 ok,"Rua Carmelo Cardoso, 1",endereco,google,-21.1257143,-44.25779379999999,
 ok,"Rua Carmelo Cardoso, 46",endereco,google,-21.125933,-44.25746110000001,
 ok,"Rua Delegado José Lima, 760",endereco,google,-21.1447364,-44.26809660000001,
+ok,"Rua Dez, 482",endereco,google,-21.1370768,-44.2439109,
 ok,"Rua Dom Silvério, 26",endereco,google,-21.1245912,-44.2507799,
 ok,"Rua Doutor José Bastos, 4",endereco,google,-21.1400313,-44.2579455,
 ok,"Rua Doutor José Bastos, 74",endereco,google,-21.1391301,-44.2591877,
 ok,"Rua Doutor João Salustiano, 131",endereco,google,-21.1409423,-44.2574601,
 ok,"Rua Doutor Kleber Vasques Figueiras, 84",endereco,google,-21.126497,-44.2428165,
+ok,"Rua Elpídio A. Ramalho, 15",endereco,google,-21.1424472,-44.2432356,
 ok,"Rua Engenheiro José Luís Amarante, 13A",endereco,google,-21.1149159,-44.2259459,
 ok,"Rua Engenheiro José Luís Amarante, 175",endereco,google,-21.1150375,-44.224777,
 ok,"Rua Expedicionário Geraldo Soares, 186",endereco,google,-21.1444823,-44.2545992,
@@ -194,6 +185,8 @@ ok,"Rua Gustavo Alves Braga, 97",endereco,google,-21.140223,-44.264873,
 ok,"Rua Henrique Benfenati, 123",endereco,google,-21.1321139,-44.2496437,
 ok,"Rua Hermílio Alves, 276",endereco,google,-21.132961,-44.2570572,
 ok,"Rua José Alves de Abreu, 58",endereco,google,-21.1482517,-44.281352,
+ok,"Rua José Eugênio de Almeida, 305",endereco,google,-21.080996,-44.2338825,
+ok,"Rua José Eugênio de Almeida, 465",endereco,google,-21.0835858,-44.2327386,
 ok,"Rua José Luiz Vieira, 79",endereco,google,-21.1036102,-44.2175932,
 ok,"Rua José Pereira Filho, 10",endereco,google,-21.1274542,-44.2641633,
 ok,"Rua José Pereira Filho, 41",endereco,google,-21.1271491,-44.2641836,
@@ -202,6 +195,7 @@ ok,"Rua José Rodrigues de Souza, 117",endereco,google,-21.1432498,-44.2832687,
 ok,"Rua José Rodrigues de Souza, 136",endereco,google,-21.1430584,-44.2831219,
 ok,"Rua José Rodrigues de Souza, 45",endereco,google,-21.1441749,-44.2820687,
 ok,"Rua José Rodrigues de Souza, 89",endereco,google,-21.1439114,-44.2824558,
+ok,"Rua José Santana da Silva, 85",endereco,google,-21.1436056,-44.2562864,
 ok,"Rua João D'Ângelo, 276",endereco,google,-21.1444978,-44.2807101,
 ok,"Rua João D'Ângelo, 65",endereco,google,-21.1443162,-44.2787973,
 ok,"Rua João Domingos da Silva, 241",endereco,google,-21.1506428,-44.2594082,
@@ -211,6 +205,8 @@ ok,"Rua João Wilsom, 117",endereco,google,-21.1240416,-44.2620759,
 ok,"Rua João Wilsom, 3",endereco,google,-21.1243307,-44.2593685,
 ok,"Rua João Wilsom, 31",endereco,google,-21.1240986,-44.2593827,
 ok,"Rua João Wilsom, 54",endereco,google,-21.1241132,-44.2590919,
+ok,"Rua João da Mata, 111",endereco,google,-21.1422664,-44.2583941,
+ok,"Rua João da Mata, 88",endereco,google,-21.1419392,-44.2582605,
 ok,"Rua Juvenal Vaz Guimarães, 59",endereco,google,-21.1462263,-44.28215369999999,
 ok,"Rua Mário Mazzoni, 176",endereco,google,-21.143519,-44.27960299999999,
 ok,"Rua Mário Mazzoni, 97",endereco,google,-21.1434639,-44.2787837,
@@ -227,11 +223,13 @@ ok,"Rua Padre Rocha, 31",endereco,google,-21.1388792,-44.2654541,
 ok,"Rua Paulo Freitas, 75",endereco,google,-21.130642,-44.2535553,
 ok,"Rua Paulo Severino, 233",endereco,google,-21.1420007,-44.2816012,
 ok,"Rua Paulo Severino, 4",endereco,google,-21.1438022,-44.2805128,
+ok,"Rua Pedro Farnese, 276",endereco,google,-21.13123,-44.2302297,
 ok,"Rua Pedro Farnese, 454",endereco,google,-21.1318416,-44.2293475,
 ok,"Rua Pedro Farnese, 501",endereco,google,-21.1316557,-44.2292314,
 ok,"Rua Pedro Farnese, 688",endereco,google,-21.1326097,-44.2279012,
 ok,"Rua Pedro Farnese, 719",endereco,google,-21.1331719,-44.2269549,
 ok,"Rua Pedro Farnese, 721",endereco,google,-21.1333839,-44.22671159999999,
+ok,"Rua Professora Margarida Moreira Neves, 263",endereco,google,-21.1335828,-44.2450655,
 ok,"Rua Santa Madalena, 132",endereco,google,-21.1323244,-44.2348541,
 ok,"Rua Santa Madalena, 146",endereco,google,-21.1323145,-44.23480259999999,
 ok,"Rua Santa Madalena, 469",endereco,google,-21.1302372,-44.2331804,
@@ -244,12 +242,14 @@ ok,"Rua São José Operário, 362",endereco,google,-21.1415766,-44.2741878,
 ok,"Rua São José Operário, 48",endereco,google,-21.1402611,-44.2714558,
 ok,"Rua São José Operário, 51",endereco,google,-21.1404299,-44.2714575,
 ok,"Rua São José Operário, 512",endereco,google,-21.1418045,-44.2758192,
+ok,"Rua São José Operário, 553",endereco,google,-21.1420108,-44.275824,
 ok,"Rua São José Operário, 680",endereco,google,-21.1426541,-44.277155,
 ok,"Rua São José Operário, 691",endereco,google,-21.1428768,-44.2772048,
 ok,"Rua São João, 124",endereco,google,-21.1409067,-44.271154,
 ok,"Rua São João, 159",endereco,google,-21.1410403,-44.2710598,
 ok,"Rua São João, 349",endereco,google,-21.142072,-44.2723994,
 ok,"Rua São João, 354",endereco,google,-21.1420112,-44.2724811,
+ok,"Rua Tomé Portes Del Rei, 185",endereco,google,-21.1254534,-44.2372694,
 ok,"Rua Vereador Vicente Cantelmo, 210",endereco,google,-21.1402835,-44.2641889,
 ok,"Rua Vereador Vicente Cantelmo, 380",endereco,google,-21.1410349,-44.2657552,
 ok,"Rua Vereador Vicente Cantelmo, 775",endereco,google,-21.1431017,-44.2668921,
@@ -260,12 +260,13 @@ ok,"Rua das Açucenas, 276",endereco,google,-21.1350658,-44.2260538,
 ok,"Rua das Orquídeas, 186",endereco,google,-21.1395029,-44.2273369,
 ok,"Rua das Orquídeas, 272",endereco,google,-21.1387853,-44.2271115,
 ok,"Rua das Orquídeas, 331",endereco,google,-21.1377556,-44.2269257,
+ok,"Rua dos Crisântemos, 273",endereco,google,-21.1411296,-44.2263578,
 ok,"Rua dos Crisântemos, 321",endereco,google,-21.1396652,-44.2266501,
 ok,"Rua Ângelo Cipriani, 11",endereco,google,-21.0998617,-44.228705,
 ok,"Rua Ângelo Cipriani, 110",endereco,google,-21.099376,-44.230293,
 ok,"Rua Ângelo Cipriani, 30",endereco,google,-21.0996373,-44.2288499,
 ok,Santa Casa,nomeado,manual,-21.13478000501367,-44.25744733845281,
 ok,Terminal Turístico,nomeado,manual,-21.132304826135222,-44.25863804264309,
-ok,"Travessa Henriqueta Conceicao, 21",endereco,google,-21.1421716,-44.2747131,
+ok,"Travessa Henriqueta Conceição, 21",endereco,google,-21.1421716,-44.2747131,
 ok,UNIPTAN,nomeado,manual,-21.147311226938303,-44.24263501341679,
 ok,VIVA VIDA,nomeado,manual,-21.111011005968876,-44.243748609031556,

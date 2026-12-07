@@ -826,10 +826,10 @@
  },
  "R. AF, 222": {
   "tipo": "endereco",
-  "rua": "Rua F",
+  "rua": "Rua AF",
   "numero": "222",
-  "rua_no_grafo": true,
-  "canonico": "Rua F, 222"
+  "rua_no_grafo": false,
+  "canonico": "Rua AF, 222"
  },
  "R. Américo Deodoro, 115": {
   "tipo": "endereco",
@@ -973,24 +973,24 @@
  },
  "R. Antonio Floriano, 167": {
   "tipo": "endereco",
-  "rua": "Rua Antônio Crino",
+  "rua": "Rua Antônio Floriano da Silva",
   "numero": "167",
   "rua_no_grafo": true,
-  "canonico": "Rua Antônio Crino, 167"
+  "canonico": "Rua Antônio Floriano da Silva, 167"
  },
  "R. Antonio Floriano, 265": {
   "tipo": "endereco",
-  "rua": "Rua Antônio Crino",
+  "rua": "Rua Antônio Floriano da Silva",
   "numero": "265",
   "rua_no_grafo": true,
-  "canonico": "Rua Antônio Crino, 265"
+  "canonico": "Rua Antônio Floriano da Silva, 265"
  },
  "R. Antonio Francisco Gonçalves, 180": {
   "tipo": "endereco",
-  "rua": "Rua Francisco Gonçalves",
+  "rua": "Rua Vereador Antônio F. Gonçalves",
   "numero": "180",
   "rua_no_grafo": true,
-  "canonico": "Rua Francisco Gonçalves, 180"
+  "canonico": "Rua Vereador Antônio F. Gonçalves, 180"
  },
  "R. Antônio Agostini, 104": {
   "tipo": "endereco",
@@ -1162,24 +1162,24 @@
  },
  "R. Escrivao Farnese, 20": {
   "tipo": "endereco",
-  "rua": "Rua Escrivao Farnese",
+  "rua": "Rua Escrivão Farense Silva",
   "numero": "20",
-  "rua_no_grafo": false,
-  "canonico": "Rua Escrivao Farnese, 20"
+  "rua_no_grafo": true,
+  "canonico": "Rua Escrivão Farense Silva, 20"
  },
  "R. Escrivao Farnese, 21": {
   "tipo": "endereco",
-  "rua": "Rua Escrivao Farnese",
+  "rua": "Rua Escrivão Farense Silva",
   "numero": "21",
-  "rua_no_grafo": false,
-  "canonico": "Rua Escrivao Farnese, 21"
+  "rua_no_grafo": true,
+  "canonico": "Rua Escrivão Farense Silva, 21"
  },
  "R. Escrivao Farnese, 246": {
   "tipo": "endereco",
-  "rua": "Rua Escrivao Farnese",
+  "rua": "Rua Escrivão Farense Silva",
   "numero": "246",
-  "rua_no_grafo": false,
-  "canonico": "Rua Escrivao Farnese, 246"
+  "rua_no_grafo": true,
+  "canonico": "Rua Escrivão Farense Silva, 246"
  },
  "R. Expedicionario Geraldo Soares, 186": {
   "tipo": "endereco",
@@ -1267,10 +1267,10 @@
  },
  "R. Jorn Beline dos Santos, 533": {
   "tipo": "endereco",
-  "rua": "Rua Jorn Beline dos Santos",
+  "rua": "Rua Jornalista José Beline dos Santos",
   "numero": "533",
-  "rua_no_grafo": false,
-  "canonico": "Rua Jorn Beline dos Santos, 533"
+  "rua_no_grafo": true,
+  "canonico": "Rua Jornalista José Beline dos Santos, 533"
  },
  "R. José Alves de Abreu, 58": {
   "tipo": "endereco",
@@ -1407,31 +1407,31 @@
  },
  "R. João Silvério da Silva, 1033": {
   "tipo": "endereco",
-  "rua": "Rua João Pedro da Silva",
+  "rua": "Rua João Silvério da Silva",
   "numero": "1033",
-  "rua_no_grafo": true,
-  "canonico": "Rua João Pedro da Silva, 1033"
+  "rua_no_grafo": false,
+  "canonico": "Rua João Silvério da Silva, 1033"
  },
  "R. João Silvério da Silva, 1257": {
   "tipo": "endereco",
-  "rua": "Rua João Pedro da Silva",
+  "rua": "Rua João Silvério da Silva",
   "numero": "1257",
-  "rua_no_grafo": true,
-  "canonico": "Rua João Pedro da Silva, 1257"
+  "rua_no_grafo": false,
+  "canonico": "Rua João Silvério da Silva, 1257"
  },
  "R. João Silvério da Silva, 555": {
   "tipo": "endereco",
-  "rua": "Rua João Pedro da Silva",
+  "rua": "Rua João Silvério da Silva",
   "numero": "555",
-  "rua_no_grafo": true,
-  "canonico": "Rua João Pedro da Silva, 555"
+  "rua_no_grafo": false,
+  "canonico": "Rua João Silvério da Silva, 555"
  },
  "R. João Silvério da Silva, 615": {
   "tipo": "endereco",
-  "rua": "Rua João Pedro da Silva",
+  "rua": "Rua João Silvério da Silva",
   "numero": "615",
-  "rua_no_grafo": true,
-  "canonico": "Rua João Pedro da Silva, 615"
+  "rua_no_grafo": false,
+  "canonico": "Rua João Silvério da Silva, 615"
  },
  "R. João Wilsom, 117": {
   "tipo": "endereco",
@@ -1540,10 +1540,10 @@
  },
  "R. Nina Barbosa Neves, 30": {
   "tipo": "endereco",
-  "rua": "Rua Nina Barbosa Neves",
+  "rua": "Rua Nina Lobosque Neves",
   "numero": "30",
-  "rua_no_grafo": false,
-  "canonico": "Rua Nina Barbosa Neves, 30"
+  "rua_no_grafo": true,
+  "canonico": "Rua Nina Lobosque Neves, 30"
  },
  "R. Olimpia, 186": {
   "tipo": "endereco",
@@ -1991,10 +1991,10 @@
  },
  "Tv. Henriqueta Conceicao, 21": {
   "tipo": "endereco",
-  "rua": "Travessa Henriqueta Conceicao",
+  "rua": "Travessa Henriqueta Conceição",
   "numero": "21",
-  "rua_no_grafo": false,
-  "canonico": "Travessa Henriqueta Conceicao, 21"
+  "rua_no_grafo": true,
+  "canonico": "Travessa Henriqueta Conceição, 21"
  },
  "UNIPTAN": {
   "tipo": "nomeado",

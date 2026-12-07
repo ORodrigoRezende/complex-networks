@@ -89,7 +89,7 @@ Avenida Visconde de Rio Preto,endereco,"Avenida Visconde de Rio Preto, São Joã
 BAHAMAS MIX,nomeado,"BAHAMAS MIX, São João del-Rei, MG, Brasil",
 Bar último Gole,nomeado,"Bar último Gole, São João del-Rei, MG, Brasil",
 Biquinha,nomeado,"Biquinha, São João del-Rei, MG, Brasil",
-C. Independente,nomeado,"C. Independente, São João del-Rei, MG, Brasil",
+C. Independente,nomeado,"Independente Esporte Clube, Avenida dos Independentes, São João del-Rei, MG, Brasil",
 Campus CTAN,nomeado,"UFSJ Campus Tancredo Neves, BR-494, km 2, São João del-Rei, MG, Brasil",
 Clínica de Recuperação,nomeado,"Clínica de Recuperação, São João del-Rei, MG, Brasil",
 E.E. Garcia de Lima,nomeado,"E.E. Garcia de Lima, São João del-Rei, MG, Brasil",
@@ -98,7 +98,7 @@ Iago Pimentel,nomeado,"Iago Pimentel, São João del-Rei, MG, Brasil",
 Igreja Sao Geraldo,nomeado,"Igreja Sao Geraldo, São João del-Rei, MG, Brasil",
 Igreja Senhor Bom Jesus,nomeado,"Igreja Senhor Bom Jesus, São João del-Rei, MG, Brasil",
 Igreja São Francisco,nomeado,"Igreja São Francisco, São João del-Rei, MG, Brasil",
-João dos Santos,nomeado,"João dos Santos, São João del-Rei, MG, Brasil",
+João dos Santos,nomeado,"Escola Estadual João dos Santos, Avenida Leite de Castro, 1101, São João del-Rei, MG, Brasil",
 Mart Minas,nomeado,"Mart Minas, São João del-Rei, MG, Brasil",
 Ponto Descida da Bozel,nomeado,"Ponto Descida da Bozel, São João del-Rei, MG, Brasil",
 "Ponto Entrada do Largo da Cruz, BR265",nomeado,"Ponto Entrada do Largo da Cruz, BR265, São João del-Rei, MG, Brasil",
@@ -116,7 +116,7 @@ Ponto do Biligancho,nomeado,"Ponto do Biligancho, São João del-Rei, MG, Brasil
 Ponto do Cunha,nomeado,"Ponto do Cunha, São João del-Rei, MG, Brasil",
 Ponto do Frigorífico,nomeado,"Ponto do Frigorífico, São João del-Rei, MG, Brasil",
 Ponto do Pombal,nomeado,"Ponto do Pombal, São João del-Rei, MG, Brasil",
-Posto Ale,nomeado,"Posto Ale, São João del-Rei, MG, Brasil",
+Posto Ale,nomeado,"Posto Canadá, Avenida Trinta e Um de Março, 30, São João del-Rei, MG, Brasil",
 Posto Felipão,nomeado,"Posto Felipão, São João del-Rei, MG, Brasil",
 "Posto Jacaré, BR265",nomeado,"Posto Jacaré, BR265, São João del-Rei, MG, Brasil",
 Praça Bonfim,nomeado,"Praça Bonfim, São João del-Rei, MG, Brasil",
@@ -125,7 +125,9 @@ Praça Sao Geraldo,nomeado,"Praça Sao Geraldo, São João del-Rei, MG, Brasil",
 Praça dos Expedicionários,nomeado,"Praça dos Expedicionários, São João del-Rei, MG, Brasil",
 Rodovia Acesso Trevo Tejuco,endereco,"Rodovia Acesso Trevo Tejuco, São João del-Rei, MG, Brasil",False
 Rodovia Miguel Batista,endereco,"Rodovia Miguel Batista, São João del-Rei, MG, Brasil",False
-Rodoviária,nomeado,,
+Rodoviária (sentido Matosinhos),nomeado,,
+Rodoviária (volta Leite de Castro),nomeado,,
+"Rua AF, 222",endereco,"Rua AF, 222, São João del-Rei, MG, Brasil",False
 "Rua Américo Deodoro, 115",endereco,"Rua Américo Deodoro, 115, São João del-Rei, MG, Brasil",False
 "Rua Américo Deodoro, 18",endereco,"Rua Américo Deodoro, 18, São João del-Rei, MG, Brasil",False
 "Rua Américo Deodoro, 419",endereco,"Rua Américo Deodoro, 419, São João del-Rei, MG, Brasil",False
@@ -154,8 +156,8 @@ Rodoviária,nomeado,,
 "Rua Antonina de Almeida Neves, 95",endereco,"Rua Antonina de Almeida Neves, 95, São João del-Rei, MG, Brasil",True
 "Rua Antônio Agostini, 104",endereco,"Rua Antônio Agostini, 104, São João del-Rei, MG, Brasil",True
 "Rua Antônio Agostini, 133",endereco,"Rua Antônio Agostini, 133, São João del-Rei, MG, Brasil",True
-"Rua Antônio Crino, 167",endereco,"Rua Antônio Crino, 167, São João del-Rei, MG, Brasil",True
-"Rua Antônio Crino, 265",endereco,"Rua Antônio Crino, 265, São João del-Rei, MG, Brasil",True
+"Rua Antônio Floriano da Silva, 167",endereco,"Rua Antônio Floriano da Silva, 167, São João del-Rei, MG, Brasil",True
+"Rua Antônio Floriano da Silva, 265",endereco,"Rua Antônio Floriano da Silva, 265, São João del-Rei, MG, Brasil",True
 "Rua Antônio Rocha, 271",endereco,"Rua Antônio Rocha, 271, São João del-Rei, MG, Brasil",True
 "Rua Antônio de Abreu, 135",endereco,"Rua Antônio de Abreu, 135, São João del-Rei, MG, Brasil",True
 "Rua B G, 121",endereco,"Rua B G, 121, São João del-Rei, MG, Brasil",True
@@ -179,13 +181,11 @@ Rodoviária,nomeado,,
 "Rua Elpídio A. Ramalho, 15",endereco,"Rua Elpídio A. Ramalho, 15, São João del-Rei, MG, Brasil",True
 "Rua Engenheiro José Luís Amarante, 13A",endereco,"Rua Engenheiro José Luís Amarante, 13A, São João del-Rei, MG, Brasil",True
 "Rua Engenheiro José Luís Amarante, 175",endereco,"Rua Engenheiro José Luís Amarante, 175, São João del-Rei, MG, Brasil",True
-"Rua Escrivao Farnese, 20",endereco,"Rua Escrivao Farnese, 20, São João del-Rei, MG, Brasil",False
-"Rua Escrivao Farnese, 21",endereco,"Rua Escrivao Farnese, 21, São João del-Rei, MG, Brasil",False
-"Rua Escrivao Farnese, 246",endereco,"Rua Escrivao Farnese, 246, São João del-Rei, MG, Brasil",False
+"Rua Escrivão Farense Silva, 20",endereco,"Rua Escrivão Farense Silva, 20, São João del-Rei, MG, Brasil",True
+"Rua Escrivão Farense Silva, 21",endereco,"Rua Escrivão Farense Silva, 21, São João del-Rei, MG, Brasil",True
+"Rua Escrivão Farense Silva, 246",endereco,"Rua Escrivão Farense Silva, 246, São João del-Rei, MG, Brasil",True
 "Rua Expedicionário Geraldo Soares, 186",endereco,"Rua Expedicionário Geraldo Soares, 186, São João del-Rei, MG, Brasil",True
 "Rua Expedicionário Geraldo Soares, 8",endereco,"Rua Expedicionário Geraldo Soares, 8, São João del-Rei, MG, Brasil",True
-"Rua F, 222",endereco,"Rua F, 222, São João del-Rei, MG, Brasil",True
-"Rua Francisco Gonçalves, 180",endereco,"Rua Francisco Gonçalves, 180, São João del-Rei, MG, Brasil",True
 "Rua Frei Cândido, 22",endereco,"Rua Frei Cândido, 22, São João del-Rei, MG, Brasil",True
 "Rua Frei Cândido, 26",endereco,"Rua Frei Cândido, 26, São João del-Rei, MG, Brasil",True
 "Rua Frei Cândido, 274",endereco,"Rua Frei Cândido, 274, São João del-Rei, MG, Brasil",True
@@ -196,7 +196,7 @@ Rodoviária,nomeado,,
 "Rua Gustavo Alves Braga, 97",endereco,"Rua Gustavo Alves Braga, 97, São João del-Rei, MG, Brasil",True
 "Rua Henrique Benfenati, 123",endereco,"Rua Henrique Benfenati, 123, São João del-Rei, MG, Brasil",True
 "Rua Hermílio Alves, 276",endereco,"Rua Hermílio Alves, 276, São João del-Rei, MG, Brasil",True
-"Rua Jorn Beline dos Santos, 533",endereco,"Rua Jorn Beline dos Santos, 533, São João del-Rei, MG, Brasil",False
+"Rua Jornalista José Beline dos Santos, 533",endereco,"Rua Jornalista José Beline dos Santos, 533, São João del-Rei, MG, Brasil",True
 "Rua José Alves de Abreu, 58",endereco,"Rua José Alves de Abreu, 58, São João del-Rei, MG, Brasil",True
 "Rua José Eugênio de Almeida, 305",endereco,"Rua José Eugênio de Almeida, 305, São João del-Rei, MG, Brasil",True
 "Rua José Eugênio de Almeida, 465",endereco,"Rua José Eugênio de Almeida, 465, São João del-Rei, MG, Brasil",True
@@ -216,10 +216,10 @@ Rodoviária,nomeado,,
 "Rua João Domingos da Silva, 241",endereco,"Rua João Domingos da Silva, 241, São João del-Rei, MG, Brasil",False
 "Rua João Henrique, 78",endereco,"Rua João Henrique, 78, São João del-Rei, MG, Brasil",True
 "Rua João Meirinho, 14",endereco,"Rua João Meirinho, 14, São João del-Rei, MG, Brasil",False
-"Rua João Pedro da Silva, 1033",endereco,"Rua João Pedro da Silva, 1033, São João del-Rei, MG, Brasil",True
-"Rua João Pedro da Silva, 1257",endereco,"Rua João Pedro da Silva, 1257, São João del-Rei, MG, Brasil",True
-"Rua João Pedro da Silva, 555",endereco,"Rua João Pedro da Silva, 555, São João del-Rei, MG, Brasil",True
-"Rua João Pedro da Silva, 615",endereco,"Rua João Pedro da Silva, 615, São João del-Rei, MG, Brasil",True
+"Rua João Silvério da Silva, 1033",endereco,"Rua João Silvério da Silva, 1033, São João del-Rei, MG, Brasil",False
+"Rua João Silvério da Silva, 1257",endereco,"Rua João Silvério da Silva, 1257, São João del-Rei, MG, Brasil",False
+"Rua João Silvério da Silva, 555",endereco,"Rua João Silvério da Silva, 555, São João del-Rei, MG, Brasil",False
+"Rua João Silvério da Silva, 615",endereco,"Rua João Silvério da Silva, 615, São João del-Rei, MG, Brasil",False
 "Rua João Wilsom, 117",endereco,"Rua João Wilsom, 117, São João del-Rei, MG, Brasil",False
 "Rua João Wilsom, 3",endereco,"Rua João Wilsom, 3, São João del-Rei, MG, Brasil",False
 "Rua João Wilsom, 31",endereco,"Rua João Wilsom, 31, São João del-Rei, MG, Brasil",False
@@ -235,7 +235,7 @@ Rodoviária,nomeado,,
 "Rua Mário Mazzoni, 225",endereco,"Rua Mário Mazzoni, 225, São João del-Rei, MG, Brasil",True
 "Rua Mário Mazzoni, 51",endereco,"Rua Mário Mazzoni, 51, São João del-Rei, MG, Brasil",True
 "Rua Mário Mazzoni, 97",endereco,"Rua Mário Mazzoni, 97, São João del-Rei, MG, Brasil",True
-"Rua Nina Barbosa Neves, 30",endereco,"Rua Nina Barbosa Neves, 30, São João del-Rei, MG, Brasil",False
+"Rua Nina Lobosque Neves, 30",endereco,"Rua Nina Lobosque Neves, 30, São João del-Rei, MG, Brasil",True
 "Rua Olimpia, 186",endereco,"Rua Olimpia, 186, São João del-Rei, MG, Brasil",False
 "Rua Padre João Pimentel, 121",endereco,"Rua Padre João Pimentel, 121, São João del-Rei, MG, Brasil",True
 "Rua Padre João Pimentel, 129",endereco,"Rua Padre João Pimentel, 129, São João del-Rei, MG, Brasil",True
@@ -277,6 +277,7 @@ Rodoviária,nomeado,,
 "Rua São João, 354",endereco,"Rua São João, 354, São João del-Rei, MG, Brasil",True
 Rua São Matheus de Lucena,endereco,"Rua São Matheus de Lucena, São João del-Rei, MG, Brasil",False
 "Rua Tomé Portes Del Rei, 185",endereco,"Rua Tomé Portes Del Rei, 185, São João del-Rei, MG, Brasil",True
+"Rua Vereador Antônio F. Gonçalves, 180",endereco,"Rua Vereador Antônio F. Gonçalves, 180, São João del-Rei, MG, Brasil",True
 "Rua Vereador Ernesto Braga, 112",endereco,"Rua Vereador Ernesto Braga, 112, São João del-Rei, MG, Brasil",False
 "Rua Vereador Ernesto Braga, 185",endereco,"Rua Vereador Ernesto Braga, 185, São João del-Rei, MG, Brasil",False
 "Rua Vereador Ernesto Braga, 30",endereco,"Rua Vereador Ernesto Braga, 30, São João del-Rei, MG, Brasil",False
@@ -300,7 +301,7 @@ Rua São Matheus de Lucena,endereco,"Rua São Matheus de Lucena, São João del-
 Santa Casa,nomeado,"Santa Casa de Misericórdia, Avenida Tiradentes, São João del-Rei, MG, Brasil",
 Terminal Rodoviário,nomeado,"Rodoviária Prefeito Octávio de Almeida Neves, Rua Vereador Eli Araújo, 599, São João del-Rei, MG, Brasil",
 Terminal Turístico,nomeado,"Terminal Turístico, São João del-Rei, MG, Brasil",
-"Travessa Henriqueta Conceicao, 21",endereco,"Travessa Henriqueta Conceicao, 21, São João del-Rei, MG, Brasil",False
+"Travessa Henriqueta Conceição, 21",endereco,"Travessa Henriqueta Conceição, 21, São João del-Rei, MG, Brasil",True
 Trevo Bonfim,nomeado,"Trevo Bonfim, São João del-Rei, MG, Brasil",
 Trevo Rio das Mortes,nomeado,"Trevo Rio das Mortes, São João del-Rei, MG, Brasil",
 UNIPTAN,nomeado,"UNIPTAN, São João del-Rei, São João del-Rei, MG, Brasil",

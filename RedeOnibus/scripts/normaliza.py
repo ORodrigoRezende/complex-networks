@@ -7,20 +7,46 @@ linhas=ast.literal_eval('{'+txt.strip().rstrip(',')+'}')
 G=nx.read_graphml(ENTRADA/'sao_joao_del_rei.graphml')
 def sem_acento(s): return unicodedata.normalize('NFKD',s).encode('ascii','ignore').decode().lower()
 def chave(s): return re.sub(r'[^a-z0-9 ]','',sem_acento(s)).strip()
-ABREV={'av.':'Avenida','r.':'Rua','rua':'Rua','tv.':'Travessa','rod.':'Rodovia','dr.':'Doutor','eng.':'Engenheiro','gen.':'General','sra.':'Senhora','visc.':'Visconde','pç.':'Praça','c.':'Córrego'}
+ABREV={'av.':'Avenida','r.':'Rua','rua':'Rua','tv.':'Travessa','rod.':'Rodovia','dr.':'Doutor','eng.':'Engenheiro','gen.':'General','sra.':'Senhora','visc.':'Visconde','pç.':'Praça','c.':'Córrego','min.':'Ministro','ver.':'Vereador','profa.':'Professora','pref.':'Prefeito'}
 ruas={}
 for u,v,d in G.edges(data=True):
     n=d.get('name')
     if n:
-        if n.startswith('['): n=ast.literal_eval(n)[0]
-        ruas[chave(n)]=n
+        nomes=ast.literal_eval(n) if n.startswith('[') else [n]
+        for nm in nomes:
+            ruas[chave(nm)]=nm
+ALIASES_RUA={
+    'rua antonio francisco goncalves':'Rua Vereador Antônio F. Gonçalves',
+    'rua antonio floriano':'Rua Antônio Floriano da Silva',
+    'rua escrivao farnese':'Rua Escrivão Farense Silva',
+    'rua jorn beline dos santos':'Rua Jornalista José Beline dos Santos',
+    'rua nina barbosa neves':'Rua Nina Lobosque Neves',
+    'avenida vicente rosa':'Avenida Vicente Rosa',
+    'avenida oito de dezembro':'Avenida 8 de Dezembro',
+    'rua bg':'Rua B G',
+    'rua bn':'Rua B N',
+    'rua antonio abreu':'Rua Antônio de Abreu',
+    'rua andradas':'Rua dos Andradas',
+}
+def sem_tipo(k):
+    return re.sub(r'^(rua|avenida|travessa|rodovia|praca)\s+','',k)
+ruas_sem_tipo={}
+for k,v in ruas.items():
+    ruas_sem_tipo.setdefault(sem_tipo(k),[]).append(v)
 def expande(r):
     return ' '.join(ABREV.get(w.lower(),w) for w in r.split())
 def canon_rua(r):
     e=expande(r); k=chave(e)
+    if k in ALIASES_RUA:
+        alvo=ALIASES_RUA[k]
+        if chave(alvo) in ruas: return ruas[chave(alvo)],True
+        return alvo,False
     if k in ruas: return ruas[k],True
-    c=difflib.get_close_matches(k,list(ruas),1,0.85)
-    return (ruas[c[0]],True) if c else (e.replace('Sao ','São '),False)
+    corpo=sem_tipo(k)
+    if len(corpo)>=6:
+        c=difflib.get_close_matches(corpo,list(ruas_sem_tipo),1,0.85)
+        if c: return ruas_sem_tipo[c[0]][0],True
+    return e.replace('Sao ','São '),False
 mapa={}
 for p in sorted({p for l in linhas.values() for p in l}):
     m=re.match(r'^((?:Avenida|Av|Rua|R|Travessa|Tv|Rodovia|Rod)\.?\s.+?)[,\s]+(\d+[A-Za-z]?)$',p.strip())
@@ -49,11 +75,29 @@ CONSULTA={
  'Santa Casa':'Santa Casa de Misericórdia, Avenida Tiradentes',
  'Campus CTAN':'UFSJ Campus Tancredo Neves, BR-494, km 2',
  'UNIPTAN':'UNIPTAN, São João del-Rei',
- 'Rodoviária':None,  # fontes divergem (ver relatório); resolver pela vizinhança na linha
+ 'Rodoviária':None,
+ 'Rodoviária (volta Leite de Castro)':None,
+ 'Rodoviária (sentido Matosinhos)':None,
  'Terminal Rodoviário':'Rodoviária Prefeito Octávio de Almeida Neves, Rua Vereador Eli Araújo, 599',
  'HOSPITAL':None,
+ 'João dos Santos':'Escola Estadual João dos Santos, Avenida Leite de Castro, 1101',
+ 'Posto Ale':'Posto Canadá, Avenida Trinta e Um de Março, 30',
+ 'C. Independente':'Independente Esporte Clube, Avenida dos Independentes',
 }
-lin_norm={n:[mapa[p]['canonico'] for p in seq] for n,seq in linhas.items()}
+def canon_na_linha(seq, i):
+    c=mapa[seq[i]]['canonico']
+    if c=='Rodoviária':
+        prox=mapa[seq[i+1]]['canonico'] if i+1<len(seq) else ''
+        if 'Agostini' in prox or 'Kleber Vasques' in prox:
+            return 'Rodoviária (sentido Matosinhos)'
+        return 'Rodoviária (volta Leite de Castro)'
+    return c
+lin_norm={n:[canon_na_linha(seq,i) for i in range(len(seq))] for n,seq in linhas.items()}
+for rot_rod in ('Rodoviária (volta Leite de Castro)','Rodoviária (sentido Matosinhos)'):
+    if any(rot_rod in sq for sq in lin_norm.values()):
+        mapa[rot_rod]={'tipo':'nomeado','canonico':rot_rod}
+if not any('Rodoviária'==p for sq in lin_norm.values() for p in sq):
+    mapa.pop('Rodoviária',None)
 json.dump(lin_norm,open(PROCESSADOS/'linhas_normalizadas.json','w',encoding='utf-8'),ensure_ascii=False,indent=1)
 vistos={}
 for p,v in mapa.items():
