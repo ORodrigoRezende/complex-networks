@@ -22,7 +22,7 @@ Uso:
 import ast, csv, json, os, sys, re, difflib, unicodedata, time
 from collections import defaultdict
 import networkx as nx, numpy as np
-from paths import ENTRADA, PROCESSADOS, REVISAO, RESULTADOS
+from paths import GRAFO_VIARIO, PROCESSADOS, REVISAO, RESULTADOS
 
 ARGS = sys.argv[1:]
 OFFLINE = "--offline" in ARGS
@@ -32,7 +32,7 @@ SEM_CENTRO_RUA = "--sem-centro-rua" in ARGS
 SEM_VIZINHANCA = "--sem-vizinhanca" in ARGS
 SEM_VIZINHANCA_UNICA = "--sem-vizinhanca-unica" in ARGS
 GKEY = ARGS[ARGS.index("--google") + 1] if "--google" in ARGS else (None if "--nominatim" in ARGS else os.environ.get("GOOGLE_MAPS_KEY"))
-GRAFO, SAIDA = ENTRADA / "sao_joao_del_rei.graphml", RESULTADOS / "sjdr_com_paradas.graphml"
+GRAFO, SAIDA = GRAFO_VIARIO, RESULTADOS / "sjdr_com_paradas.graphml"
 LIMITE_RUA_M, LIMITE_ENCAIXE_M, LIMITE_SALTO_M, TOLERANCIA_GEO_M = 300, 150, 1500, 120
 PESO = {"alta": 1.0, "media": 0.5, "baixa": 0.2}   # custo (por metro) de se afastar do ponto geocodificado
 
@@ -158,7 +158,6 @@ print(f"correções manuais usadas: {len(manual)}")
 for nome, motivo in ignoradas: print(f"  IGNORADA em correcoes.csv: {nome} -> {motivo}")
 
 # ======================= 2. geocodificar (só uma pista) =======================
-box = (xy[:, 0].min() - .02, xy[:, 0].max() + .02, xy[:, 1].min() - .02, xy[:, 1].max() + .02)
 SERVICO = "google" if GKEY else "nominatim"
 cache = {r["canonico"]: r for r in le_csv(PROCESSADOS / "geocache.csv") if "canonico" in r and "precisao" in r
          and (OFFLINE or r.get("servico") == SERVICO)}   # não mistura resultados do Nominatim com os do Google

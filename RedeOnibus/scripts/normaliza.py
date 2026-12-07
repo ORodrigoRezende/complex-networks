@@ -1,10 +1,10 @@
 import ast,re,json,unicodedata,difflib,collections
 import networkx as nx
-from paths import ENTRADA, PROCESSADOS
+from paths import ENTRADA, GRAFO_VIARIO, PROCESSADOS
 
 txt=open(ENTRADA/'linhas.txt',encoding='utf-8').read()
 linhas=ast.literal_eval('{'+txt.strip().rstrip(',')+'}')
-G=nx.read_graphml(ENTRADA/'sao_joao_del_rei.graphml')
+G=nx.read_graphml(GRAFO_VIARIO)
 def sem_acento(s): return unicodedata.normalize('NFKD',s).encode('ascii','ignore').decode().lower()
 def chave(s): return re.sub(r'[^a-z0-9 ]','',sem_acento(s)).strip()
 ABREV={'av.':'Avenida','r.':'Rua','rua':'Rua','tv.':'Travessa','rod.':'Rodovia','dr.':'Doutor','eng.':'Engenheiro','gen.':'General','sra.':'Senhora','visc.':'Visconde','pç.':'Praça','c.':'Córrego','min.':'Ministro','ver.':'Vereador','profa.':'Professora','pref.':'Prefeito'}

@@ -79,8 +79,11 @@ def main() -> None:
             executar("criar mapa geral", "mostra_grafo.py", *mapa_args)
         return
 
-    obrigatorios = [ENTRADA / "linhas.txt", ENTRADA / "sao_joao_del_rei.graphml"]
-    faltantes = [str(nome.relative_to(PASTA)) for nome in obrigatorios if not nome.is_file()]
+    faltantes = []
+    if not (ENTRADA / "linhas.txt").is_file():
+        faltantes.append("dados/entrada/linhas.txt")
+    if not (ENTRADA / "sao_joao_del_rei.graphml").is_file() and not (PASTA.parent / "dados" / "sao_joao_del_rei.graphml").is_file():
+        faltantes.append("dados/entrada/sao_joao_del_rei.graphml (ou ../dados/sao_joao_del_rei.graphml)")
     if faltantes:
         raise SystemExit("Arquivos necessários ausentes: " + ", ".join(faltantes))
 
