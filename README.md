@@ -124,7 +124,7 @@ cd RedeOnibus
 python3 unir_grafos.py --geocodificador offline --todas-linhas
 ```
 
-## 5. Impacto dos nós críticos nas linhas de ônibus (`analise_impacto_onibus.py`)
+## 5. Impacto dos nós críticos nas linhas de ônibus (`analise_impacto_onibus.py`) 
 
 Depois de rodar as etapas anteriores (ou usando os arquivos já salvos em `resultados/results_20inte_1porcent/` e `RedeOnibus/resultados/`), execute na raiz:
 
