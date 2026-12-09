@@ -1,48 +1,105 @@
+"""Converte a planilha revisada (correcoes_modelo.csv) para correcoes.csv.
+
+Uso:
+    python3 importa_revisao.py [planilha.csv]   # padrão: correcoes_modelo.csv
+
+Regras aplicadas nesta ordem para cada linha da planilha:
+    1. coluna 'coordenada' preenchida             -> usa essa coordenada
+    2. coordenada colada em 'estimativa_atual'    -> usa (se tiver >= 8 casas decimais)
+    3. status = OK (sem coordenada nova)          -> aceita a estimativa atual e fixa
+    4. status = DESCARTAR                         -> adiciona em paradas_descartadas.txt
+    5. status = SLA (ou REVISAR / vazio)          -> segue pendente
+
+Saídas em dados/revisao/: correcoes.csv e paradas_descartadas.txt
 """
-Converte a planilha revisada (correcoes_modelo.csv) em correcoes.csv, que o paradas_no_grafo.py lê.
 
-Uso:  python importa_revisao.py [planilha.csv]      (padrão: correcoes_modelo.csv)
-
-Regras (na ordem), para cada linha:
-  1. coluna 'coordenada' preenchida                         -> usa essa coordenada
-  2. coordenada colada na coluna 'estimativa_atual'         -> usa (Google Maps cola com ~14 casas decimais;
-     (a estimativa do script tem só 6 casas)                    se a coluna tem mais que isso, foi você que colou)
-  3. status = OK (sem coordenada nova)                      -> aceita a estimativa atual e TRAVA a posição
-  4. status = DESCARTAR                                     -> parada removida (paradas_descartadas.txt)
-  5. status = SLA (ou REVISAR / vazio)                      -> segue pendente, o script continua estimando
-
-Saídas: correcoes.csv (canonico,lat,lon)  e  paradas_descartadas.txt
-"""
-import csv, re, sys
+import argparse
+import csv
+import re
 from pathlib import Path
+
 from paths import REVISAO
 
-src = sys.argv[1] if len(sys.argv) > 1 else str(REVISAO / "correcoes_modelo.csv")
-src = str((REVISAO / src) if not Path(src).is_absolute() and not Path(src).exists() else src)
-linhas_ = open(src, encoding="utf-8-sig").read().splitlines()
-h = linhas_[0]; delim = ";" if h.count(";") > h.count(",") else ","
-rows = list(csv.DictReader(linhas_, delimiter=delim))
 
-def coords(s):
-    s = (s or "").strip()
-    nums = re.findall(r"-?\d+\.\d+", s) if "." in s else re.findall(r"-?\d+,\d+", s)
-    if len(nums) < 2: return None
-    return float(nums[0].replace(",", ".")), float(nums[1].replace(",", "."))
-def casas(s): return max((len(x) for x in re.findall(r"-?\d+\.(\d+)", s or "")), default=0)
+def ler_argumentos() -> argparse.Namespace:
+    parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
+    parser.add_argument(
+        "planilha",
+        nargs="?",
+        default=str(REVISAO / "correcoes_modelo.csv"),
+        help="Caminho da planilha revisada (padrão: dados/revisao/correcoes_modelo.csv)",
+    )
+    return parser.parse_args()
 
-out, desc, pend, uso = [], [], [], {"coordenada": 0, "colada em estimativa_atual": 0, "OK (estimativa aceita)": 0}
-for r in rows:
-    st = (r.get("status") or "").strip().upper(); nome = r["canonico"].strip()
-    if st == "DESCARTAR": desc.append(nome); continue
-    c = coords(r.get("coordenada"))
-    if c: uso["coordenada"] += 1
-    elif casas(r.get("estimativa_atual")) >= 8: c = coords(r["estimativa_atual"]); uso["colada em estimativa_atual"] += 1
-    elif st == "OK": c = coords(r.get("estimativa_atual")); uso["OK (estimativa aceita)"] += 1
-    if c: out.append((nome, *c))
-    else: pend.append((nome, st))
-with open(REVISAO / "correcoes.csv", "w", newline="", encoding="utf-8") as f:
-    w = csv.writer(f); w.writerow(["canonico", "lat", "lon"]); w.writerows(out)
-open(REVISAO / "paradas_descartadas.txt", "w", encoding="utf-8").write("\n".join(desc) + ("\n" if desc else ""))
-print(f"correcoes.csv: {len(out)} posições fixas  {uso}")
-print(f"descartadas: {desc}")
-print(f"pendentes: {len(pend)} (SLA: {[n for n, s in pend if s == 'SLA']})")
+
+def ler_coordenadas(texto: str | None) -> tuple[float, float] | None:
+    s = (texto or "").strip()
+    numeros = re.findall(r"-?\d+\.\d+", s) if "." in s else re.findall(r"-?\d+,\d+", s)
+    if len(numeros) < 2:
+        return None
+    return float(numeros[0].replace(",", ".")), float(numeros[1].replace(",", "."))
+
+
+def casas_decimais(texto: str | None) -> int:
+    # A estimativa gerada pelo script tem 6 casas; quando alguém cola direto do
+    # Google Maps costumam vir ~14 casas decimais.
+    return max((len(x) for x in re.findall(r"-?\d+\.(\d+)", texto or "")), default=0)
+
+
+def carregar_planilha(caminho_arg: str) -> list[dict]:
+    caminho = Path(caminho_arg)
+    if not caminho.is_absolute() and not caminho.exists():
+        caminho = REVISAO / caminho
+    with open(caminho, encoding="utf-8-sig") as f:
+        linhas = f.read().splitlines()
+    delimitador = ";" if linhas[0].count(";") > linhas[0].count(",") else ","
+    return list(csv.DictReader(linhas, delimiter=delimitador))
+
+
+def main() -> None:
+    args = ler_argumentos()
+    linhas = carregar_planilha(args.planilha)
+
+    correcoes = []
+    descartadas = []
+    pendentes = []
+    contagem = {"coordenada": 0, "colada em estimativa_atual": 0, "OK (estimativa aceita)": 0}
+
+    for r in linhas:
+        status = (r.get("status") or "").strip().upper()
+        nome = r["canonico"].strip()
+        if status == "DESCARTAR":
+            descartadas.append(nome)
+            continue
+
+        coord = ler_coordenadas(r.get("coordenada"))
+        if coord:
+            contagem["coordenada"] += 1
+        elif casas_decimais(r.get("estimativa_atual")) >= 8:
+            coord = ler_coordenadas(r.get("estimativa_atual"))
+            contagem["colada em estimativa_atual"] += 1
+        elif status == "OK":
+            coord = ler_coordenadas(r.get("estimativa_atual"))
+            contagem["OK (estimativa aceita)"] += 1
+
+        if coord:
+            correcoes.append((nome, *coord))
+        else:
+            pendentes.append((nome, status))
+
+    with open(REVISAO / "correcoes.csv", "w", newline="", encoding="utf-8") as f:
+        escritor = csv.writer(f)
+        escritor.writerow(["canonico", "lat", "lon"])
+        escritor.writerows(correcoes)
+
+    with open(REVISAO / "paradas_descartadas.txt", "w", encoding="utf-8") as f:
+        if descartadas:
+            f.write("\n".join(descartadas) + "\n")
+
+    print(f"correcoes.csv: {len(correcoes)} posições fixas  {contagem}")
+    print(f"descartadas: {descartadas}")
+    print(f"pendentes: {len(pendentes)} (SLA: {[n for n, s in pendentes if s == 'SLA']})")
+
+
+if __name__ == "__main__":
+    main()

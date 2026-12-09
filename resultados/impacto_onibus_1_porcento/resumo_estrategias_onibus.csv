@@ -1,0 +1,5 @@
+estrategia,nos_removidos,queda_eficiencia_viaria_pct,linhas_interceptadas_media,linhas_interceptadas_dp,linhas_interceptadas_pct,trechos_interceptados_media,trechos_interceptados_pct,linhas_rompidas_sem_desvio_media,linhas_rompidas_sem_desvio_dp,linhas_rompidas_sem_desvio_pct,trechos_rompidos_sem_desvio_media,trechos_rompidos_sem_desvio_pct
+betweenness,34,23.93,27.0,0.0,100.0,124.0,15.07,27.0,0.0,100.0,110.0,13.37
+closeness,34,6.16,27.0,0.0,100.0,120.0,14.58,27.0,0.0,100.0,120.0,14.58
+degree,34,1.58,17.0,0.0,62.96,53.0,6.44,15.0,0.0,55.56,46.0,5.59
+random,34,3.04,22.25,3.91,82.41,58.5,7.11,10.6,7.02,39.26,25.25,3.07

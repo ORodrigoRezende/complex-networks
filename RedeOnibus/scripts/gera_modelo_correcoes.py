@@ -1,32 +1,60 @@
-"""
-Gera correcoes_modelo.csv: planilha só com as paradas que precisam de conferência.
+"""Gera correcoes_modelo.csv com as paradas que precisam de conferência manual.
 
-Uso:  python gera_modelo_correcoes.py          (depois de rodar paradas_no_grafo.py)
-      python gera_modelo_correcoes.py --todas  (inclui também as 'ok')
+Uso:
+    python3 gera_modelo_correcoes.py          # só FALHOU e REVISAR
+    python3 gera_modelo_correcoes.py --todas  # inclui também as 'ok'
 
-Como preencher (no LibreOffice/Excel/Google Planilhas):
-  1. Clique no link da coluna link_maps -> abre a parada no Google Maps.
-  2. Ache o ponto de ônibus de verdade e clique com o botão DIREITO no local: o 1º item do menu
-     é a coordenada (ex.: -21.13567, -44.26123). Clique nela para copiar.
-  3. Cole na coluna 'coordenada' (pode colar do jeito que o Google copia).
-  4. Salve como correcoes.csv (CSV, UTF-8) na mesma pasta e rode paradas_no_grafo.py de novo.
-Linhas com 'coordenada' vazia são ignoradas.
+Como preencher (LibreOffice Calc, Excel ou Google Planilhas):
+    1. Abra o link da coluna link_maps para localizar o ponto no Google Maps.
+    2. Clique com o botão direito no local da parada e copie a coordenada
+       (ex.: -21.13567, -44.26123).
+    3. Cole na coluna 'coordenada'.
+    4. Importe a planilha com: python3 unir_grafos.py --importar-revisao
 """
-import csv, sys, urllib.parse
+
+import argparse
+import csv
+import urllib.parse
+
 from paths import PROCESSADOS, RESULTADOS, REVISAO
 
-rel = list(csv.DictReader(open(RESULTADOS / "relatorio_paradas.csv", encoding="utf-8-sig")))
-par = {r["canonico"]: r for r in csv.DictReader(open(PROCESSADOS / "paradas.csv", encoding="utf-8-sig"))}
-ordem = {"FALHOU": 0, "REVISAR": 1, "ok": 2}
-usadas = [r for r in rel if "--todas" in sys.argv or r["status"] != "ok"]
-usadas = [r for r in usadas if r["fonte"] != "manual"]
-usadas.sort(key=lambda r: (ordem[r["status"]], r["parada"]))
-with open(REVISAO / "correcoes_modelo.csv", "w", newline="", encoding="utf-8-sig") as f:
-    w = csv.writer(f)
-    w.writerow(["canonico", "coordenada", "status", "estimativa_atual", "problemas", "link_maps"])
-    for r in usadas:
-        c = r["parada"]; q = par[c]["consulta_geocoder"] or f"{c}, São João del-Rei, MG"
-        atual = f'{float(r["lat"]):.6f}, {float(r["lon"]):.6f}' if r["lat"] else ""
-        link = "https://www.google.com/maps/search/?api=1&query=" + urllib.parse.quote(q)
-        w.writerow([c, "", r["status"], atual, r["problemas"], link])
-print(f"correcoes_modelo.csv: {len(usadas)} paradas para conferir")
+
+ORDEM_STATUS = {"FALHOU": 0, "REVISAR": 1, "ok": 2}
+
+
+def ler_argumentos() -> argparse.Namespace:
+    parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
+    parser.add_argument("--todas", action="store_true", help="Inclui também as paradas com status ok")
+    return parser.parse_args()
+
+
+def main() -> None:
+    args = ler_argumentos()
+
+    with open(RESULTADOS / "relatorio_paradas.csv", encoding="utf-8-sig", newline="") as f:
+        relatorio = list(csv.DictReader(f))
+    with open(PROCESSADOS / "paradas.csv", encoding="utf-8-sig", newline="") as f:
+        paradas = {r["canonico"]: r for r in csv.DictReader(f)}
+
+    selecionadas = [
+        r for r in relatorio
+        if (args.todas or r["status"] != "ok") and r["fonte"] != "manual"
+    ]
+    selecionadas.sort(key=lambda r: (ORDEM_STATUS[r["status"]], r["parada"]))
+
+    destino = REVISAO / "correcoes_modelo.csv"
+    with open(destino, "w", newline="", encoding="utf-8-sig") as f:
+        escritor = csv.writer(f)
+        escritor.writerow(["canonico", "coordenada", "status", "estimativa_atual", "problemas", "link_maps"])
+        for r in selecionadas:
+            c = r["parada"]
+            consulta = paradas[c]["consulta_geocoder"] or f"{c}, São João del-Rei, MG"
+            atual = f'{float(r["lat"]):.6f}, {float(r["lon"]):.6f}' if r["lat"] else ""
+            link = "https://www.google.com/maps/search/?api=1&query=" + urllib.parse.quote(consulta)
+            escritor.writerow([c, "", r["status"], atual, r["problemas"], link])
+
+    print(f"correcoes_modelo.csv: {len(selecionadas)} paradas para conferir")
+
+
+if __name__ == "__main__":
+    main()

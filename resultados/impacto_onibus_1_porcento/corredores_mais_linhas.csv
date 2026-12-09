@@ -1,0 +1,31 @@
+node_id,latitude,longitude,vias,num_linhas_onibus,num_trechos_onibus,no_top1pct_betweenness,no_top1pct_closeness
+410707443,-21.1337623,-44.2580479,Rua Eduardo Magalhães / Rua Hermílio Alves / Rua Maria Teresa,24,24,False,False
+410707445,-21.1346544,-44.2571626,Avenida Tiradentes / Rua Maria Teresa,21,33,False,False
+410707596,-21.1340442,-44.2577781,Rua Comendador Costa / Rua Maria Teresa / Rua Quintino Bocaiuva,21,21,False,False
+1432867408,-21.1381317,-44.2630613,Avenida Eduardo Magalhães / Rua Domingos Camarano / Rua Padre Rocha,19,34,False,False
+3206626640,-21.1378088,-44.2627644,Avenida Eduardo Magalhães,19,21,False,False
+8377388691,-21.1374142,-44.262419,Avenida Eduardo Magalhães / Rua Padre José Maria Xavier,19,21,False,False
+2800906160,-21.1384283,-44.2644267,Praça Doutor Fausto Mourão / Rua Modestino Ribeiro / Rua Padre Rocha,18,27,False,False
+410707477,-21.136819,-44.2600906,Avenida Tiradentes / Rua Alfredo Luiz Ratton,17,17,False,False
+410707309,-21.1251216,-44.2484255,Avenida Leite de Castro / Rua Frei Cândido,16,36,True,True
+1527527571,-21.1380982,-44.2605364,Praça Frei Orlando / Rua Aureliano Mourão / Rua Doutor Balbino da Cunha / Rua Doutor José Bastos,16,31,False,False
+3218927380,-21.1264282,-44.243839,Rua Antônio Agostini / Rua Sebastião Rodrigues de Carvalho,16,31,False,False
+410707312,-21.1272096,-44.2450087,Avenida Pedro Paulo / Rua Antônio Agostini / Rua João Hallack,16,28,False,False
+410707327,-21.126257,-44.2435261,Rua Antônio Agostini / Rua Doutor Kleber Vasques Figueiras / Rua General Aristides Prado,16,20,False,False
+4178389261,-21.1262591,-44.2489861,Avenida Leite de Castro,16,17,False,True
+1764542548,-21.1286316,-44.2501611,Avenida Leite de Castro / Rua João Costa,15,30,False,True
+410707736,-21.1306905,-44.2529703,Rua Paulo Freitas / Travessa Augusto Gode,15,29,False,False
+1752056075,-21.1260218,-44.2462336,Rua Coronel Antônio Maria Clarete da Silva / Rua Frei Cândido / Rua José Narciso Silva,15,18,False,True
+1764542542,-21.1293509,-44.2504993,Avenida Leite de Castro / Rua Engenheiro Paes Leme,15,15,False,True
+2799570935,-21.1282315,-44.2499737,Avenida Leite de Castro / Rua Aureliano Pimentel,15,15,True,True
+3214297385,-21.1315268,-44.2554578,Avenida Presidente Tancredo Neves / Praça Raul Soares / Rua Luiz Cardoso,15,15,False,False
+3214297388,-21.1312122,-44.2547646,Praça Raul Soares,15,15,False,False
+3610788762,-21.1310074,-44.2542789,Praça Raul Soares / Rua Paulo Freitas / Rua Professor Jorge Zarur,15,15,False,False
+3839342748,-21.1275868,-44.2496472,Avenida Leite de Castro,15,15,False,True
+410707293,-21.1299603,-44.2508231,Avenida Leite de Castro,15,15,False,False
+410707573,-21.132231,-44.2568204,Avenida Presidente Tancredo Neves,15,15,False,False
+410707775,-21.1302899,-44.2513154,Avenida Leite de Castro / Rua Paulo Freitas,15,15,False,True
+4178389260,-21.1273137,-44.2495196,Avenida Leite de Castro,15,15,False,True
+5266318311,-21.1276828,-44.249697,Avenida Leite de Castro,15,15,False,True
+1537812511,-21.1375674,-44.2611265,Avenida Tiradentes / Rua Aureliano Mourão,14,26,False,False
+410707326,-21.1328804,-44.2570862,Rua Hermílio Alves / Rua José Leite de Andrade,14,26,False,False
